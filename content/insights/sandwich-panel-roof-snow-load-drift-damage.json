@@ -1,0 +1,444 @@
+{
+  "slug": "sandwich-panel-roof-snow-load-drift-damage",
+  "category": "panel_systems",
+  "status": "published",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "faqIds": [
+    "how-much-snow-can-panel-roof-carry",
+    "thicker-panel-more-snow-capacity",
+    "when-to-clear-roof-snow",
+    "clear-snow-without-panel-damage",
+    "inner-skin-wrinkle-after-snow",
+    "drip-days-after-snow"
+  ],
+  "relatedProjects": [
+    "mehrabad-aircraft-hangar",
+    "kermanshah-industrial-university-petroleum-faculty",
+    "army-hospital"
+  ],
+  "relatedInsights": [
+    "sandwich-panel-joint-leakage-risk",
+    "rooflight-fall-through-risk-winter-roof-work"
+  ],
+  "relatedResources": [
+    "roof-leakage-prevention-checklist",
+    "sandwich-panel-selection-guide"
+  ],
+  "trend": {
+    "topic": "Snow and rain systems across Iran in early Azar 1405 (late Nov to 1 Dec 2026) with orange warnings: snow capacity of sandwich panel roofs, drifts, rain on snow, ice dams, safe clearing",
+    "rationale": "Iranian outlets reported a run of snowy and rainy days from 8 Azar 1405 and, for 10 Azar (1 Dec 2026), intensifying snow and rain with an orange warning for twenty-five provinces and heavy snow forecast in the west, north-west and north. Owners of panel-roofed factories, warehouses and halls now ask whether the roof can carry the snow and when to clear it. Existing articles cover panel joint leakage, heat loss and rooflight fall risk; none explains how a panel carries snow as a composite beam between purlins or why drifts, rain on snow and changed purlin spacing start the risk. ETFE, first in rotation, was set aside: no Iranian demand signal and no verified SIPANEL ETFE project.",
+    "observedAt": "2026-12-01",
+    "sources": [
+      "https://shahrekhabar.com/news/179606790090092",
+      "https://www.sharghdaily.com/%D8%A8%D8%AE%D8%B4-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-220/1145456-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A2%D8%A8-%D9%88%D9%87%D9%88%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B1%D9%88%D8%B2-%D9%BE%D8%B1-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
+      "https://fararu.com/fa/news/1020617/%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%DA%86%D9%86%D8%AF%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+      "https://nournews.ir/fa/news/367535/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%B1%D9%81%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B3%D8%AA-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+      "https://www.structuremag.org/article/design-snow-loads-and-metal-buildings/",
+      "https://a.storyblok.com/f/293586193989128/2028172/ab3768fd35/kingspan-load-span-tables-nordics-ipn-roof-panels.pdf"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "تحمل بار برف سقف ساندویچ پانلی؛ خطر از کجا شروع می‌شود؟",
+      "metaDescription": "تحمل بار برف سقف ساندویچ پانلی فقط به ضخامت پانل بستگی ندارد. نقش دهانه لاپه‌ها، برف انباشته و برف‌روبی را بشناسید و بدانید پس از برف چه چیزی بررسی شود.",
+      "primaryKeyword": "تحمل بار برف سقف ساندویچ پانلی",
+      "summary": "سقف ساندویچ پانلی بار برف را مثل یک تیر از لاپه‌ای به لاپه دیگر می‌برد؛ پس ظرفیت آن را ضخامت و رویه پانل، فاصله لاپه‌ها و عرض تکیه‌گاه با هم تعیین می‌کنند، نه فقط ضخامت. خطر معمولاً از برف یکنواخت شروع نمی‌شود، بلکه از برف انباشته کنار دیوار و جان‌پناه، باران روی برف، یخ لبه بام و برف‌روبی نادرست. پس از هر برف سنگین، همین نقاط، خیز و چروک پانل و درزها باید بررسی شوند.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "برف سنگین روی سوله؛ پانل خم شده، درز باز شده یا فقط نگرانی است؟",
+        "body": "با موج بارش برف و باران در اوایل آذر و هشدارهای هواشناسی برای بسیاری از استان‌ها، پرسش مالکان سوله‌ها، انبارها و سالن‌های ورزشی ساده است: سقف ساندویچ پانلی ما این برف را تحمل می‌کند یا نه؟ پاسخ دقیق بدون مدارک طراحی ممکن نیست، اما نشانه‌هایی هست که بهره‌بردار باید بشناسد. بیشتر مشکلات برفی سقف‌های پانلی با فروریختن شروع نمی‌شوند؛ با خیز آرام پانل بین دو لاپه، موج یا چروک روی ورق زیرین، فرورفتگی ورق رویی زیر پای کارگر برف‌روب، یا چکه‌ای که چند روز بعد از آب شدن برف دیده می‌شود آغاز می‌شوند. مشکل دیگر این است که برف روی بام یکنواخت نمی‌ماند. باد آن را جابه‌جا می‌کند و پشت دیوار بلندتر، کنار جان‌پناه یا اطراف تأسیسات روی بام انباشته می‌کند؛ یعنی بخشی از سقف ممکن است زیر باری باشد که با نگاه به ارتفاع برف در وسط بام قابل تشخیص نیست. این مقاله توضیح می‌دهد سقف ساندویچ پانلی بار برف را چطور تحمل می‌کند، خطر از کجا شروع می‌شود و سی‌پانل این ریسک را در طراحی، اجرا و بهره‌برداری چطور کنترل می‌کند.",
+        "points": [
+          "برف انباشته در کنار دیوار بلندتر، پشت جان‌پناه، در دره بام و اطراف دستگاه‌های تأسیساتی می‌تواند به‌مراتب سنگین‌تر از برف وسط بام باشد و معمولاً همان‌جا اولین خیز دیده می‌شود.",
+          "وقتی پیش‌بینی برف و باران را با هم نشان می‌دهد، باران در لایه برف جذب می‌شود و وزن آن را بالا می‌برد، بی‌آنکه ارتفاع برف تغییر چشمگیری کند.",
+          "موج یا چروک ورق رویی در میانه دهانه، یا ورق زیرین درست بالای لاپه میانی، نشانه آن است که رویه فشاری پانل در همان نقطه به حد ظرفیت خود رسیده است و این تغییرشکل معمولاً پس از آب شدن برف برنمی‌گردد.",
+          "برفی که از بام شیب‌دار بالاتر روی بام پایین‌تر سر می‌خورد، هم ضربه وارد می‌کند و هم توده‌ای سنگین در یک نوار باریک می‌سازد.",
+          "یخ زدن آب در لبه بام و ناودان، آب ذوب‌شده را پشت سد یخی نگه می‌دارد و به درز طولی و همپوشانی عرضی پانل‌ها می‌رساند؛ نتیجه چکه‌ای است که چند روز بعد دیده می‌شود.",
+          "برف‌روبی با بیل فلزی یا راه رفتن در وسط دهانه پانل، ورق رویی را فرو می‌برد، پوشش رنگ را می‌خراشد و مسیر خوردگی و نشت آینده را باز می‌کند."
+        ]
+      },
+      "cause": {
+        "title": "ظرفیت برفی سقف ساندویچ پانلی را پانل، دهانه، تکیه‌گاه و هندسه بام با هم تعیین می‌کنند",
+        "body": "ساندویچ پانل سقفی فقط یک لایه عایق نیست؛ یک عضو باربر است. دو ورق فلزی که به هسته عایق چسبیده‌اند مثل یک تیر مرکب عمل می‌کنند: زیر بار برف، ورق رویی در فشار، ورق زیرین در کشش و هسته در برش کار می‌کند. به همین دلیل ظرفیت پانل به ضخامت کل، ضخامت و پروفیل ورق‌ها، نوع هسته و کیفیت چسبندگی آن، و مهم‌تر از همه به فاصله لاپه‌ها و تعداد دهانه‌ها بستگی دارد. سازندگان معتبر برای هر محصول جدول بار و دهانه منتشر می‌کنند که نشان می‌دهد پانل با ضخامت مشخص روی چه فاصله‌ای از تکیه‌گاه‌ها چه باری را می‌برد؛ پانل پیوسته روی چند لاپه رفتاری متفاوت از پانل تک‌دهانه دارد: روی تکیه‌گاه میانی جهت خمش برعکس می‌شود و ورق زیرین در فشار قرار می‌گیرد و هم‌زمان نیروی تکیه‌گاه بر هسته فشار موضعی وارد می‌کند؛ به همین دلیل چروک ورق زیرین و له‌شدگی هسته در همین نقطه تعیین‌کننده می‌شوند. این جدول‌ها باید با بار برف طراحی محل پروژه طبق مقررات ملی ساختمان مقایسه شوند. بیشتر مشکلات واقعی از جایی می‌آیند که این زنجیره در جایی قطع شده است: فاصله لاپه در اجرا تغییر کرده، پانل با محصولی کم‌ضخامت‌تر جایگزین شده، نقاط تجمع برف در طراحی دیده نشده، یا خود لاپه و قاب برای همان بار کنترل نشده‌اند.",
+        "points": [
+          "افزایش فاصله لاپه‌ها برای صرفه‌جویی یا تعویض پانل با محصول دیگر، بدون کنترل دوباره جدول بار و دهانه سازنده، ظرفیت برفی سقف را بی‌صدا کاهش می‌دهد.",
+          "در بسیاری از سوله‌ها کل بام با یک نوع پانل و یک فاصله لاپه اجرا می‌شود، در حالی که مناطق تجمع برف کنار دیوار بلندتر و جان‌پناه به لاپه نزدیک‌تر یا پانل قوی‌تر نیاز دارند.",
+          "عرض نشیمن ناکافی روی لاپه، یا لاپه‌ای که خودش تاب برداشته، فشار موضعی را روی هسته متمرکز می‌کند و ممکن است ورق زیرین بالای تکیه‌گاه چروک بخورد.",
+          "تأسیسات روی بام، نورگیرها، دیوارهای جان‌پناه و ناودان‌های مسدود از یخ، برف و آب را نگه می‌دارند و بار را در یک ناحیه کوچک متمرکز می‌کنند.",
+          "گرمایی که از درزها و پل‌های حرارتی بیرون می‌رود، برف را از زیر ذوب می‌کند و آب در لبه سرد بام دوباره یخ می‌زند؛ این چرخه سد یخی و نشت در همپوشانی‌ها را می‌سازد.",
+          "پانل‌های قدیمی با لبه‌های برش‌خورده زنگ‌زده، ورق فرورفته یا جدا شدن ورق از هسته، عملکرد مرکب خود را از دست می‌دهند و سختی و ظرفیت آن‌ها کمتر از پانل سالم است."
+        ]
+      },
+      "visual": {
+        "title": "مقطع بام پانلی زیر برف انباشته و سد یخی لبه بام (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع یک بام پایین‌تر کنار دیوار بلندتر را نشان دهد: توده برف انباشته کنار دیوار، خمش پانل بین دو لاپه با ورق رویی در فشار و ورق زیرین در کشش، فشار موضعی روی تکیه‌گاه میانی و سد یخی در لبه بام که آب را به همپوشانی پانل برمی‌گرداند. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "توده برف کنار دیوار بلندتر",
+          "خمش پانل بین دو لاپه",
+          "فشار موضعی روی تکیه‌گاه میانی",
+          "سد یخی در لبه بام و ناودان"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای کنترل ریسک برف روی سقف ساندویچ پانلی",
+        "steps": [
+          {
+            "title": "بازبینی مدارک و فرضیات بار",
+            "description": "بار برف طراحی محل پروژه، مشخصات پانل و هسته، جدول بار و دهانه سازنده و فاصله لاپه‌های واقعاً اجراشده کنار هم بررسی می‌شوند. اگر نقشه اجرایی با وضع موجود فرق داشته باشد، معیار وضع موجود است، نه نقشه."
+          },
+          {
+            "title": "نقشه مناطق تجمع برف",
+            "description": "تقاطع بام‌های غیرهم‌تراز، پشت جان‌پناه، دره‌ها، اطراف تأسیسات و نورگیرها و زیر بام‌های شیب‌داری که برف از آن‌ها سر می‌خورد روی پلان مشخص می‌شوند. در طراحی جدید این مناطق لاپه نزدیک‌تر یا پانل قوی‌تر می‌گیرند و در ساختمان موجود اولویت پایش و برف‌روبی می‌شوند."
+          },
+          {
+            "title": "هماهنگی با طراح سازه",
+            "description": "پانل بار برف را به لاپه می‌دهد و لاپه، اتصال و قاب باید همان بار را تحمل کنند. بررسی پانل بدون کنترل لاپه و سازه ناقص است، به‌ویژه در مناطق تجمع برف و جایی که تأسیسات جدید به بام اضافه شده است."
+          },
+          {
+            "title": "کنترل اجرا در جزئیات",
+            "description": "فاصله لاپه‌ها طبق نقشه، عرض نشیمن پانل، پیچ با واشر آب‌بند و بدون سفت کردن بیش از حد، آب‌بندی همپوشانی عرضی و جزئیات لبه بام و ناودان طوری کنترل می‌شوند که آب ذوب‌شده مسیر تخلیه داشته باشد و پشت یخ نماند."
+          },
+          {
+            "title": "برنامه بهره‌برداری زمستانی",
+            "description": "برای بهره‌بردار مشخص می‌شود در چه شرایطی برف‌روبی لازم است، از کدام مسیر و با چه ابزاری. ابزار غیرفلزی، برداشتن متقارن برف، ممنوعیت انباشتن برف برداشته‌شده روی بخش دیگری از بام و رعایت کامل ایمنی سقوط بخشی از این برنامه است."
+          },
+          {
+            "title": "بازدید نظام‌مند پس از برف",
+            "description": "از داخل، خیز پانل، موج یا چروک ورق زیرین و لکه آب ثبت می‌شود؛ از بیرون و با دسترسی ایمن، فرورفتگی ورق، پیچ‌ها، درزها و ناودان‌ها بررسی می‌شوند. پانل چروک‌خورده یا جداشده از هسته پس از ارزیابی مهندسی به‌صورت موضعی تعویض می‌شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "سقف ساندویچ پانلی چقدر برف تحمل می‌کند؟",
+          "answer": "عدد واحدی وجود ندارد. ظرفیت به ضخامت و نوع پانل، ضخامت ورق‌ها، فاصله لاپه‌ها، تعداد دهانه‌ها و عرض تکیه‌گاه بستگی دارد و باید با بار برف طراحی محل پروژه مقایسه شود. اگر مدارک طراحی در دسترس نیست، مهندس باید پانل و فاصله لاپه‌های اجراشده را اندازه بگیرد و با جدول بار و دهانه سازنده کنترل کند."
+        },
+        {
+          "question": "آیا پانل ضخیم‌تر حتماً برف بیشتری تحمل می‌کند؟",
+          "answer": "معمولاً پانل ضخیم‌تر در خمش سخت‌تر است، اما ظرفیت فقط به ضخامت بستگی ندارد. پانل ضخیم روی لاپه‌هایی با فاصله زیاد می‌تواند ضعیف‌تر از پانل نازک‌تر روی لاپه‌های نزدیک عمل کند. ضخامت ورق رویی و زیرین و کیفیت چسبندگی هسته هم مؤثر است و لاپه و سازه نیز باید همان بار را ببرند."
+        },
+        {
+          "question": "چه زمانی باید برف سقف سوله را برداشت؟",
+          "answer": "وقتی برف به آستانه‌ای که مهندس بر اساس طراحی تعیین کرده نزدیک می‌شود، وقتی در کنار دیوارها و جان‌پناه‌ها توده انباشته شده، یا وقتی پیش‌بینی باران روی برف موجود را نشان می‌دهد. برف‌روبی عجولانه و بدون مسیر ایمن خودش ریسک است؛ تصمیم باید با برنامه از پیش تعیین‌شده گرفته شود."
+        },
+        {
+          "question": "برف‌روبی سقف ساندویچ پانل را چطور انجام دهیم که پانل آسیب نبیند؟",
+          "answer": "از ابزار پلاستیکی یا غیرفلزی استفاده شود، لایه نازکی از برف روی ورق باقی بماند تا پوشش رنگ خراشیده نشود، و رفت‌وآمد فقط از مسیر مشخص و روی تکیه‌گاه‌ها باشد. برف باید به‌صورت متقارن برداشته شود و روی بخش دیگری از بام انباشته نشود. هیچ‌کس بدون تجهیزات ایمنی سقوط و شناخت محل نورگیرها روی بام نرود."
+        },
+        {
+          "question": "موج یا چروک روی ورق زیرین پانل بعد از برف یعنی چه؟",
+          "answer": "اگر چروک درست بالای لاپه میانی باشد، معمولاً یعنی ورق زیرین که در این نقطه در فشار است به حد ظرفیت رسیده یا هسته زیر نیروی تکیه‌گاه له شده است؛ اگر در میانه دهانه باشد، جدا شدن ورق از هسته محتمل‌تر است. این تغییرشکل معمولاً برگشت‌پذیر نیست و پانل آسیب‌دیده سختی و ظرفیت کمتری دارد. محل آن باید ثبت شود، بار روی آن ناحیه کم شود و مهندس درباره تعویض موضعی و کنترل لاپه زیرین تصمیم بگیرد."
+        },
+        {
+          "question": "چرا چند روز بعد از برف، از سقف چکه می‌کند؟",
+          "answer": "شایع‌ترین علت سد یخی در لبه بام یا ناودان است: آب ذوب‌شده پشت یخ می‌ماند و به همپوشانی و درز پانل‌ها می‌رسد. علت دیگر آسیب پیچ و ورق در برف‌روبی است. گاهی هم چکه از تعریق است نه نشت؛ تفکیک این دو با بررسی زمان و محل چکه و وضعیت دمای داخل ممکن است."
+        }
+      ],
+      "cta": {
+        "headline": "پیش از برف بعدی، ظرفیت برفی سقف پانلی خود را بدانید",
+        "text": "نقشه‌ها، مشخصات پانل، فاصله لاپه‌ها و عکس مناطق تجمع برف، خیز یا چروک پانل و هر نشانه چکه را ارسال کنید تا تیم فنی سی‌پانل سقف را بازبینی کند و مناطق پرخطر و منطق برف‌روبی ایمن را مشخص کند."
+      }
+    },
+    "en": {
+      "title": "Snow Load on Sandwich Panel Roofs: Where Does the Risk Start?",
+      "metaDescription": "Snow load on sandwich panel roofs depends on more than panel thickness. Learn how purlin spacing, drifts and snow clearing matter, and what to check after snowfall.",
+      "primaryKeyword": "snow load on sandwich panel roofs",
+      "summary": "A sandwich panel roof carries snow like a beam spanning from purlin to purlin, so its capacity is set by panel thickness and skins, purlin spacing and bearing width together, not by thickness alone. Problems rarely start with uniform snow but with drifts beside walls and parapets, rain on snow, ice at the eaves and poor clearing. After heavy snow, check these zones, panel deflection and wrinkling, and the joints.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Heavy snow on an industrial building: has the panel deflected, has a joint opened, or is it just worry?",
+        "body": "With the wave of snow and rain at the end of November and weather warnings issued for many Iranian provinces, owners of industrial buildings, warehouses and sports halls are asking a simple question: can our sandwich panel roof take this snow? An exact answer is impossible without the design documents, but there are signs every operator should recognise. Most snow problems on panel roofs do not begin with a collapse. They begin with a slow sag of the panel between two purlins, a ripple or wrinkle in the inner skin, the outer skin dented under the feet of someone clearing snow, or a drip that appears days after the snow has melted. A second problem is that snow does not stay evenly spread on a roof. Wind moves it and piles it up behind a higher wall, against a parapet or around rooftop equipment, so part of the roof can be carrying a load that is impossible to judge by looking at the snow depth in the middle. This article explains how a sandwich panel roof carries snow, where the risk starts, and how SIPANEL controls that risk through design, installation and operation.",
+        "points": [
+          "Drifted snow beside a higher wall, behind a parapet, in a roof valley and around plant can be far heavier than the snow in the middle of the roof, and that is usually where the first deflection appears.",
+          "When the forecast shows snow and rain together, the rain soaks into the snowpack and increases its weight without any obvious change in depth.",
+          "A ripple or wrinkle in the outer skin at mid-span, or in the inner skin directly over an intermediate purlin, means the face in compression at that point has reached its capacity, and this deformation usually does not recover after the snow melts.",
+          "Snow sliding off a higher pitched roof onto a lower roof both strikes it and builds a heavy mass in a narrow strip.",
+          "Water freezing at the eaves and in the gutter holds meltwater behind an ice dam and drives it into the side laps and end laps of the panels; the result is a drip that shows up days later.",
+          "Clearing snow with a metal shovel, or walking at mid-span, dents the outer skin, scratches the coating and opens a path for future corrosion and leakage."
+        ]
+      },
+      "cause": {
+        "title": "Panel, span, bearing and roof geometry together set the snow capacity of a sandwich panel roof",
+        "body": "A roof sandwich panel is not just a layer of insulation; it is a load-bearing element. Two metal skins bonded to an insulating core act as a composite beam: under snow, the outer skin works in compression, the inner skin in tension and the core in shear. That is why the panel's capacity depends on its overall thickness, the thickness and profile of its skins, the core type and the quality of the bond, and above all on purlin spacing and the number of spans. Reputable manufacturers publish load-span tables for each product, showing what load a panel of a given thickness can carry at a given support spacing. A panel running continuously over several purlins behaves differently from a single-span panel: over an intermediate support the bending reverses and the inner skin goes into compression, while the support reaction presses locally on the core, so wrinkling of the inner skin and crushing of the core become critical at that point. These tables must be compared with the design snow load for the project location under the Iranian National Building Regulations. Most real problems come from a break somewhere in this chain: purlin spacing changed on site, the panel replaced with a thinner product, drift zones left out of the design, or the purlins and frame never checked for the same load.",
+        "points": [
+          "Widening purlin spacing to save steel, or swapping the panel for another product without rechecking the manufacturer's load-span table, quietly reduces the roof's snow capacity.",
+          "Many buildings use one panel type and one purlin spacing across the whole roof, while drift zones beside higher walls and parapets need closer purlins or a stronger panel.",
+          "An insufficient bearing width on the purlin, or a purlin that has itself rotated, concentrates local pressure on the core and can wrinkle the inner skin above the support.",
+          "Rooftop plant, rooflights, parapets and ice-blocked gutters hold snow and water back and concentrate the load in a small area.",
+          "Heat escaping through joints and thermal bridges melts snow from below, and the water refreezes at the cold eaves; this cycle builds ice dams and leaks at the laps.",
+          "Older panels with corroded cut edges, dented skins or skins separating from the core lose their composite action, so their stiffness and capacity are lower than those of a sound panel."
+        ]
+      },
+      "visual": {
+        "title": "Section through a panel roof under drifted snow with an ice dam at the eaves (pending verification)",
+        "description": "The verified diagram should show a section through a lower roof beside a higher wall: the snow drift against the wall, the panel bending between two purlins with the outer skin in compression and the inner skin in tension, local pressure at an intermediate support, and an ice dam at the eaves pushing water back into the panel lap. This technical asset is still pending verification.",
+        "callouts": [
+          "Snow drift beside the higher wall",
+          "Panel bending between two purlins",
+          "Local pressure at the intermediate support",
+          "Ice dam at the eaves and gutter"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for controlling snow risk on sandwich panel roofs",
+        "steps": [
+          {
+            "title": "Review documents and load assumptions",
+            "description": "The design snow load for the site, the panel and core specification, the manufacturer's load-span table and the purlin spacing actually installed are reviewed side by side. Where the shop drawings differ from what was built, the as-built condition governs, not the drawing."
+          },
+          {
+            "title": "Map the snow accumulation zones",
+            "description": "Junctions between roofs at different levels, the areas behind parapets, valleys, the surroundings of plant and rooflights, and areas below pitched roofs that shed snow are marked on the plan. In new design these zones get closer purlins or a stronger panel; in existing buildings they become the priority for monitoring and snow clearing."
+          },
+          {
+            "title": "Coordinate with the structural engineer",
+            "description": "The panel passes the snow load to the purlin, and the purlin, its connections and the frame must carry the same load. Checking the panel without the purlins and structure is incomplete, especially in drift zones and where new plant has been added to the roof."
+          },
+          {
+            "title": "Control installation details",
+            "description": "Purlin spacing to drawing, panel bearing width, fasteners with sealing washers that are not over-tightened, sealing of end laps, and eaves and gutter details are checked so that meltwater has a drainage path and is not held behind ice."
+          },
+          {
+            "title": "Winter operating plan",
+            "description": "The operator is told under what conditions snow clearing is needed, along which route and with which tools. Non-metallic tools, symmetrical removal, a ban on dumping cleared snow onto another part of the roof, and full fall protection are part of the plan."
+          },
+          {
+            "title": "Systematic inspection after snowfall",
+            "description": "From inside, panel deflection, ripples or wrinkles in the inner skin and water stains are recorded; from outside, with safe access, dents, fasteners, joints and gutters are checked. A wrinkled panel, or one whose skin has separated from the core, is replaced locally after engineering assessment."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How much snow can a sandwich panel roof carry?",
+          "answer": "There is no single figure. Capacity depends on the panel type and thickness, skin thickness, purlin spacing, number of spans and bearing width, and it must be compared with the design snow load for the project location. If the design documents are not available, an engineer should measure the installed panel and purlin spacing and check them against the manufacturer's load-span table."
+        },
+        {
+          "question": "Does a thicker panel always carry more snow?",
+          "answer": "A thicker panel is usually stiffer in bending, but capacity does not depend on thickness alone. A thick panel on widely spaced purlins can perform worse than a thinner panel on closely spaced purlins. The thickness of the outer and inner skins and the quality of the core bond also matter, and the purlins and structure must carry the same load."
+        },
+        {
+          "question": "When should snow be removed from an industrial roof?",
+          "answer": "When the snow approaches the threshold an engineer has set from the design, when drifts have built up beside walls and parapets, or when the forecast shows rain falling on existing snow. Hasty clearing without a safe route is a risk in itself; the decision should follow a plan prepared in advance."
+        },
+        {
+          "question": "How can snow be cleared from a sandwich panel roof without damaging the panels?",
+          "answer": "Use plastic or other non-metallic tools, leave a thin layer of snow on the sheet so the coating is not scratched, and walk only along defined routes over the supports. Remove snow symmetrically and never pile it onto another part of the roof. Nobody should go onto the roof without fall protection and without knowing where the rooflights are."
+        },
+        {
+          "question": "What does a ripple or wrinkle in the inner skin mean after snowfall?",
+          "answer": "If the wrinkle sits directly over an intermediate purlin, it usually means the inner skin, which is in compression at that point, has reached its capacity or the core has crushed under the support reaction; if it is at mid-span, separation of the skin from the core is more likely. This deformation is usually not reversible, and the damaged panel has lower stiffness and capacity. Its location should be recorded, the load on that area reduced, and an engineer should decide on local replacement and check the purlin below."
+        },
+        {
+          "question": "Why does the roof drip a few days after snow?",
+          "answer": "The most common cause is an ice dam at the eaves or in the gutter: meltwater is held behind the ice and reaches the laps and joints of the panels. Another cause is damage to fasteners and sheets during snow clearing. Sometimes the drip is condensation rather than a leak; the two can be told apart by checking when and where the drip appears and the indoor temperature conditions."
+        }
+      ],
+      "cta": {
+        "headline": "Know your panel roof's snow capacity before the next snowfall",
+        "text": "Send the drawings, panel specification, purlin spacing and photos of drift zones, panel deflection or wrinkling and any signs of dripping, and SIPANEL's technical team will review the roof and identify the high-risk zones and a safe snow clearing logic."
+      }
+    },
+    "ar": {
+      "title": "حمل الثلوج على سقف ألواح الساندويتش: من أين يبدأ الخطر؟",
+      "metaDescription": "لا يعتمد حمل الثلوج على سقف ألواح الساندويتش على سماكة اللوح وحدها. تعرّف على دور تباعد المدادات وتراكم الثلج وإزالته، وما يجب فحصه بعد تساقط الثلوج.",
+      "primaryKeyword": "حمل الثلوج على سقف ألواح الساندويتش",
+      "summary": "ينقل سقف ألواح الساندويتش حمل الثلج كما تنقله العارضة من مداد إلى المداد التالي، لذلك تتحدد قدرته بسماكة اللوح وصفائحه وتباعد المدادات وعرض الارتكاز معاً، لا بالسماكة وحدها. ونادراً ما يبدأ الخطر من ثلج موزع بانتظام، بل من تراكم الثلج بجوار الجدران والدروة، والمطر فوق الثلج، والجليد عند حافة السقف، والإزالة الخاطئة. وبعد كل تساقط كثيف يجب فحص هذه المناطق وانحناء الألواح وتجعدها والوصلات.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "ثلوج كثيفة على المبنى الصناعي: هل انحنى اللوح، أم انفتحت وصلة، أم هو مجرد قلق؟",
+        "body": "مع موجة الثلوج والأمطار في أواخر نوفمبر وتحذيرات الأرصاد الجوية لعدد كبير من المحافظات الإيرانية، يطرح مالكو المباني الصناعية والمستودعات والصالات الرياضية سؤالاً بسيطاً: هل يتحمل سقف ألواح الساندويتش هذا الثلج؟ لا يمكن تقديم إجابة دقيقة دون وثائق التصميم، لكن هناك علامات ينبغي أن يعرفها كل مشغّل. فمعظم مشكلات الثلوج في أسقف الألواح لا تبدأ بانهيار، بل بانحناء بطيء للوح بين مدادين، أو تموج أو تجعد في الصفيحة الداخلية، أو انبعاج في الصفيحة الخارجية تحت أقدام من يزيل الثلج، أو قطرات ماء تظهر بعد أيام من ذوبان الثلج. والمشكلة الأخرى أن الثلج لا يبقى موزعاً بالتساوي على السقف؛ فالرياح تنقله وتكدسه خلف جدار أعلى أو بجوار الدروة أو حول المعدات على السطح، فيكون جزء من السقف تحت حمل لا يمكن تقديره بالنظر إلى عمق الثلج في وسطه. يشرح هذا المقال كيف يحمل سقف ألواح الساندويتش الثلج، ومن أين يبدأ الخطر، وكيف تضبط سي بانل هذا الخطر في التصميم والتنفيذ والتشغيل.",
+        "points": [
+          "قد يكون الثلج المتراكم بجوار جدار أعلى وخلف الدروة وفي مجاري السقف وحول المعدات أثقل بكثير من الثلج في وسط السقف، وغالباً ما يظهر الانحناء الأول هناك.",
+          "عندما تشير التوقعات إلى ثلج ومطر معاً، يمتص الثلج مياه المطر فيزداد وزنه دون تغير واضح في عمقه.",
+          "التموج أو التجعد في الصفيحة الخارجية في منتصف البحر، أو في الصفيحة الداخلية فوق مداد وسطي مباشرة، يعني أن الوجه المضغوط للوح في تلك النقطة بلغ حد قدرته، وهذا التشوه لا يعود عادة بعد ذوبان الثلج.",
+          "الثلج المنزلق من سقف مائل أعلى إلى سقف أدنى يُحدث صدمة ويشكّل كتلة ثقيلة في شريط ضيق.",
+          "تجمد الماء عند حافة السقف وفي المزراب يحبس مياه الذوبان خلف سد جليدي ويدفعها إلى التراكبات الطولية والعرضية للألواح، فتظهر القطرات بعد أيام.",
+          "إزالة الثلج بمجرفة معدنية أو المشي في منتصف البحر تبعج الصفيحة الخارجية وتخدش الطلاء وتفتح طريقاً للتآكل والتسرب لاحقاً."
+        ]
+      },
+      "cause": {
+        "title": "اللوح والبحر والارتكاز وهندسة السقف تحدد معاً قدرة سقف الساندويتش على حمل الثلوج",
+        "body": "لوح الساندويتش للسقف ليس مجرد طبقة عزل، بل عنصر حامل. فالصفيحتان المعدنيتان الملتصقتان بالقلب العازل تعملان كعارضة مركبة: تحت حمل الثلج تعمل الصفيحة الخارجية بالضغط، والداخلية بالشد، والقلب بالقص. لذلك تعتمد قدرة اللوح على سماكته الكلية وسماكة صفائحه وشكلها ونوع القلب وجودة الالتصاق، وقبل كل شيء على تباعد المدادات وعدد البحور. ينشر المصنعون الموثوقون جداول الحمل والبحر لكل منتج، تبين الحمل الذي يتحمله لوح بسماكة معينة عند تباعد معين للمساند. واللوح المستمر فوق عدة مدادات يتصرف بشكل مختلف عن اللوح ذي البحر الواحد: فعند المسند الوسطي ينعكس اتجاه الانحناء وتصبح الصفيحة الداخلية في الضغط، بينما يضغط رد فعل المسند موضعياً على القلب، لذلك يصبح تجعد الصفيحة الداخلية وانسحاق القلب حاسمين في هذه النقطة. ويجب مقارنة هذه الجداول بحمل الثلج التصميمي لموقع المشروع وفق اللوائح الوطنية للبناء. وتأتي معظم المشكلات الفعلية من انقطاع هذه السلسلة في موضع ما: تغيير تباعد المدادات أثناء التنفيذ، أو استبدال اللوح بمنتج أقل سماكة، أو إغفال مناطق تراكم الثلج في التصميم، أو عدم التحقق من المدادات والهيكل للحمل نفسه.",
+        "points": [
+          "زيادة تباعد المدادات توفيراً للحديد أو استبدال اللوح بمنتج آخر دون مراجعة جدول الحمل والبحر للمصنع يخفض قدرة السقف على حمل الثلوج بصمت.",
+          "في كثير من المباني يُنفذ السقف كله بنوع واحد من الألواح وتباعد واحد للمدادات، بينما تحتاج مناطق التراكم بجوار الجدران الأعلى والدروة إلى مدادات أقرب أو لوح أقوى.",
+          "عرض الارتكاز غير الكافي على المداد، أو مداد ملتوٍ بذاته، يركّز الضغط الموضعي على القلب وقد يسبب تجعد الصفيحة الداخلية فوق المسند.",
+          "المعدات على السطح والمناور والدروة والمزاريب المسدودة بالجليد تحبس الثلج والماء وتركز الحمل في مساحة صغيرة.",
+          "الحرارة المتسربة عبر الوصلات والجسور الحرارية تذيب الثلج من الأسفل، ثم يتجمد الماء مجدداً عند الحافة الباردة؛ وهذه الدورة تصنع السدود الجليدية والتسرب عند التراكبات.",
+          "الألواح القديمة ذات الحواف المقطوعة المتآكلة أو الصفائح المبعوجة أو المنفصلة عن القلب تفقد سلوكها المركب، فتكون صلابتها وقدرتها أقل من اللوح السليم."
+        ]
+      },
+      "visual": {
+        "title": "مقطع في سقف ألواح تحت ثلج متراكم مع سد جليدي عند الحافة (بانتظار التحقق)",
+        "description": "ينبغي أن يُظهر المخطط المعتمد مقطعاً في سقف أدنى بجوار جدار أعلى: كتلة الثلج المتراكمة عند الجدار، وانحناء اللوح بين مدادين مع الصفيحة الخارجية في الضغط والداخلية في الشد، والضغط الموضعي عند مسند وسطي، وسداً جليدياً عند حافة السقف يعيد الماء إلى تراكب الألواح. هذا الأصل الفني لا يزال بانتظار التحقق.",
+        "callouts": [
+          "ثلج متراكم بجوار الجدار الأعلى",
+          "انحناء اللوح بين مدادين",
+          "ضغط موضعي عند المسند الوسطي",
+          "سد جليدي عند الحافة والمزراب"
+        ]
+      },
+      "execution": {
+        "title": "منهج سي بانل لضبط خطر الثلوج على أسقف ألواح الساندويتش",
+        "steps": [
+          {
+            "title": "مراجعة الوثائق وفرضيات الأحمال",
+            "description": "تُراجع معاً قيمة حمل الثلج التصميمي للموقع ومواصفات اللوح والقلب وجدول الحمل والبحر للمصنع وتباعد المدادات المنفذ فعلاً. وإذا اختلفت المخططات التنفيذية عن الواقع، فالمعيار هو الوضع القائم لا المخطط."
+          },
+          {
+            "title": "تحديد مناطق تراكم الثلج",
+            "description": "تُحدد على المسقط تقاطعات الأسطح ذات المناسيب المختلفة، وما خلف الدروة، والمجاري، ومحيط المعدات والمناور، والمناطق الواقعة تحت أسقف مائلة ينزلق منها الثلج. في التصميم الجديد تحصل هذه المناطق على مدادات أقرب أو لوح أقوى، وفي المباني القائمة تصبح أولوية للمراقبة وإزالة الثلج."
+          },
+          {
+            "title": "التنسيق مع المهندس الإنشائي",
+            "description": "ينقل اللوح حمل الثلج إلى المداد، ويجب أن يتحمل المداد ووصلاته والهيكل الحمل نفسه. فحص اللوح دون المدادات والهيكل فحص ناقص، خصوصاً في مناطق التراكم وحيث أضيفت معدات جديدة إلى السطح."
+          },
+          {
+            "title": "ضبط تفاصيل التنفيذ",
+            "description": "يُراقب تباعد المدادات وفق المخطط، وعرض ارتكاز اللوح، والبراغي مع حلقات منع التسرب دون إفراط في الشد، وإحكام التراكبات العرضية، وتفاصيل الحافة والمزراب بحيث يكون لمياه الذوبان مسار تصريف ولا تُحبس خلف الجليد."
+          },
+          {
+            "title": "خطة التشغيل الشتوية",
+            "description": "يُحدد للمشغّل متى تلزم إزالة الثلج، ومن أي مسار، وبأي أدوات. وتشمل الخطة استخدام أدوات غير معدنية، والإزالة المتماثلة، ومنع تكديس الثلج المُزال على جزء آخر من السطح، والالتزام الكامل بالحماية من السقوط."
+          },
+          {
+            "title": "فحص منهجي بعد تساقط الثلوج",
+            "description": "من الداخل يُسجل انحناء الألواح وتموج الصفيحة الداخلية أو تجعدها وبقع الماء؛ ومن الخارج، مع وصول آمن، تُفحص الانبعاجات والبراغي والوصلات والمزاريب. ويُستبدل اللوح المتجعد أو المنفصلة صفيحته عن القلب موضعياً بعد التقييم الهندسي."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "كم يتحمل سقف ألواح الساندويتش من الثلج؟",
+          "answer": "لا يوجد رقم واحد. تعتمد القدرة على نوع اللوح وسماكته وسماكة الصفائح وتباعد المدادات وعدد البحور وعرض الارتكاز، ويجب مقارنتها بحمل الثلج التصميمي لموقع المشروع. وإذا لم تتوفر وثائق التصميم، ينبغي أن يقيس المهندس اللوح وتباعد المدادات المنفذة ويطابقها مع جدول الحمل والبحر للمصنع."
+        },
+        {
+          "question": "هل يتحمل اللوح الأكثر سماكة ثلجاً أكثر بالضرورة؟",
+          "answer": "اللوح الأسمك عادة أكثر صلابة في الانحناء، لكن القدرة لا تعتمد على السماكة وحدها. فقد يعمل لوح سميك على مدادات متباعدة أضعف من لوح أرق على مدادات متقاربة. كما تؤثر سماكة الصفيحتين وجودة التصاق القلب، ويجب أن تتحمل المدادات والهيكل الحمل نفسه."
+        },
+        {
+          "question": "متى يجب إزالة الثلج عن سقف المبنى الصناعي؟",
+          "answer": "عندما يقترب الثلج من الحد الذي حدده المهندس استناداً إلى التصميم، أو عندما تتكون تراكمات بجوار الجدران والدروة، أو عندما تشير التوقعات إلى مطر فوق الثلج القائم. والإزالة المتعجلة دون مسار آمن خطر بحد ذاتها؛ ويجب أن يُتخذ القرار وفق خطة معدة مسبقاً."
+        },
+        {
+          "question": "كيف نزيل الثلج عن سقف ألواح الساندويتش دون إتلاف الألواح؟",
+          "answer": "تُستخدم أدوات بلاستيكية أو غير معدنية، وتُترك طبقة رقيقة من الثلج على الصفيحة حتى لا يُخدش الطلاء، ويكون المشي فقط على مسارات محددة فوق المساند. ويُزال الثلج بشكل متماثل ولا يُكدس على جزء آخر من السطح. ولا يصعد أحد إلى السطح دون معدات الحماية من السقوط ومعرفة مواقع المناور."
+        },
+        {
+          "question": "ماذا يعني التموج أو التجعد في الصفيحة الداخلية بعد تساقط الثلوج؟",
+          "answer": "إذا كان التجعد فوق مداد وسطي مباشرة، فهو يدل عادة على أن الصفيحة الداخلية، وهي مضغوطة في هذه النقطة، بلغت حد قدرتها أو أن القلب انسحق تحت رد فعل المسند؛ وإذا كان في منتصف البحر، فالأرجح أن الصفيحة انفصلت عن القلب. وهذا التشوه غالباً غير قابل للعودة، واللوح المتضرر أقل صلابة وقدرة. يجب تسجيل موقعه وتخفيف الحمل عن تلك المنطقة، وأن يقرر المهندس الاستبدال الموضعي ويفحص المداد الواقع تحته."
+        },
+        {
+          "question": "لماذا يقطر السقف بعد أيام من تساقط الثلج؟",
+          "answer": "السبب الأكثر شيوعاً هو السد الجليدي عند حافة السقف أو في المزراب: تُحبس مياه الذوبان خلف الجليد وتصل إلى تراكبات الألواح ووصلاتها. وسبب آخر هو تضرر البراغي والصفائح أثناء إزالة الثلج. وأحياناً يكون القطر تكاثفاً لا تسرباً؛ ويمكن التمييز بينهما بفحص توقيت القطر وموقعه وظروف الحرارة في الداخل."
+        }
+      ],
+      "cta": {
+        "headline": "اعرفوا قدرة سقف الألواح على حمل الثلوج قبل التساقط القادم",
+        "text": "أرسلوا المخططات ومواصفات الألواح وتباعد المدادات وصور مناطق تراكم الثلج أو انحناء الألواح أو تجعدها وأي علامات قطر، ليراجع الفريق الفني في سي بانل السقف ويحدد المناطق عالية الخطورة ومنهج إزالة الثلج الآمن."
+      }
+    },
+    "ru": {
+      "title": "Снеговая нагрузка на кровлю из сэндвич-панелей: где начинается риск?",
+      "metaDescription": "Снеговая нагрузка на кровлю из сэндвич-панелей зависит не только от толщины. Роль шага прогонов, снеговых мешков и уборки снега и что проверить после снегопада.",
+      "primaryKeyword": "снеговая нагрузка на кровлю из сэндвич-панелей",
+      "summary": "Кровельная сэндвич-панель передаёт снег как балка от прогона к прогону, поэтому её несущую способность определяют толщина панели и обшивок, шаг прогонов и ширина опирания вместе, а не одна толщина. Риск обычно начинается не с равномерного снега, а со снеговых мешков у стен и парапетов, дождя по снегу, льда на свесе и неправильной уборки. После сильного снегопада проверьте эти зоны, прогиб и складки панелей и стыки.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Сильный снег на промышленном здании: панель прогнулась, раскрылся стык или это просто беспокойство?",
+        "body": "На фоне волны снега и дождя в конце ноября и метеопредупреждений для многих провинций Ирана владельцы промышленных зданий, складов и спортивных залов задают простой вопрос: выдержит ли наша кровля из сэндвич-панелей этот снег? Точный ответ невозможен без проектной документации, но есть признаки, которые должен знать каждый эксплуатационник. Большинство снеговых проблем на панельных кровлях начинается не с обрушения, а с медленного прогиба панели между двумя прогонами, волны или складки на внутренней обшивке, вмятины на наружной обшивке под ногами того, кто убирает снег, или капели, которая появляется через несколько дней после таяния. Вторая проблема в том, что снег не лежит на кровле равномерно. Ветер переносит его и накапливает за более высокой стеной, у парапета или вокруг оборудования на кровле, поэтому часть кровли может нести нагрузку, которую невозможно оценить по глубине снега в середине. В статье объясняется, как кровля из сэндвич-панелей воспринимает снег, где начинается риск и как SIPANEL управляет этим риском в проектировании, монтаже и эксплуатации.",
+        "points": [
+          "Снеговой мешок у более высокой стены, за парапетом, в ендове и вокруг оборудования может быть намного тяжелее снега в середине кровли, и именно там обычно появляется первый прогиб.",
+          "Когда прогноз обещает одновременно снег и дождь, снег впитывает воду и становится тяжелее без заметного изменения высоты покрова.",
+          "Волна или складка на наружной обшивке в середине пролёта или на внутренней обшивке непосредственно над промежуточным прогоном означает, что сжатая в этом месте обшивка панели достигла предела несущей способности, и такая деформация после таяния обычно не исчезает.",
+          "Снег, сползающий с более высокой скатной кровли на нижнюю, даёт удар и образует тяжёлую массу в узкой полосе.",
+          "Замерзание воды на свесе и в водостоке удерживает талую воду за ледяной плотиной и загоняет её в продольные и поперечные нахлёсты панелей; в результате капель появляется через несколько дней.",
+          "Уборка снега металлической лопатой или хождение по середине пролёта оставляют вмятины на наружной обшивке, царапают покрытие и открывают путь будущей коррозии и протечкам."
+        ]
+      },
+      "cause": {
+        "title": "Снеговую несущую способность кровли из сэндвич-панелей определяют панель, пролёт, опирание и геометрия кровли вместе",
+        "body": "Кровельная сэндвич-панель — это не просто слой утеплителя, а несущий элемент. Две металлические обшивки, склеенные с утепляющим сердечником, работают как составная балка: под снегом наружная обшивка сжата, внутренняя растянута, а сердечник работает на сдвиг. Поэтому несущая способность панели зависит от общей толщины, толщины и профиля обшивок, типа сердечника и качества склейки, а прежде всего от шага прогонов и числа пролётов. Надёжные производители публикуют для каждого изделия таблицы нагрузок и пролётов, показывающие, какую нагрузку панель заданной толщины несёт при заданном шаге опор. Неразрезная панель на нескольких прогонах работает иначе, чем однопролётная: над промежуточной опорой знак изгибающего момента меняется и внутренняя обшивка оказывается сжатой, а опорная реакция локально давит на сердечник, поэтому здесь решающими становятся складка внутренней обшивки и смятие сердечника. Эти таблицы нужно сопоставлять с расчётной снеговой нагрузкой для площадки проекта по национальным строительным нормам Ирана. Большинство реальных проблем возникает там, где эта цепочка где-то разорвана: шаг прогонов изменили при монтаже, панель заменили более тонкой, зоны снеговых мешков не учли в проекте или прогоны и каркас не проверили на ту же нагрузку.",
+        "points": [
+          "Увеличение шага прогонов ради экономии металла или замена панели другим изделием без повторной проверки таблицы нагрузок и пролётов производителя незаметно снижает снеговую несущую способность кровли.",
+          "Во многих зданиях вся кровля выполнена одним типом панели с одним шагом прогонов, хотя зонам снеговых мешков у более высоких стен и парапетов нужны более частые прогоны или более прочная панель.",
+          "Недостаточная ширина опирания на прогон или сам прогон, потерявший устойчивость, концентрируют местное давление на сердечнике и могут вызвать складку внутренней обшивки над опорой.",
+          "Оборудование на кровле, зенитные фонари, парапеты и забитые льдом водостоки задерживают снег и воду и концентрируют нагрузку на небольшом участке.",
+          "Тепло, уходящее через стыки и мостики холода, подтапливает снег снизу, а вода снова замерзает на холодном свесе; этот цикл создаёт ледяные плотины и протечки в нахлёстах.",
+          "Старые панели с корродированными кромками реза, вмятыми обшивками или обшивками, отслоившимися от сердечника, теряют совместную работу слоёв, поэтому их жёсткость и несущая способность ниже, чем у исправной панели."
+        ]
+      },
+      "visual": {
+        "title": "Разрез панельной кровли под снеговым мешком с ледяной плотиной на свесе (ожидает подтверждения)",
+        "description": "Подтверждённая схема должна показывать разрез нижней кровли у более высокой стены: снеговой мешок у стены, изгиб панели между двумя прогонами со сжатой наружной и растянутой внутренней обшивкой, местное давление на промежуточной опоре и ледяную плотину на свесе, возвращающую воду в нахлёст панели. Этот технический материал пока ожидает подтверждения.",
+        "callouts": [
+          "Снеговой мешок у более высокой стены",
+          "Изгиб панели между двумя прогонами",
+          "Местное давление на промежуточной опоре",
+          "Ледяная плотина на свесе и в водостоке"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL по управлению снеговым риском на кровлях из сэндвич-панелей",
+        "steps": [
+          {
+            "title": "Проверка документации и допущений по нагрузкам",
+            "description": "Расчётная снеговая нагрузка площадки, характеристики панели и сердечника, таблица нагрузок и пролётов производителя и фактически выполненный шаг прогонов рассматриваются вместе. Если рабочие чертежи расходятся с построенным, определяющим является фактическое состояние, а не чертёж."
+          },
+          {
+            "title": "Карта зон накопления снега",
+            "description": "На плане отмечаются перепады высот кровли, зоны за парапетами, ендовы, окрестности оборудования и зенитных фонарей, а также участки под скатными кровлями, с которых сходит снег. В новом проекте эти зоны получают более частые прогоны или более прочную панель, в существующих зданиях становятся приоритетом наблюдения и уборки снега."
+          },
+          {
+            "title": "Координация с конструктором",
+            "description": "Панель передаёт снеговую нагрузку на прогон, а прогон, его узлы и каркас должны воспринять ту же нагрузку. Проверка панели без прогонов и каркаса неполна, особенно в зонах снеговых мешков и там, где на кровлю добавили новое оборудование."
+          },
+          {
+            "title": "Контроль монтажных узлов",
+            "description": "Проверяются шаг прогонов по чертежу, ширина опирания панели, крепёж с уплотнительными шайбами без перетяжки, герметизация поперечных нахлёстов, узлы свеса и водостока, чтобы у талой воды был путь отвода и она не задерживалась за льдом."
+          },
+          {
+            "title": "План зимней эксплуатации",
+            "description": "Эксплуатационнику определяют, при каких условиях нужна уборка снега, по какому маршруту и каким инструментом. В план входят неметаллический инструмент, симметричная уборка, запрет сбрасывать убранный снег на другой участок кровли и полная защита от падения."
+          },
+          {
+            "title": "Систематический осмотр после снегопада",
+            "description": "Изнутри фиксируются прогиб панелей, волны или складки внутренней обшивки и пятна воды; снаружи, при безопасном доступе, проверяются вмятины, крепёж, стыки и водостоки. Панель со складкой или отслоившейся обшивкой после инженерной оценки заменяется локально."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Какой снег выдерживает кровля из сэндвич-панелей?",
+          "answer": "Единой цифры нет. Несущая способность зависит от типа и толщины панели, толщины обшивок, шага прогонов, числа пролётов и ширины опирания и должна сравниваться с расчётной снеговой нагрузкой для площадки проекта. Если проектной документации нет, инженер должен замерить фактическую панель и шаг прогонов и проверить их по таблице нагрузок и пролётов производителя."
+        },
+        {
+          "question": "Всегда ли более толстая панель выдерживает больше снега?",
+          "answer": "Более толстая панель обычно жёстче на изгиб, но несущая способность зависит не только от толщины. Толстая панель на редких прогонах может работать хуже, чем более тонкая на частых. Значение имеют также толщина наружной и внутренней обшивок и качество склейки сердечника, а прогоны и каркас должны воспринять ту же нагрузку."
+        },
+        {
+          "question": "Когда нужно убирать снег с кровли промышленного здания?",
+          "answer": "Когда снег приближается к порогу, который инженер установил по проекту, когда у стен и парапетов образовались снеговые мешки или когда прогноз обещает дождь по лежащему снегу. Поспешная уборка без безопасного маршрута сама по себе является риском; решение должно приниматься по заранее подготовленному плану."
+        },
+        {
+          "question": "Как убрать снег с кровли из сэндвич-панелей, не повредив панели?",
+          "answer": "Используйте пластиковый или другой неметаллический инструмент, оставляйте тонкий слой снега на листе, чтобы не поцарапать покрытие, и ходите только по определённым маршрутам над опорами. Снег убирают симметрично и не сбрасывают на другой участок кровли. Никто не должен выходить на кровлю без средств защиты от падения и без знания расположения зенитных фонарей."
+        },
+        {
+          "question": "Что означает волна или складка на внутренней обшивке после снегопада?",
+          "answer": "Если складка находится непосредственно над промежуточным прогоном, это обычно означает, что сжатая в этом месте внутренняя обшивка достигла предела несущей способности или сердечник смят опорной реакцией; если складка в середине пролёта, вероятнее отслоение обшивки от сердечника. Такая деформация обычно необратима, а повреждённая панель имеет меньшую жёсткость и несущую способность. Место нужно зафиксировать, нагрузку на этот участок снизить, а инженер должен решить вопрос о локальной замене и проверить прогон под ней."
+        },
+        {
+          "question": "Почему кровля начинает капать через несколько дней после снега?",
+          "answer": "Самая частая причина — ледяная плотина на свесе или в водостоке: талая вода задерживается за льдом и попадает в нахлёсты и стыки панелей. Другая причина — повреждение крепежа и листов при уборке снега. Иногда капель — это конденсат, а не протечка; различить их можно, проверив, когда и где появляется капель и каковы температурные условия внутри."
+        }
+      ],
+      "cta": {
+        "headline": "Узнайте снеговую несущую способность панельной кровли до следующего снегопада",
+        "text": "Пришлите чертежи, характеристики панелей, шаг прогонов и фотографии зон снеговых мешков, прогиба или складок панелей и любых признаков капели, чтобы техническая команда SIPANEL проверила кровлю и определила зоны повышенного риска и логику безопасной уборки снега."
+      }
+    }
+  }
+}
