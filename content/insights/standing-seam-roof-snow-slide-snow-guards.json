@@ -1,0 +1,441 @@
+{
+  "slug": "standing-seam-roof-snow-slide-snow-guards",
+  "category": "roofing_waterproofing",
+  "status": "published",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "faqIds": [
+    "why-snow-slides-suddenly",
+    "screw-fixed-snow-guards",
+    "guards-over-entrance-only",
+    "do-guards-add-snow-load",
+    "how-many-rows",
+    "existing-roof-interim-measures"
+  ],
+  "relatedProjects": [
+    "megaparsmall-atrium",
+    "shahre-babak-hall"
+  ],
+  "relatedInsights": [
+    "sandwich-panel-roof-snow-load-drift-damage",
+    "standing-seam-roof-wind-uplift-edge-corner-control"
+  ],
+  "relatedResources": [
+    "standing-seam-roof-detail-notes"
+  ],
+  "trend": {
+    "topic": "Nationwide snow and rain with orange warnings for 25-29 Iranian provinces, 10-12 Azar 1405 (1-3 Dec 2026): snow sliding suddenly off standing seam metal roofs and engineered seam-clamped snow guards",
+    "rationale": "Iranian outlets reported orange warnings for 25 and then 29 provinces with snow and rain through 12 Azar 1405, followed by colder, sunnier days, exactly when snow banks on metal roofs release onto entrances, walkways, gutters and lower roofs. ETFE (rotation #1) was covered a month ago and a snow article would largely repeat its air-supply logic, so the #2 system was chosen. The standing seam system page and both standing seam articles never mention snow; the sandwich panel snow article covers capacity and drift, not shedding or retention design. MCA and ASHRAE-conference sources confirm the mechanisms used.",
+    "observedAt": "2026-12-05",
+    "sources": [
+      "https://www.shahrekhabar.com/news/179606790090092",
+      "https://andishemoaser.ir/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B9-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4/",
+      "https://nournews.ir/fa/news/368834/",
+      "https://www.atas.com/wp-content/uploads/2019/07/0618a-Snow-Retention.pdf",
+      "https://web.ornl.gov/sci/buildings/conf-archive/2004%20B9%20papers/015_Haddock.pdf"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "ریزش برف از سقف استندینگ سیم؛ برف‌گیر کجا و چگونه لازم است؟",
+      "metaDescription": "ریزش برف از سقف استندینگ سیم چرا ناگهانی و خطرناک است؟ بخوانید برف‌گیر چگونه بدون سوراخ کردن ورق روی درز بسته می‌شود و چیدمان آن چطور تعیین می‌شود.",
+      "primaryKeyword": "ریزش برف از سقف استندینگ سیم",
+      "summary": "ورق فلزی و صاف سقف استندینگ سیم تقریباً اصطکاکی با برف ندارد و برف فقط با پیوندش به ورق روی بام می‌ماند. وقتی آفتاب یا گرمای ساختمان این پیوند را از زیر سست کند، توده برف یکباره و بی‌هشدار روی عابران، ورودی‌ها، خودروها، ناودان‌ها و بام‌های پایین‌تر می‌ریزد. راه کنترل، برف‌گیر مهندسی‌شده‌ای است که با گیره روی درز بسته می‌شود، مسیر بار آن تا سازه کنترل و چیدمانش محاسبه می‌شود.",
+      "readingMinutes": 9,
+      "problem": {
+        "title": "توده برفی که یکباره از لبه بام فرو می‌ریزد؛ خطری که روی سقف فلزی جدی‌تر است",
+        "body": "سامانه بارشی اوایل آذر با هشدار نارنجی هواشناسی برای بیشتر استان‌های کشور، برف قابل‌توجهی روی بام سالن‌ها، ترمینال‌ها، مدارس، مراکز تجاری و سوله‌ها نشاند و پس از آن روزهای سردتر و آفتابی‌تر از راه رسید. این دقیقاً همان زمانی است که روی سقف‌های فلزی شیب‌دار اتفاقی تکرار می‌شود: برفی که چند روز آرام روی بام مانده، ناگهان و در چند ثانیه به‌صورت یک توده یکپارچه می‌لغزد و از لبه پایین می‌ریزد. در سقف استندینگ سیم این رفتار پررنگ‌تر است؛ ورق‌ها از تاج تا لبه پیوسته‌اند، پیچ و همپوشانی روی سطح دیده نمی‌شود و درزهای ایستاده موازی شیب‌اند. همین ویژگی‌ها که سقف را آب‌بند و تمیز نگه می‌دارد، مانعی هم در مسیر لغزش برف باقی نمی‌گذارد. بهره‌بردار معمولاً پس از نخستین حادثه یا آسیب می‌پرسد: چرا برف این‌طور یکباره ریخت؟ آیا باید برف‌گیر نصب کرد؟ کجا و چند ردیف؟ آیا می‌شود آن را با پیچ روی ورق بست؟ پاسخ این پرسش‌ها به رفتار برف روی ورق فلزی، به سامانه اتصال سقف و به مسیر انتقال بار تا سازه بستگی دارد و با نصب سلیقه‌ای چند قطعه به دست نمی‌آید.",
+        "points": [
+          "توده برف معمولاً پس از پایان بارش و در نخستین روز آفتابی یا با بالا رفتن دمای روز رها می‌شود؛ یعنی وقتی رفت‌وآمد زیر لبه بام دوباره عادی شده است.",
+          "ورودی‌ها، پیاده‌روی کنار ساختمان، پارکینگ، تجهیزات کنار دیوار و بام‌های پایین‌تر در مسیر سقوط قرار دارند و توده برف به آن‌ها ضربه می‌زند.",
+          "برف لغزنده ناودان، فلاشینگ لبه و قطعات نزدیک لبه را با خود می‌کشد، خم می‌کند یا جدا می‌کند.",
+          "لوله‌ها، دودکش‌ها، دریچه‌ها و تجهیزاتی که از سقف بیرون زده‌اند، جلوی برفِ در حال لغزش مانند سد عمل می‌کنند و بار جانبی بزرگی می‌گیرند.",
+          "محافظت فقط بالای در ورودی، بقیه لبه بام را بی‌دفاع می‌گذارد و برف را به سمت نقاطی هدایت می‌کند که کسی انتظارش را ندارد.",
+          "برف‌گیری که با پیچ از روی ورق نصب شده، خودش نقطه نشت می‌شود و حرکت حرارتی ورق را قفل می‌کند."
+        ]
+      },
+      "cause": {
+        "title": "اصطکاک ناچیز، ذوب از زیر و ورق پیوسته؛ چرا برف روی سقف فلزی یکباره رها می‌شود",
+        "body": "وزن برف روی سطح شیب‌دار مؤلفه‌ای موازی شیب دارد که برف را به پایین می‌کشد. روی بام‌های زبر یا دارای همپوشانی و سر پیچ، اصطکاک و همین ناهمواری‌ها بخشی از این نیرو را مهار می‌کنند؛ اما روی ورق فلزی رنگ‌شده، اصطکاک آن‌قدر کم است که در طراحی سامانه‌های نگه‌دارنده برف معمولاً صفر فرض می‌شود. در این حالت آنچه برف را روی بام نگه می‌دارد، پیوند لایه زیرین برف با سطح ورق است و این پیوند به دما حساس است. ذوب از دو سو اتفاق می‌افتد: از بالا با گرم شدن هوا و از زیر با تابش آفتابی که ورق جذب می‌کند و با گرمایی که از ساختمان به سقف می‌رسد. وقتی لایه نازکی از آب میان برف و ورق شکل بگیرد، پیوند می‌شکند و کل توده، شبیه یک بهمن کوچک، با هم حرکت می‌کند. هرچه شیب تندتر و طول ورق از تاج تا لبه بیشتر باشد، جرم و سرعت این توده بیشتر است. در سقف استندینگ سیم یک نکته دیگر هم هست: ورق‌ها روی کلیپ‌های کشویی شناورند تا با تغییر دما آزادانه منبسط و منقبض شوند و هر ورق معمولاً فقط در یک ناحیه به‌عنوان نقطه ثابت به سازه قفل شده است. بنابراین وقتی برف‌گیر برف را نگه می‌دارد، نیروی موازی شیب از طریق درز و ورق جمع می‌شود و به نقطه ثابت و از آنجا به کلیپ‌ها، پیچ‌ها و لاپه‌ها می‌رسد. برف‌گیر یک زنجیره بار است و ظرفیت آن را ضعیف‌ترین حلقه تعیین می‌کند، نه فقط قطعه‌ای که روی بام دیده می‌شود.",
+        "points": [
+          "شیب تند و طول زیاد ورق، جرم و شتاب توده برف لغزنده را بیشتر می‌کند.",
+          "تابش آفتاب و گرمای خروجی از ساختمانی که عایق آن ناکافی است، ورق را از زیر گرم و پیوند برف را سست می‌کند.",
+          "درزهای ایستاده موازی شیب‌اند و بر خلاف بام‌های دارای همپوشانی و سر پیچ، هیچ ناهمواری در مسیر برف ایجاد نمی‌کنند.",
+          "در سقف شناور، بار برف‌گیر از طریق ورق به نقطه ثابت می‌رسد؛ اگر نقطه ثابت، کلیپ‌ها و لاپه برای این بار بررسی نشوند، زنجیره از جای دیگری می‌شکند.",
+          "برف‌گیر سوراخ‌کننده روی ورقی که برای حرکت حرارتی طراحی شده، هم آب‌بندی را از بین می‌برد و هم حرکت ورق را مهار می‌کند.",
+          "اگر طراحی سازه با این فرض انجام شده باشد که برف از سطح صاف می‌لغزد و بار کمتری می‌ماند، افزودن برف‌گیر این فرض را تغییر می‌دهد و سازه باید دوباره کنترل شود."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام لغزش برف و مسیر بار برف‌گیر روی سقف استندینگ سیم (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید در یک مقطع از لبه بام، توده برف، لایه آب میان برف و ورق و جهت لغزش را نشان دهد و در کنار آن برف‌گیری که با گیره روی درز ایستاده بسته شده و پیکان بار از درز به ورق، نقطه ثابت، کلیپ‌ها و لاپه را. در پلان بام نیز ردیف‌های برف‌گیر در تمام طول لبه، ردیف‌های تکمیلی در بالادست و قطعات اضافه بالای لوله‌ها و تجهیزات بیرون‌زده دیده شود. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "لایه آب میان برف و ورق و جهت لغزش",
+          "گیره برف‌گیر روی درز بدون سوراخ کردن ورق",
+          "مسیر بار تا نقطه ثابت، کلیپ‌ها و لاپه",
+          "ردیف‌ها در طول کامل لبه و بالادست تجهیزات"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای کنترل ریزش برف از سقف استندینگ سیم",
+        "steps": [
+          {
+            "title": "شناسایی مسیر سقوط و کاربری زیر لبه بام",
+            "description": "لبه‌های بام روی پلان بررسی و مشخص می‌شود زیر هر لبه چه چیزی قرار دارد: ورودی، پیاده‌رو، پارکینگ، تجهیزات، بام پایین‌تر یا محوطه‌ای که می‌توان آن را در زمستان محصور کرد. بر این اساس تصمیم گرفته می‌شود کجا برف باید روی بام نگه داشته شود و کجا ریزش کنترل‌شده در محدوده‌ای بسته قابل قبول است."
+          },
+          {
+            "title": "بررسی فرضیات بار برف و سازه",
+            "description": "بار برف طراحی محل پروژه، تجمع برف کنار دیوارها و بام‌های بلندتر، و اینکه آیا محاسبات سازه با فرض لغزیدن برف انجام شده، با مهندس سازه مرور می‌شود. برف‌گیر فقط وقتی اضافه می‌شود که سازه برای برفی که روی بام می‌ماند کفایت داشته باشد."
+          },
+          {
+            "title": "انتخاب سامانه متناسب با پروفیل ورق",
+            "description": "برف‌گیر از نوع گیره‌ای انتخاب می‌شود که روی درز همان پروفیل و همان جنس ورق آزمایش شده باشد و ورق را سوراخ نکند. داده‌های آزمایش کشش گیره در جهت موازی شیب از سازنده گرفته می‌شود؛ نتایج یک پروفیل به پروفیل دیگر تعمیم داده نمی‌شود و قطعات چسبی یا پیچ‌شده از روی ورق کنار گذاشته می‌شوند."
+          },
+          {
+            "title": "چیدمان ردیف‌ها و دنبال کردن مسیر بار",
+            "description": "ردیف اول نزدیک لبه و در تمام طول آن قرار می‌گیرد و تعداد و فاصله ردیف‌های بالادست با مقایسه بار برف طراحی و ظرفیت مجاز هر گیره، با ضریب اطمینان، محاسبه می‌شود. بالای لوله‌ها و تجهیزات بیرون‌زده قطعات تکمیلی پیش‌بینی و ظرفیت نقطه ثابت، کلیپ‌ها و لاپه‌ها برای بار جمع‌شده کنترل می‌شود. نتیجه روی نقشه‌های کارگاهی ثبت می‌گردد."
+          },
+          {
+            "title": "کنترل نصب در کارگاه",
+            "description": "محل گیره‌ها مطابق نقشه کارگاهی پیاده و پیچ‌های فشاری با گشتاور مورد نظر سازنده سفت می‌شوند تا گیره روی درز نلغزد و پوشش ورق خراش برندارد. رفت‌وآمد روی ورق فقط از مسیرهای تعیین‌شده انجام و نصب هر ردیف ثبت می‌شود."
+          },
+          {
+            "title": "بهره‌برداری و بازدید زمستانی",
+            "description": "پیش از فصل برف سفتی و جابه‌جایی گیره‌های برف‌گیر، ناودان‌ها و فلاشینگ لبه بازدید می‌شود. پس از برف سنگین، زیر لبه‌هایی که برف‌گیر ندارند تا ریزش برف محصور می‌ماند و برف‌روبی فقط با تجهیزات ایمنی و دسترسی تعریف‌شده انجام می‌شود. برای سقف موجود، پیش از افزودن برف‌گیر، پروفیل ورق، نوع کلیپ‌ها و محل نقطه ثابت ارزیابی می‌شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "چرا برف از سقف استندینگ سیم یکباره می‌ریزد ولی از بعضی بام‌ها نه؟",
+          "answer": "چون روی ورق فلزی صاف تقریباً اصطکاکی وجود ندارد و برف فقط با پیوند لایه زیرینش به ورق چسبیده است. وقتی آفتاب یا گرمای ساختمان این لایه را ذوب کند، کل توده با هم رها می‌شود. روی بام‌های زبر یا دارای همپوشانی و سر پیچ، ناهمواری‌ها برف را تکه‌تکه نگه می‌دارند و ریزش تدریجی‌تر است."
+        },
+        {
+          "question": "آیا می‌شود برف‌گیر را با پیچ روی ورق استندینگ سیم نصب کرد؟",
+          "answer": "توصیه نمی‌شود. ورق استندینگ سیم برای حرکت حرارتی آزاد روی کلیپ‌های پنهان طراحی شده و هر پیچی که از ورق عبور کند، هم نقطه نشت است و هم حرکت را مهار می‌کند. روش درست، برف‌گیر گیره‌ای است که روی درز ایستاده بسته می‌شود و برای همان پروفیل آزمایش شده است."
+        },
+        {
+          "question": "آیا نصب برف‌گیر فقط بالای در ورودی کافی است؟",
+          "answer": "معمولاً نه. برف در تمام طول لبه می‌لغزد و محافظت موضعی، بقیه لبه را بی‌دفاع می‌گذارد؛ حتی ممکن است برف را به کناره‌های ورودی منحرف کند. منطق درست، ردیف پیوسته در طول کامل لبه‌هایی است که زیرشان رفت‌وآمد یا تجهیزات وجود دارد."
+        },
+        {
+          "question": "برف‌گیر بار برف روی سقف را زیاد نمی‌کند؟",
+          "answer": "برف‌گیر برف بیشتری نمی‌سازد، اما برفی را که ممکن بود بلغزد روی بام نگه می‌دارد. اگر سازه برای بار برف کامل محل طراحی شده باشد، این وضعیت در محدوده طراحی است؛ اما اگر محاسبات با فرض لغزیدن برف از سطح صاف بار کمتری در نظر گرفته باشد، پیش از نصب باید مهندس سازه دوباره کنترل کند."
+        },
+        {
+          "question": "چند ردیف برف‌گیر لازم است و فاصله آن‌ها چقدر باشد؟",
+          "answer": "عدد ثابتی برای همه سقف‌ها وجود ندارد. تعداد و فاصله ردیف‌ها از مقایسه بار برف طراحی، شیب و طول ورق با ظرفیت مجاز آزمایش‌شده گیره روی همان پروفیل به دست می‌آید. ردیف اول نزدیک لبه قرار می‌گیرد و ردیف‌های بعدی معمولاً در نیمه پایینی شیب پخش می‌شوند؛ بالای تجهیزات بیرون‌زده هم قطعات تکمیلی لازم است."
+        },
+        {
+          "question": "سقف موجود برف‌گیر ندارد؛ تا زمان اصلاح چه کاری باید کرد؟",
+          "answer": "زیر لبه‌هایی که مسیر ریزش برف‌اند، به‌ویژه ورودی‌ها و پیاده‌روها، در روزهای پس از برف محصور یا مسیر رفت‌وآمد جابه‌جا شود و خودروها در آن محدوده پارک نشوند. کسی بدون تجهیزات ایمنی برای برف‌روبی روی بام نرود. هم‌زمان مدارک سقف برای طراحی برف‌گیر پیش از برف بعدی بررسی شود."
+        }
+      ],
+      "cta": {
+        "headline": "پیش از برف بعدی، لبه‌های سقف فلزی و مسیر ریزش برف را بازبینی کنید",
+        "text": "نقشه بام یا نقشه‌های کارگاهی، مشخصات ورق و کلیپ‌ها، عکس لبه‌ها و آنچه زیر آن‌ها قرار دارد را ارسال کنید تا تیم فنی سی‌پانل مسیر ریزش برف، نیاز به برف‌گیر، نوع اتصال به درز و مسیر بار تا سازه را بررسی و راهکار اجرای درست یا اصلاح را پیشنهاد کند."
+      }
+    },
+    "en": {
+      "title": "Snow Sliding Off Standing Seam Roofs: Planning Snow Guards",
+      "metaDescription": "Snow sliding off standing seam roofs is sudden and dangerous. Learn why, how snow guards clamp to the seam without piercing it, and how rows are laid out.",
+      "primaryKeyword": "snow sliding off standing seam roofs",
+      "summary": "A smooth metal standing seam roof offers snow almost no friction; only the snow's bond to the panel holds it. When sun or building heat weakens that bond from below, the whole bank releases at once, without warning, onto people, entrances, vehicles, gutters and lower roofs. The control is an engineered snow guard system clamped to the seams, with its load path checked to the structure and its layout calculated.",
+      "readingMinutes": 9,
+      "problem": {
+        "title": "A snow bank that drops off the eave all at once: a hazard that is more serious on metal roofs",
+        "body": "The early-Azar (early December) weather system, with orange warnings across most Iranian provinces, left significant snow on the roofs of halls, terminals, schools, shopping centres and industrial buildings, followed by colder and sunnier days. That is exactly when a familiar event repeats on pitched metal roofs: snow that has sat quietly for days suddenly slides as a single mass and falls off the eave within seconds. On a standing seam roof this behaviour is more pronounced. Panels run continuously from ridge to eave, there are no visible fasteners or laps on the surface, and the raised seams run parallel to the slope. The same features that keep the roof watertight and clean leave nothing in the path of sliding snow. Owners usually ask after the first incident or damage: why did the snow come down all at once? Do we need snow guards? Where, and how many rows? Can they simply be screwed to the sheet? The answers depend on how snow behaves on metal, on how the roof is attached, and on the path the load takes to the structure. They are not found by fixing a few pieces wherever seems convenient.",
+        "points": [
+          "A snow bank usually releases after the snowfall has ended, on the first sunny day or as daytime temperatures rise, when traffic under the eave has returned to normal.",
+          "Entrances, footpaths along the building, parking, equipment beside the wall and lower roofs lie in the fall path and take the impact.",
+          "Sliding snow drags, bends or tears off gutters, eave flashings and anything fixed near the edge.",
+          "Pipes, flues, vents and equipment that project through the roof act like a dam against snow sliding from upslope and take a large lateral load.",
+          "Guarding only above the entrance leaves the rest of the eave unprotected and can push snow towards places nobody expects.",
+          "A snow guard screwed through the sheet becomes a leak point itself and locks the panel's thermal movement."
+        ]
+      },
+      "cause": {
+        "title": "Negligible friction, melting from below and continuous panels: why snow releases all at once on metal",
+        "body": "The weight of snow on a pitched surface has a component parallel to the slope that pulls it downwards. On rough roofs, or roofs with laps and fastener heads, friction and these irregularities resist part of that force. On coated metal, friction is so low that snow retention design normally assumes it to be zero. What holds the snow in place is then the bond between its bottom layer and the panel, and that bond is sensitive to temperature. Melting happens from two sides: from above as the air warms, and from below through solar heat absorbed by the sheet and heat reaching the roof from the building. Once a thin film of water forms between snow and metal, the bond breaks and the whole bank moves together, like a small avalanche. The steeper the slope and the longer the panel run from ridge to eave, the greater the mass and speed of that bank. Standing seam roofs add one more factor: panels float on sliding clips so they can expand and contract freely, and each panel is usually locked to the structure at a single fixed-point zone. When a snow guard holds snow back, the force parallel to the slope accumulates through the seam and panel and reaches the fixed point, then the clips, fasteners and purlins. A snow guard is a load chain, and its capacity is set by the weakest link, not just by the part visible on the roof.",
+        "points": [
+          "A steep slope and a long panel run increase the mass and acceleration of a sliding snow bank.",
+          "Solar gain and heat escaping from a poorly insulated building warm the sheet from below and weaken the snow's bond.",
+          "Standing seams run parallel to the slope and, unlike lapped or through-fastened roofs, create no irregularity in the snow's path.",
+          "On a floating roof the snow guard load reaches the fixed point through the panel; if the fixed point, clips and purlins are not checked for it, the chain fails elsewhere.",
+          "A penetrating snow guard on a panel designed for thermal movement both destroys the weatherproofing and restrains the panel.",
+          "If the structure was designed assuming snow would slide off a smooth surface and leave less load, adding snow guards changes that assumption and the structure must be rechecked."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of snow sliding and the snow guard load path on a standing seam roof (pending verification)",
+        "description": "The verified diagram should show, in a section at the eave, the snow bank, the water film between snow and panel and the direction of sliding, alongside a snow guard clamped to the raised seam and a load arrow running from the seam into the panel, fixed point, clips and purlin. A roof plan should show guard rows along the full length of the eave, additional rows upslope and extra pieces above pipes and projecting equipment. This technical asset is still pending verification.",
+        "callouts": [
+          "Water film between snow and panel, and sliding direction",
+          "Snow guard clamp on the seam without piercing the panel",
+          "Load path to the fixed point, clips and purlin",
+          "Rows along the full eave and above equipment"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for controlling snow sliding off standing seam roofs",
+        "steps": [
+          {
+            "title": "Identify the fall path and what lies below each eave",
+            "description": "Each roof edge is reviewed on the plan to record what lies beneath it: an entrance, a footpath, parking, equipment, a lower roof, or an area that can be fenced off in winter. This decides where snow must be held on the roof and where controlled shedding into a closed zone is acceptable."
+          },
+          {
+            "title": "Review the snow load and structural assumptions",
+            "description": "The design snow load for the site, drift against walls and higher roofs, and whether the structural calculations assumed snow would slide off are reviewed with the structural engineer. Snow guards are added only when the structure is adequate for the snow that will stay on the roof."
+          },
+          {
+            "title": "Select a system matched to the panel profile",
+            "description": "A clamp-on snow guard is chosen that has been tested on the seam of the same profile and material and does not pierce the panel. Clamp pull-test data parallel to the slope is obtained from the manufacturer; results for one profile are not transferred to another, and adhesive or through-fastened pieces are ruled out."
+          },
+          {
+            "title": "Lay out the rows and follow the load path",
+            "description": "The first row is placed close to the eave along its full length, and the number and spacing of rows upslope are calculated by comparing the design snow load with the allowable capacity of each clamp, with a safety factor. Extra pieces are provided above pipes and projecting equipment, and the fixed point, clips and purlins are checked for the accumulated load. The result is recorded on the shop drawings."
+          },
+          {
+            "title": "Control installation on site",
+            "description": "Clamp positions are set out according to the shop drawings and set screws are tightened to the manufacturer's torque so the clamp does not slip on the seam and the coating is not scratched. Foot traffic on the panels uses defined routes only, and each installed row is recorded."
+          },
+          {
+            "title": "Winter operation and inspection",
+            "description": "Before the snow season, clamp tightness and movement, gutters and eave flashings are inspected. After heavy snow, the area under eaves without snow guards stays fenced off until the snow has come down, and snow clearing is done only with safety equipment and defined access. On an existing roof, the panel profile, clip type and fixed-point location are assessed before any snow guards are added."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Why does snow slide off a standing seam roof all at once, but not off some other roofs?",
+          "answer": "Because there is almost no friction on smooth metal, and snow is held only by the bond of its bottom layer to the panel. When sun or building heat melts that layer, the whole bank releases together. On rough, lapped or through-fastened roofs the irregularities hold the snow in pieces, so shedding is more gradual."
+        },
+        {
+          "question": "Can snow guards be screwed through a standing seam panel?",
+          "answer": "It is not recommended. A standing seam panel is designed to move thermally on concealed clips, and any screw through the sheet is both a leak point and a restraint on that movement. The correct approach is a clamp-on snow guard fixed to the raised seam and tested for that profile."
+        },
+        {
+          "question": "Is it enough to fit snow guards only above the entrance?",
+          "answer": "Usually not. Snow slides along the whole eave, and local protection leaves the rest of the edge exposed; it may even divert snow to the sides of the entrance. The correct logic is a continuous row along the full length of every eave with people or equipment below."
+        },
+        {
+          "question": "Don't snow guards increase the snow load on the roof?",
+          "answer": "Snow guards do not create more snow, but they keep snow on the roof that might otherwise have slid off. If the structure was designed for the full site snow load, this stays within the design; if the calculations assumed less load because snow would slide off a smooth surface, the structural engineer must recheck before installation."
+        },
+        {
+          "question": "How many rows of snow guards are needed, and how far apart?",
+          "answer": "There is no single number for every roof. The number and spacing of rows come from comparing the design snow load, slope and panel length with the tested allowable capacity of the clamp on that profile. The first row sits close to the eave and further rows are usually spread over the lower half of the slope, with extra pieces above projecting equipment."
+        },
+        {
+          "question": "Our existing roof has no snow guards. What should we do until it is corrected?",
+          "answer": "Fence off the areas under eaves where snow falls, especially entrances and footpaths, in the days after snow, or reroute pedestrian traffic, and keep vehicles from parking there. Nobody should go onto the roof to clear snow without safety equipment. In parallel, have the roof documents reviewed so snow guards can be designed before the next snowfall."
+        }
+      ],
+      "cta": {
+        "headline": "Before the next snowfall, review your metal roof eaves and where the snow will fall",
+        "text": "Send the roof plan or shop drawings, panel and clip data, and photos of the eaves and what lies below them, and SIPANEL's technical team will review the snow fall path, the need for snow guards, the seam attachment and the load path to the structure, and propose a correct installation or correction approach."
+      }
+    },
+    "ar": {
+      "title": "انزلاق الثلج عن سقف ستاندينغ سيم: أين وكيف تُركَّب مصدّات الثلج؟",
+      "metaDescription": "انزلاق الثلج عن سقف ستاندينغ سيم مفاجئ وخطير. تعرّف على سببه وكيف تُثبَّت مصدّات الثلج على الدرز دون ثقب اللوح وكيف يُحدَّد توزيع صفوفها.",
+      "primaryKeyword": "انزلاق الثلج عن سقف ستاندينغ سيم",
+      "summary": "السطح المعدني الأملس لسقف ستاندينغ سيم لا يوفّر للثلج احتكاكاً يُذكر، ولا يثبّته إلا التصاقه باللوح. وعندما تُضعف الشمس أو حرارة المبنى هذا الالتصاق من الأسفل، تنفلت الكتلة كلها دفعة واحدة ودون إنذار على المارّة والمداخل والسيارات والمزاريب والأسطح المنخفضة. والحل نظام مصدّات ثلج مُصمَّم هندسياً يُثبَّت بملازم على الدرزات، مع التحقق من مسار الحمل حتى الهيكل وحساب توزيع الصفوف.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "كتلة ثلج تسقط من حافة السقف دفعة واحدة: خطر أشدّ على الأسقف المعدنية",
+        "body": "خلّف المنخفض الجوي في مطلع ديسمبر، مع إنذارات برتقالية في معظم المحافظات الإيرانية، ثلوجاً كثيفة على أسطح القاعات والمحطات والمدارس والمراكز التجارية والمباني الصناعية، تلتها أيام أبرد وأكثر شمساً. وهذا بالضبط هو الوقت الذي يتكرر فيه حدث مألوف على الأسقف المعدنية المائلة: ثلج بقي هادئاً أياماً ينزلق فجأة ككتلة واحدة ويسقط عن الحافة خلال ثوانٍ. وفي سقف ستاندينغ سيم يكون هذا السلوك أوضح؛ فالألواح ممتدة دون انقطاع من القمة إلى الحافة، ولا تظهر على السطح براغٍ أو تراكبات، والدرزات القائمة موازية للميل. والخصائص نفسها التي تُبقي السقف محكماً ونظيفاً لا تترك أي عائق في طريق الثلج المنزلق. وعادةً ما يسأل المشغّل بعد أول حادث أو ضرر: لماذا سقط الثلج دفعة واحدة؟ هل نحتاج إلى مصدّات ثلج؟ أين وكم صفاً؟ وهل يمكن تثبيتها بالبراغي على اللوح؟ وتتوقف الإجابات على سلوك الثلج فوق المعدن، وعلى طريقة تثبيت السقف، وعلى المسار الذي يسلكه الحمل حتى الهيكل، ولا تأتي من تركيب بضع قطع حيثما بدا ذلك مناسباً.",
+        "points": [
+          "تنفلت كتلة الثلج عادةً بعد توقف الهطول، في أول يوم مشمس أو مع ارتفاع حرارة النهار، أي حين تعود الحركة تحت الحافة إلى طبيعتها.",
+          "المداخل والممرات المحاذية للمبنى ومواقف السيارات والمعدات بجوار الجدار والأسطح المنخفضة تقع في مسار السقوط وتتلقى الصدمة.",
+          "يجرّ الثلج المنزلق المزاريب وألواح الحافة وكل ما هو مثبّت قرب الحافة، فيثنيها أو يقتلعها.",
+          "الأنابيب والمداخن والفتحات والمعدات البارزة من السقف تعمل كسدّ أمام الثلج المنزلق من الأعلى وتتحمّل حملاً جانبياً كبيراً.",
+          "حماية المدخل وحده تترك بقية الحافة دون حماية، وقد تدفع الثلج نحو أماكن لا يتوقعها أحد.",
+          "مصدّ الثلج المثبّت بالبراغي عبر اللوح يصبح هو نفسه نقطة تسرّب ويقيّد الحركة الحرارية للوح."
+        ]
+      },
+      "cause": {
+        "title": "احتكاك ضئيل وذوبان من الأسفل وألواح متصلة: لماذا ينفلت الثلج دفعة واحدة على المعدن",
+        "body": "لوزن الثلج على سطح مائل مركّبة موازية للميل تسحبه نحو الأسفل. وعلى الأسقف الخشنة أو ذات التراكبات ورؤوس البراغي، يقاوم الاحتكاك وهذه النتوءات جزءاً من تلك القوة. أما على المعدن المطلي فالاحتكاك منخفض إلى حدّ أن تصميم أنظمة حجز الثلج يفترضه عادةً صفراً. وعندها يكون ما يثبّت الثلج هو التصاق طبقته السفلى باللوح، وهذا الالتصاق حسّاس للحرارة. ويحدث الذوبان من جهتين: من الأعلى مع دفء الهواء، ومن الأسفل بفعل حرارة الشمس التي يمتصها اللوح والحرارة الواصلة إلى السقف من المبنى. وما إن تتكوّن طبقة رقيقة من الماء بين الثلج والمعدن حتى ينقطع الالتصاق وتتحرك الكتلة كلها معاً كانهيار ثلجي صغير. وكلما زاد الميل وطال اللوح من القمة إلى الحافة، زادت كتلة الثلج المنزلق وسرعته. ويضيف سقف ستاندينغ سيم عاملاً آخر: فالألواح عائمة على مشابك منزلقة لتتمدد وتنكمش بحرية، وكل لوح يُقفل عادةً بالهيكل عند منطقة تثبيت واحدة تُسمّى النقطة الثابتة. فعندما يحجز مصدّ الثلج الثلج، تتراكم القوة الموازية للميل عبر الدرز واللوح لتصل إلى النقطة الثابتة ثم إلى المشابك والبراغي والمدادات. فمصدّ الثلج سلسلة أحمال، وتحدّد قدرتَها أضعفُ حلقة فيها، لا القطعة الظاهرة على السقف فقط.",
+        "points": [
+          "الميل الحاد وطول اللوح يزيدان كتلة الثلج المنزلق وتسارعه.",
+          "الكسب الشمسي والحرارة المتسرّبة من مبنى ضعيف العزل يسخّنان اللوح من الأسفل ويُضعفان التصاق الثلج.",
+          "الدرزات القائمة موازية للميل، وعلى خلاف الأسقف ذات التراكبات أو البراغي الظاهرة لا تُحدث أي نتوء في طريق الثلج.",
+          "في السقف العائم يصل حمل مصدّ الثلج إلى النقطة الثابتة عبر اللوح؛ وإن لم تُفحص النقطة الثابتة والمشابك والمدادات لهذا الحمل، تنكسر السلسلة في مكان آخر.",
+          "مصدّ الثلج الذي يثقب لوحاً مصمَّماً للحركة الحرارية يُفسد العزل المائي ويقيّد حركة اللوح في آن واحد.",
+          "إذا صُمّم الهيكل على افتراض أن الثلج سينزلق عن السطح الأملس فيبقى حمل أقل، فإن إضافة مصدّات الثلج تغيّر هذا الافتراض ويجب إعادة فحص الهيكل."
+        ]
+      },
+      "visual": {
+        "title": "مخطط انزلاق الثلج ومسار حمل مصدّ الثلج على سقف ستاندينغ سيم (قيد التحقق)",
+        "description": "يجب أن يُظهر المخطط المعتمد، في مقطع عند الحافة، كتلة الثلج وطبقة الماء بين الثلج واللوح واتجاه الانزلاق، وإلى جانبها مصدّ ثلج مثبّتاً بملزمة على الدرز القائم وسهم الحمل من الدرز إلى اللوح والنقطة الثابتة والمشابك والمدادة. كما يجب أن يُظهر مسقط السقف صفوف المصدّات على كامل طول الحافة وصفوفاً إضافية في الأعلى وقطعاً إضافية فوق الأنابيب والمعدات البارزة. هذا الأصل الفني لا يزال قيد التحقق.",
+        "callouts": [
+          "طبقة الماء بين الثلج واللوح واتجاه الانزلاق",
+          "ملزمة مصدّ الثلج على الدرز دون ثقب اللوح",
+          "مسار الحمل إلى النقطة الثابتة والمشابك والمدادة",
+          "صفوف على كامل الحافة وفوق المعدات"
+        ]
+      },
+      "execution": {
+        "title": "منهجية سيبانل للتحكم في انزلاق الثلج عن سقف ستاندينغ سيم",
+        "steps": [
+          {
+            "title": "تحديد مسار السقوط وما يقع تحت كل حافة",
+            "description": "تُراجَع كل حافة على المسقط لتسجيل ما يقع تحتها: مدخل أو ممر أو موقف سيارات أو معدات أو سطح منخفض أو منطقة يمكن تسييجها في الشتاء. وعلى هذا الأساس يُقرَّر أين يجب حجز الثلج على السقف وأين يُقبل سقوطه المضبوط داخل منطقة مغلقة."
+          },
+          {
+            "title": "مراجعة حمل الثلج وافتراضات الهيكل",
+            "description": "يُراجَع مع المهندس الإنشائي حمل الثلج التصميمي للموقع، وتراكم الثلج بجوار الجدران والأسطح الأعلى، وما إذا كانت حسابات الهيكل قد افترضت انزلاق الثلج. ولا تُضاف مصدّات الثلج إلا إذا كان الهيكل كافياً للثلج الذي سيبقى على السقف."
+          },
+          {
+            "title": "اختيار نظام مناسب لمقطع اللوح",
+            "description": "يُختار مصدّ ثلج بملزمة اختُبرت على درز المقطع نفسه والمادة نفسها ولا يثقب اللوح. وتُؤخذ من المصنّع بيانات اختبار سحب الملزمة في الاتجاه الموازي للميل؛ ولا تُعمَّم نتائج مقطع على مقطع آخر، وتُستبعد القطع اللاصقة أو المثبّتة بالبراغي عبر اللوح."
+          },
+          {
+            "title": "توزيع الصفوف وتتبّع مسار الحمل",
+            "description": "يُوضع الصف الأول قرب الحافة وعلى كامل طولها، ويُحسب عدد الصفوف الأعلى والمسافات بينها بمقارنة حمل الثلج التصميمي بالقدرة المسموح بها لكل ملزمة مع معامل أمان. وتُضاف قطع تكميلية فوق الأنابيب والمعدات البارزة، وتُفحص النقطة الثابتة والمشابك والمدادات للحمل المتراكم. وتُسجَّل النتيجة على المخططات التنفيذية."
+          },
+          {
+            "title": "ضبط التركيب في الموقع",
+            "description": "تُوقَّع مواضع الملازم وفق المخططات التنفيذية، وتُشدّ براغي الضغط بعزم الشدّ الذي يحدده المصنّع كي لا تنزلق الملزمة على الدرز ولا يُخدش طلاء اللوح. ويقتصر المشي على الألواح على مسارات محددة، ويُسجَّل كل صف بعد تركيبه."
+          },
+          {
+            "title": "التشغيل والفحص الشتوي",
+            "description": "قبل موسم الثلج يُفحص إحكام الملازم وأي إزاحة فيها، إضافةً إلى المزاريب وألواح الحافة. وبعد الثلج الكثيف تبقى المنطقة تحت الحواف الخالية من المصدّات مسيّجة حتى يسقط الثلج، ولا تُزال الثلوج إلا بمعدات السلامة ووصول محدد. وفي السقف القائم يُقيَّم مقطع اللوح ونوع المشابك وموقع النقطة الثابتة قبل إضافة أي مصدّات."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "لماذا ينزلق الثلج عن سقف ستاندينغ سيم دفعة واحدة بينما لا يحدث ذلك في أسقف أخرى؟",
+          "answer": "لأن الاحتكاك على المعدن الأملس شبه معدوم، والثلج متماسك فقط بالتصاق طبقته السفلى باللوح. وعندما تذيب الشمس أو حرارة المبنى هذه الطبقة تنفلت الكتلة كلها معاً. أما على الأسقف الخشنة أو ذات التراكبات أو البراغي الظاهرة فتحجز النتوءات الثلج قطعاً، فيكون تساقطه تدريجياً أكثر."
+        },
+        {
+          "question": "هل يمكن تثبيت مصدّات الثلج بالبراغي عبر لوح ستاندينغ سيم؟",
+          "answer": "لا يُنصح بذلك. فلوح ستاندينغ سيم مصمَّم ليتحرك حرارياً على مشابك مخفية، وكل برغي يخترق اللوح هو نقطة تسرّب وقيد على هذه الحركة في آن واحد. والطريقة الصحيحة مصدّ ثلج بملزمة تُثبَّت على الدرز القائم ومختبَرة لذلك المقطع."
+        },
+        {
+          "question": "هل يكفي تركيب مصدّات الثلج فوق المدخل فقط؟",
+          "answer": "غالباً لا. فالثلج ينزلق على طول الحافة كلها، والحماية الموضعية تترك بقية الحافة مكشوفة، بل قد تحرف الثلج إلى جانبي المدخل. والمنطق الصحيح صف متصل على كامل طول كل حافة يوجد تحتها أشخاص أو معدات."
+        },
+        {
+          "question": "ألا تزيد مصدّات الثلج حمل الثلج على السقف؟",
+          "answer": "مصدّات الثلج لا تُنتج ثلجاً إضافياً، لكنها تُبقي على السقف ثلجاً كان يمكن أن ينزلق. فإذا صُمّم الهيكل لكامل حمل الثلج في الموقع يبقى ذلك ضمن التصميم؛ أما إذا افترضت الحسابات حملاً أقل لأن الثلج سينزلق عن السطح الأملس، فيجب أن يعيد المهندس الإنشائي الفحص قبل التركيب."
+        },
+        {
+          "question": "كم صفاً من مصدّات الثلج نحتاج، وما المسافة بينها؟",
+          "answer": "لا يوجد رقم واحد لكل الأسقف. فعدد الصفوف والمسافات بينها ينتج عن مقارنة حمل الثلج التصميمي والميل وطول اللوح بالقدرة المسموح بها المختبَرة للملزمة على ذلك المقطع. ويوضع الصف الأول قرب الحافة وتتوزع الصفوف التالية عادةً على النصف السفلي من الميل، مع قطع إضافية فوق المعدات البارزة."
+        },
+        {
+          "question": "سقفنا القائم بلا مصدّات ثلج؛ ماذا نفعل حتى يتم إصلاحه؟",
+          "answer": "تُسيَّج المناطق الواقعة تحت الحواف التي يسقط منها الثلج، خصوصاً المداخل والممرات، في الأيام التالية للثلج، أو يُحوَّل مسار المشاة، ويُمنع وقوف السيارات فيها. ولا يصعد أحد إلى السقف لإزالة الثلج دون معدات سلامة. وبالتوازي تُراجَع مستندات السقف لتصميم مصدّات الثلج قبل الهطول التالي."
+        }
+      ],
+      "cta": {
+        "headline": "قبل الثلج القادم، راجعوا حواف السقف المعدني ومسار سقوط الثلج",
+        "text": "أرسلوا مسقط السقف أو المخططات التنفيذية وبيانات الألواح والمشابك وصوراً للحواف وما يقع تحتها، ليراجع الفريق الفني في سيبانل مسار سقوط الثلج والحاجة إلى مصدّات الثلج وطريقة تثبيتها على الدرز ومسار الحمل حتى الهيكل، ويقترح أسلوب التنفيذ أو التصحيح المناسب."
+      }
+    },
+    "ru": {
+      "title": "Сход снега с фальцевой кровли: где и как ставить снегозадержатели",
+      "metaDescription": "Сход снега с фальцевой кровли внезапен и опасен. Узнайте, почему так происходит, как снегозадержатели крепятся к фальцу без прокола листа и как размещать ряды.",
+      "primaryKeyword": "сход снега с фальцевой кровли",
+      "summary": "Гладкий металл фальцевой кровли почти не создаёт трения, и снег держится только сцеплением с листом. Когда солнце или тепло здания ослабляет это сцепление снизу, весь пласт срывается разом и без предупреждения на людей, входы, автомобили, водостоки и нижние кровли. Решение — рассчитанная система снегозадержателей на зажимах по фальцам с проверенным путём нагрузки до конструкции и рассчитанной раскладкой рядов.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "Снежный пласт, срывающийся с карниза разом: опасность, которая серьёзнее на металлических кровлях",
+        "body": "Циклон начала месяца азар (начало декабря) с оранжевыми предупреждениями в большинстве провинций Ирана оставил значительный снег на кровлях залов, терминалов, школ, торговых центров и промышленных зданий, а за ним пришли более холодные и солнечные дни. Именно тогда на скатных металлических кровлях повторяется знакомое событие: снег, спокойно пролежавший несколько дней, внезапно соскальзывает единым пластом и за секунды падает с карниза. На фальцевой кровле это проявляется сильнее. Листы идут без перерыва от конька до карниза, на поверхности нет видимого крепежа и нахлёстов, а стоячие фальцы параллельны скату. Те же свойства, которые делают кровлю герметичной и чистой, не оставляют на пути снега никаких препятствий. Эксплуатирующая организация обычно спрашивает после первого инцидента или повреждения: почему снег сошёл разом? Нужны ли снегозадержатели? Где и сколько рядов? Можно ли просто прикрутить их к листу? Ответы зависят от поведения снега на металле, от способа крепления кровли и от пути, по которому нагрузка доходит до конструкции. Их не получить, установив несколько элементов там, где показалось удобно.",
+        "points": [
+          "Пласт обычно срывается после окончания снегопада, в первый солнечный день или при дневном потеплении, когда движение под карнизом уже вернулось к обычному.",
+          "Входы, тротуары вдоль здания, парковка, оборудование у стены и нижние кровли оказываются на траектории падения и принимают удар.",
+          "Сходящий снег тянет, гнёт или срывает водостоки, карнизные планки и всё, что закреплено у края.",
+          "Трубы, дымоходы, вентиляционные выходы и оборудование, выступающие из кровли, работают как плотина для снега, скользящего сверху, и получают большую боковую нагрузку.",
+          "Защита только над входом оставляет остальной карниз без защиты и может отводить снег туда, где его никто не ждёт.",
+          "Снегозадержатель, прикрученный сквозь лист, сам становится точкой протечки и блокирует температурное перемещение листа."
+        ]
+      },
+      "cause": {
+        "title": "Ничтожное трение, таяние снизу и сплошные листы: почему снег на металле срывается разом",
+        "body": "Вес снега на скате имеет составляющую, параллельную уклону, которая тянет его вниз. На шероховатых кровлях или кровлях с нахлёстами и головками крепежа трение и эти неровности воспринимают часть этой силы. На металле с покрытием трение настолько мало, что при проектировании снегозадержания его обычно принимают равным нулю. Тогда снег держится только за счёт сцепления нижнего слоя с листом, а это сцепление чувствительно к температуре. Таяние идёт с двух сторон: сверху при потеплении воздуха и снизу за счёт солнечного тепла, поглощённого листом, и тепла, поступающего к кровле из здания. Как только между снегом и металлом образуется тонкая плёнка воды, сцепление нарушается и весь пласт движется вместе, как небольшая лавина. Чем круче скат и длиннее лист от конька до карниза, тем больше масса и скорость пласта. У фальцевой кровли есть ещё один фактор: листы «плавают» на подвижных кляммерах, чтобы свободно расширяться и сжиматься, и каждый лист обычно жёстко закреплён к конструкции только в одной зоне — неподвижной точке. Когда снегозадержатель удерживает снег, сила, параллельная скату, накапливается через фальц и лист и приходит в неподвижную точку, а затем в кляммеры, крепёж и прогоны. Снегозадержатель — это цепочка передачи нагрузки, и её несущую способность определяет самое слабое звено, а не только видимый на кровле элемент.",
+        "points": [
+          "Крутой скат и большая длина листа увеличивают массу и ускорение сходящего пласта.",
+          "Солнечный нагрев и тепло, уходящее из плохо утеплённого здания, греют лист снизу и ослабляют сцепление снега.",
+          "Стоячие фальцы параллельны скату и, в отличие от кровель с нахлёстами или сквозным крепежом, не создают никаких неровностей на пути снега.",
+          "На плавающей кровле нагрузка от снегозадержателя через лист приходит в неподвижную точку; если неподвижная точка, кляммеры и прогоны на неё не проверены, цепочка разрушится в другом месте.",
+          "Снегозадержатель с проколом листа, рассчитанного на температурные перемещения, одновременно нарушает герметичность и ограничивает движение листа.",
+          "Если конструкция рассчитана в предположении, что снег соскользнёт с гладкой поверхности и нагрузка будет меньше, установка снегозадержателей меняет это допущение и конструкцию нужно перепроверить."
+        ]
+      },
+      "visual": {
+        "title": "Схема схода снега и пути нагрузки от снегозадержателя на фальцевой кровле (ожидает проверки)",
+        "description": "Проверенная схема должна показывать в разрезе у карниза снежный пласт, водяную плёнку между снегом и листом и направление скольжения, а рядом — снегозадержатель, закреплённый зажимом на стоячем фальце, и стрелку нагрузки от фальца к листу, неподвижной точке, кляммерам и прогону. На плане кровли должны быть видны ряды снегозадержателей по всей длине карниза, дополнительные ряды выше по скату и дополнительные элементы над трубами и выступающим оборудованием. Этот технический материал ещё ожидает проверки.",
+        "callouts": [
+          "Водяная плёнка между снегом и листом и направление скольжения",
+          "Зажим снегозадержателя на фальце без прокола листа",
+          "Путь нагрузки к неподвижной точке, кляммерам и прогону",
+          "Ряды по всему карнизу и над оборудованием"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL по контролю схода снега с фальцевой кровли",
+        "steps": [
+          {
+            "title": "Определение траектории падения и того, что находится под каждым карнизом",
+            "description": "Каждый край кровли рассматривается на плане, чтобы зафиксировать, что под ним: вход, тротуар, парковка, оборудование, нижняя кровля или зона, которую можно оградить на зиму. На этой основе решается, где снег нужно удерживать на кровле, а где допустим контролируемый сброс в закрытую зону."
+          },
+          {
+            "title": "Проверка снеговой нагрузки и допущений расчёта конструкции",
+            "description": "Вместе с инженером-конструктором проверяются расчётная снеговая нагрузка площадки, снеговые мешки у стен и более высоких кровель и то, предполагал ли расчёт конструкции сход снега. Снегозадержатели добавляются только тогда, когда конструкция способна нести снег, который останется на кровле."
+          },
+          {
+            "title": "Выбор системы под профиль листа",
+            "description": "Выбирается зажимной снегозадержатель, испытанный на фальце того же профиля и материала и не прокалывающий лист. У производителя запрашиваются данные испытаний зажима на сдвиг параллельно скату; результаты для одного профиля не переносятся на другой, а клеевые элементы и элементы со сквозным крепежом исключаются."
+          },
+          {
+            "title": "Раскладка рядов и отслеживание пути нагрузки",
+            "description": "Первый ряд размещается у карниза по всей его длине, а количество рядов выше по скату и расстояние между ними рассчитываются сравнением расчётной снеговой нагрузки с допустимой несущей способностью каждого зажима с коэффициентом запаса. Над трубами и выступающим оборудованием предусматриваются дополнительные элементы, а неподвижная точка, кляммеры и прогоны проверяются на накопленную нагрузку. Результат фиксируется на рабочих чертежах."
+          },
+          {
+            "title": "Контроль монтажа на объекте",
+            "description": "Положение зажимов размечается по рабочим чертежам, прижимные винты затягиваются с моментом, указанным производителем, чтобы зажим не проскальзывал по фальцу и не повреждал покрытие. Перемещение по листам — только по заданным маршрутам, каждый смонтированный ряд фиксируется."
+          },
+          {
+            "title": "Зимняя эксплуатация и осмотр",
+            "description": "Перед снежным сезоном проверяются затяжка и смещение зажимов, водостоки и карнизные планки. После сильного снегопада зона под карнизами без снегозадержателей остаётся огороженной до схода снега, а очистка кровли выполняется только со страховочным оборудованием и по заданным маршрутам доступа. На существующей кровле перед установкой снегозадержателей оцениваются профиль листа, тип кляммеров и положение неподвижной точки."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Почему снег с фальцевой кровли сходит разом, а с некоторых других кровель — нет?",
+          "answer": "Потому что на гладком металле трения почти нет, и снег держится только за счёт сцепления нижнего слоя с листом. Когда солнце или тепло здания подтапливает этот слой, весь пласт срывается вместе. На шероховатых кровлях, кровлях с нахлёстами или сквозным крепежом неровности удерживают снег частями, и сход идёт постепеннее."
+        },
+        {
+          "question": "Можно ли прикрутить снегозадержатели сквозь лист фальцевой кровли?",
+          "answer": "Не рекомендуется. Фальцевый лист рассчитан на температурные перемещения на скрытых кляммерах, и любой винт сквозь лист — это одновременно точка протечки и ограничение этого движения. Правильное решение — зажимной снегозадержатель, закреплённый на стоячем фальце и испытанный для данного профиля."
+        },
+        {
+          "question": "Достаточно ли поставить снегозадержатели только над входом?",
+          "answer": "Как правило, нет. Снег сходит по всей длине карниза, и локальная защита оставляет остальной край открытым; она даже может отводить снег в стороны от входа. Правильная логика — сплошной ряд по всей длине каждого карниза, под которым находятся люди или оборудование."
+        },
+        {
+          "question": "Не увеличивают ли снегозадержатели снеговую нагрузку на кровлю?",
+          "answer": "Снегозадержатели не создают дополнительного снега, но удерживают на кровле снег, который мог бы соскользнуть. Если конструкция рассчитана на полную снеговую нагрузку площадки, это остаётся в пределах проекта; если же расчёт принимал меньшую нагрузку, предполагая сход снега с гладкой поверхности, инженер-конструктор должен перепроверить её до монтажа."
+        },
+        {
+          "question": "Сколько рядов снегозадержателей нужно и на каком расстоянии?",
+          "answer": "Единого числа для всех кровель нет. Количество рядов и шаг между ними определяются сравнением расчётной снеговой нагрузки, уклона и длины листа с испытанной допустимой несущей способностью зажима на данном профиле. Первый ряд ставится у карниза, следующие обычно распределяются по нижней половине ската, плюс дополнительные элементы над выступающим оборудованием."
+        },
+        {
+          "question": "На существующей кровле нет снегозадержателей. Что делать до исправления?",
+          "answer": "В дни после снегопада огородить зоны под карнизами, с которых падает снег, особенно входы и тротуары, или перенаправить пешеходов и не допускать парковки там автомобилей. Никто не должен подниматься на кровлю для очистки снега без страховочного оборудования. Параллельно стоит отдать документацию кровли на проверку, чтобы спроектировать снегозадержание до следующего снегопада."
+        }
+      ],
+      "cta": {
+        "headline": "До следующего снегопада проверьте карнизы металлической кровли и траекторию схода снега",
+        "text": "Пришлите план кровли или рабочие чертежи, данные по листам и кляммерам, фотографии карнизов и того, что под ними, и технический отдел SIPANEL проверит траекторию схода снега, необходимость снегозадержателей, способ крепления к фальцу и путь нагрузки до конструкции и предложит правильное решение монтажа или исправления."
+      }
+    }
+  }
+}
