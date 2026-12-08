@@ -1,0 +1,440 @@
+{
+  "slug": "etfe-cushion-snow-load-power-outage-pressure",
+  "category": "etfe_systems",
+  "status": "published",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "faqIds": [
+    "does-cushion-deflate-immediately",
+    "can-etfe-cushion-carry-snow",
+    "what-is-snow-mode-pressure",
+    "generator-or-ups-for-air-unit",
+    "should-snow-be-cleared-from-etfe",
+    "before-announced-outage-checklist"
+  ],
+  "relatedProjects": [],
+  "relatedInsights": [
+    "etfe-cushion-hail-puncture-inspection-repair",
+    "retractable-roof-power-outage-stuck-mid-travel"
+  ],
+  "relatedResources": [],
+  "trend": {
+    "topic": "Snow, blizzard and frost warnings across Iran from 17 Azar 1405 amid ongoing scheduled power outages: ETFE cushion roofs under snow when the air unit loses power",
+    "rationale": "Dated Iranian headlines in the second week of Azar 1405 forecast snow, blizzard and frost from 17 Azar with orange warnings for most provinces, while daily outage timetables and reports on why outages returned kept appearing. ETFE is rotation #1; its system page treats power failure in one line and omits snow, and the existing ETFE article covers hail. This article covers snow plus outage: pressure-carried snow load, snow mode, check-valve hold time, ponding feedback, backup power, alarms, restart and a winter procedure. Mechanisms from Architen's ETFE guide, AHU data sheet and power-failure note and a 2026 JFDE paper. Persian news pages were not fetchable; their dated headlines were the signal.",
+    "observedAt": "2026-12-08",
+    "sources": [
+      "https://www.eghtesadnews.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%B1-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7-61/820984-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D8%A8%D8%B1%D9%81-%DB%8C%D8%AE%D8%A8%D9%86%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
+      "https://www.iranjib.ir/shownews/150736/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-31-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1/",
+      "https://www.hamshahrionline.ir/news/1088576/%DA%86%D8%B1%D8%A7-%D8%AE%D8%A7%D9%85%D9%88%D8%B4%DB%8C-%D9%87%D8%A7-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA",
+      "https://www.eghtesadonline.com/fa/news/2178419/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%AE%D8%A7%D9%85%D9%88%D8%B4%DB%8C-%D9%87%D8%A7-%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A2%D8%B0%D8%B1-1405-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%BE%DB%8C%D8%A7%D9%85%DA%A9-%D9%87%D8%A7%DB%8C-%D9%82%D8%B7%D8%B9-%D8%A8%D8%B1%D9%82-%D8%A8%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D8%B1%D8%B3%DB%8C%D8%AF",
+      "https://tasvirefardaa.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-2/6293-%D8%AC%D8%AF%D9%88%D9%84-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A8%D8%B1%D9%82-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%AE%D8%A7%D9%85%D9%88%D8%B4%DB%8C-%D8%A8%D8%B1%D9%82-%D9%85%D8%AD%D9%84%D9%87-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%D8%A8%D8%A8%DB%8C%D9%86%DB%8C%D8%AF",
+      "https://www.architen.com/wp-content/uploads/2022/01/Architen-ETFE-System-Guide-to-Design-3.pdf",
+      "https://www.architen.com/wp-content/uploads/2022/02/Architen-ETFE-data-sheet-AHU.pdf",
+      "https://www.architen.com/2012/09/the-effects-of-a-power-failure-on-an-etfe-cushion-roof/",
+      "https://jfde.eu/index.php/jfde/article/download/358/277/4070"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "بالشتک ETFE زیر برف؛ وقتی قطع برق فشار هوا را می‌گیرد",
+      "metaDescription": "بالشتک ETFE زیر برف به فشار هوا تکیه دارد. بخوانید قطع برق چه اثری بر حالت برفی، شیر یک‌طرفه و تجمع برف دارد و پیش از خاموشی بعدی چه باید آزمایش شود.",
+      "primaryKeyword": "بالشتک ETFE زیر برف",
+      "summary": "بالشتک ETFE بار برف را با فشار هوای داخلی و کشش فویل تحمل می‌کند؛ پس در برف، واحد تأمین هوا بخشی از سازه است. با قطع برق، شیرهای یک‌طرفه فشار را فقط مدتی محدود نگه می‌دارند و سپس بالشتک نرم می‌شود و برف و آب در گودی جمع می‌شود. در زمستانی که خاموشی‌ها با برف هم‌زمان شده، برق پشتیبان، هشدار از راه دور و دستورالعمل برفی باید پیش از برف بعدی آزمایش شوند.",
+      "readingMinutes": 9,
+      "problem": {
+        "title": "برف سنگین و خاموشی برنامه‌ریزی‌شده در یک هفته؛ سناریویی که سقف بالشتکی باید برای آن آماده باشد",
+        "body": "از سه‌شنبه هفدهم آذر، پیش‌بینی‌های هواشناسی از بارش برف، کولاک و یخبندان در بخش بزرگی از کشور و هشدار نارنجی برای بیشتر استان‌ها خبر داده‌اند. هم‌زمان، جدول‌های روزانه خاموشی برای تهران و استان‌های دیگر همچنان منتشر می‌شود و قطع برق دیگر رویدادی نادر نیست، بلکه برنامه‌ای تکرارشونده است. برای بهره‌بردار آتریوم مرکز تجاری، سالن ورزشی، گلخانه یا فضای عمومی که سقف بالشتکی ETFE دارد، این هم‌زمانی معنای مشخصی دارد. بالشتک ETFE شکل و سختی خود را از هوای کم‌فشاری می‌گیرد که واحد دمنده به‌طور پیوسته تأمین می‌کند؛ پس در برف، دمنده‌ها فقط تجهیزات تأسیساتی نیستند، بلکه بخشی از سیستم باربر پوشش‌اند. ترکیب برف روی سقف و واحد هوای بی‌برق دقیقاً همان وضعیتی است که طراحان پوشش‌های پنوماتیک بیشترین حساسیت را به آن دارند. پرسش‌هایی که این روزها مطرح می‌شود روشن است: اگر برق برود، بالشتک تا کی شکل خود را حفظ می‌کند؟ آیا باید برف را پاک کرد؟ ژنراتور لازم است یا باتری کافی است؟ اگر هشدار نیمه‌شب فعال شود، چه کسی آن را می‌بیند؟ پاسخ این پرسش‌ها به هندسه پوشش، طراحی واحد هوا و آمادگی بهره‌برداری بستگی دارد و باید پیش از برف بعدی روشن شده باشد.",
+        "points": [
+          "اگر واحد هوا روی مداری باشد که برق پشتیبان ندارد، هر خاموشی اعلام‌شده یعنی توقف کامل همه دمنده‌ها، حتی اگر برف در حال باریدن باشد.",
+          "بالشتکی که زیر برف فرورفته‌تر از بالشتک‌های مجاور دیده می‌شود یا لایه بیرونی آن موج و چروک برداشته، احتمالاً فشار کافی ندارد.",
+          "برف در دره‌های بین بالشتک‌ها، کنار پروفیل‌ها و پشت دیوارهای بلندتر بیشتر می‌ماند و اگر ناودان پیرامونی یخ بزند، آب حاصل از ذوب راه خروج ندارد.",
+          "هشدار افت فشار یا قطع برق اگر فقط روی تابلوی محلی واحد هوا نمایش داده شود، در شب و روزهای تعطیل دیده نمی‌شود.",
+          "اگر واحد هوا پس از بازگشت برق خودکار راه‌اندازی نشود، بالشتک‌ها تا رسیدن اپراتور بدون هوا می‌مانند.",
+          "تلاش برای برف‌روبی از روی پوشش یا ضربه زدن به فویل از پایین با وسیله بلند، خودش منشأ سوراخ و آسیب تازه است."
+        ]
+      },
+      "cause": {
+        "title": "سختی بالشتک ETFE از هوا می‌آید؛ برف، فشار و برق یک زنجیره‌اند",
+        "body": "بالشتک ETFE از چند لایه فویل نازک تشکیل شده که در پیرامون داخل پروفیل‌های آلومینیومی مهار شده‌اند. فشار هوای داخلی لایه بیرونی را کشیده نگه می‌دارد و وقتی برف روی آن می‌نشیند، این کشش همراه با هوای محبوس بار را به پروفیل‌ها و سازه پشتیبان می‌رساند. به همین دلیل طراح، اندازه بالشتک، ضخامت لایه‌ها و انحنا را بر اساس بار برف و باد محل پروژه تعیین می‌کند. انحنای کافی کمک می‌کند برف بلغزد و آب به ناودان پیرامونی برود. در جاهایی که انحنا کم است یا برف انباشته محتمل است، راهکارهایی مانند فویل ضخیم‌تر، لایه‌های بیشتر، کابل‌های نگهدارنده زیر بالشتک و حسگر برف به کار می‌رود. حسگر برف یا ایستگاه هواشناسی به واحد هوا اجازه می‌دهد در زمان پرخطر فشار داخلی همه یا بخشی از بالشتک‌ها را بالا ببرد. نکته کلیدی این است که حالت برفی، حسگرها، هشدار و جبران نشت همگی به برق وابسته‌اند. با قطع برق، دمنده‌ها می‌ایستند و شیرهای یک‌طرفه تا جایی که ممکن است هوا را در بالشتک نگه می‌دارند. منابع سازندگان مدت این نگه‌داشت را چند ساعت و وابسته به شرایط جوی می‌دانند، اما نشت‌های جزئی، سرمای هوا و باد این زمان را کوتاه‌تر می‌کنند. وقتی فشار افت کند، لایه بیرونی زیر برف شکم می‌دهد و گودی ایجاد می‌شود. این گودی برف و آب بیشتری جمع می‌کند و همین بار اضافه، گودی را عمیق‌تر می‌کند؛ چرخه‌ای که خودبه‌خود متوقف نمی‌شود. در این وضعیت ممکن است لایه بیرونی به لایه میانی یا زیرین برسد و بار به لایه‌هایی منتقل شود که برای آن طراحی نشده‌اند، و لبه‌ها و گیره‌ها بار متمرکز بگیرند. در فضاهای گرم‌شده، گرمای داخل از طریق بالشتک به ذوب لایه تماس برف کمک می‌کند، اما آب حاصل فقط وقتی بی‌خطر است که ناودان باز باشد؛ در سایبان‌های بدون گرمایش، برف مدت بیشتری روی پوشش می‌ماند.",
+        "points": [
+          "فشار داخلی جزئی از ظرفیت باربری بالشتک است؛ هرچه فشار افت کند، برف بیشتر به‌صورت تغییرشکل، گودی و بار موضعی ظاهر می‌شود.",
+          "افزایش فشار در زمان برف فقط وقتی عمل می‌کند که دمنده، حسگر و کنترل برق داشته باشند؛ حالت برفی بدون برق وجود ندارد.",
+          "شیر یک‌طرفه افت فشار را کند می‌کند اما متوقف نمی‌کند؛ مدت نگه‌داشت به نشت‌ها، دما و باد بستگی دارد و نباید مبنای تصمیم بی‌حساب باشد.",
+          "گودی بالشتک نرم، برف و آب بیشتری جمع می‌کند و این بار اضافه گودی را عمیق‌تر می‌کند؛ هرچه واکنش دیرتر باشد، بازگرداندن شکل سخت‌تر است.",
+          "ناودان پیرامونی یخ‌زده آب حاصل از ذوب را پس می‌زند و بار را روی لبه‌ها و پروفیل‌ها نگه می‌دارد.",
+          "برق پشتیبانی که فقط در نقشه وجود دارد و هرگز زیر بار آزمایش نشده، ممکن است در اولین خاموشی برفی عمل نکند."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام زنجیره برف، فشار هوا و برق در بالشتک ETFE (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع یک بالشتک چندلایه را در سه وضعیت نشان دهد: با برق و فشار طراحی که لایه بیرونی کشیده است و برف می‌لغزد؛ در حالت برفی با فشار افزایش‌یافته؛ و پس از قطع طولانی برق که لایه بیرونی شکم داده، برف و آب در گودی جمع شده و لایه بیرونی به لایه زیرین نزدیک شده است. در کنار مقطع، مسیر برق از شبکه و برق پشتیبان تا واحد هوا، حسگر برف، شیر یک‌طرفه و مسیر ارسال هشدار نشان داده شود. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "لایه بیرونی کشیده با فشار طراحی",
+          "حالت برفی و حسگر برف",
+          "گودی و تجمع برف پس از افت فشار",
+          "برق پشتیبان، شیر یک‌طرفه و هشدار از راه دور"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای آماده‌سازی پوشش ETFE در زمستانِ برف و خاموشی",
+        "steps": [
+          {
+            "title": "بازبینی فرضیات طراحی برف",
+            "description": "مدارک طراحی بار برف محل، هندسه و انحنای بالشتک‌ها، ضخامت و تعداد لایه‌ها، وجود کابل نگهدارنده زیر بالشتک، حسگر برف و منطق افزایش فشار جمع‌آوری و بازبینی می‌شود. نقاطی که برف در آن‌ها انباشته می‌شود، مانند دره‌ها، کنار دیوار بلندتر و پشت جان‌پناه، روی نقشه مشخص می‌شوند."
+          },
+          {
+            "title": "تعیین مسیر برق واحد هوا و رفتار پس از بازگشت برق",
+            "description": "روشن می‌شود که واحد هوا روی کدام مدار است، آیا به ژنراتور با کلید انتقال وصل می‌شود و آیا کنترل و هشدار با باتری پشتیبان کار می‌کنند. رفتار واحد پس از بازگشت برق، یعنی راه‌اندازی خودکار، ترتیب روشن شدن دمنده‌ها و بازگشت به حالت پیش از قطعی، کنترل و در دستورالعمل ثبت می‌شود."
+          },
+          {
+            "title": "سرویس پیش از زمستان واحد هوا",
+            "description": "فیلترها تعویض، عملکرد همه دمنده‌ها و شیرهای یک‌طرفه بررسی، لوله‌ها و اتصالات هوا بازبینی و حسگرهای فشار و برف کالیبره می‌شوند. ارسال هشدار قطع برق و افت فشار به فرد مسئول از راه دور آزمایش می‌شود تا هشدار فقط روی تابلوی محلی نماند."
+          },
+          {
+            "title": "آزمون کنترل‌شده سناریوی خاموشی",
+            "description": "در روزی بدون برف، قطع برق به‌صورت کنترل‌شده شبیه‌سازی می‌شود: زمان انتقال به برق پشتیبان، رفتار فشار بالشتک‌ها، رسیدن هشدار و راه‌اندازی مجدد پس از وصل برق مشاهده و ثبت می‌شود. هر نقصی که در این آزمون پیدا شود، پیش از برف بعدی برطرف می‌شود."
+          },
+          {
+            "title": "دستورالعمل بهره‌برداری برفی",
+            "description": "مشخص می‌شود چه کسی هشدار را دریافت می‌کند و پیش از برف پیش‌بینی‌شده یا خاموشی اعلام‌شده چه کارهایی انجام می‌شود: بررسی سوخت و آمادگی ژنراتور، فعال بودن حالت برفی طبق دستور سازنده، باز بودن ناودان‌ها و محدود کردن دسترسی زیر زونی که افت فشار دارد. راه رفتن روی فویل و برف‌روبی با ابزار تیز ممنوع است و برف‌برداری فقط با دسترسی و روش مورد تأیید سازنده انجام می‌شود."
+          },
+          {
+            "title": "بازدید پس از برف و ثبت سوابق",
+            "description": "پس از هر برف سنگین یا خاموشی طولانی، شکل بالشتک‌ها، لبه‌ها، گیره‌ها و ناودان‌ها بررسی و سوابق فشار و کارکرد دمنده‌ها در طول قطعی با وضعیت عادی مقایسه می‌شود. بالشتکی که شکل خود را کامل بازنیافته یا دمنده‌ها را به کار طولانی واداشته، برای بازدید نزدیک و ترمیم علامت‌گذاری می‌شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "اگر برق قطع شود، بالشتک ETFE فوراً خالی می‌شود؟",
+          "answer": "نه. شیرهای یک‌طرفه واحد هوا اجازه نمی‌دهند هوا از مسیر دمنده برگردد و بالشتک‌ها برای مدتی فشار خود را نگه می‌دارند. منابع سازندگان این مدت را چند ساعت و وابسته به شرایط جوی می‌دانند. اما در برف، همین مدت محدود تعیین‌کننده است: اگر خاموشی طولانی شود یا بالشتک نشت جزئی داشته باشد، فشار پیش از پایان بارش افت می‌کند."
+        },
+        {
+          "question": "آیا سقف بالشتکی ETFE بار برف را تحمل می‌کند؟",
+          "answer": "بله، اگر برای بار برف محل پروژه طراحی شده باشد و فشار طراحی حفظ شود. اندازه بالشتک، ضخامت و تعداد لایه‌ها، انحنا، کابل‌های نگهدارنده و حسگر برف بر همین اساس انتخاب می‌شوند. ظرفیت بالشتک به فشار داخلی وابسته است؛ بالشتکی که فشارش افت کرده، زیر همان برفی که در حالت عادی مشکلی ایجاد نمی‌کرد، تغییرشکل زیاد، گودی و بار موضعی پیدا می‌کند و ممکن است آسیب ببیند."
+        },
+        {
+          "question": "حالت برفی یا افزایش فشار در زمان برف چیست؟",
+          "answer": "در برخی سیستم‌ها واحد هوا می‌تواند در زمان برف فشار داخلی همه یا بخشی از بالشتک‌ها را بالا ببرد تا لایه بیرونی سخت‌تر شود و گودی ایجاد نشود. این کار به‌صورت دستی یا خودکار با حسگر برف و ایستگاه هواشناسی انجام می‌شود. مقدار فشار و زمان فعال شدن را طراح و سازنده سیستم تعیین می‌کنند و بهره‌بردار نباید آن را بدون دستورالعمل تغییر دهد."
+        },
+        {
+          "question": "برای واحد هوای ETFE ژنراتور لازم است یا باتری پشتیبان کافی است؟",
+          "answer": "به مدت خاموشی‌ها و اندازه سیستم بستگی دارد. باتری پشتیبان معمولاً برای روشن ماندن کنترل و ارسال هشدار، و در برخی سیستم‌ها برای کار کردن دمنده‌ها در مدتی کوتاه، طراحی می‌شود. برای خاموشی‌های چندساعته در فصل برف، اتصال واحد هوا به ژنراتور یا مدار اضطراری ساختمان منطقی‌تر است. هر دو باید زیر بار واقعی آزمایش شوند، نه فقط روی نقشه."
+        },
+        {
+          "question": "آیا باید برف را از روی سقف ETFE پاک کرد؟",
+          "answer": "در پوششی که درست طراحی و با فشار کافی بهره‌برداری می‌شود، برف معمولاً به‌دلیل انحنا می‌لغزد یا با گرمای داخل ذوب می‌شود. هیچ‌کس نباید روی فویل راه برود یا برف را با بیل، وسیله تیز یا ضربه از پایین جدا کند. اگر برف در گودی یا کنار لبه‌ها انباشته شده، تصمیم به برف‌برداری و روش آن باید با تیم آموزش‌دیده، دسترسی ایمن و تأیید سازنده گرفته شود."
+        },
+        {
+          "question": "خاموشی اعلام شده و برف هم در پیش‌بینی است؛ بهره‌بردار پیش از آن چه کند؟",
+          "answer": "آمادگی و سوخت ژنراتور یا شارژ باتری پشتیبان را بررسی کند، مطمئن شود هشدار واحد هوا به تلفن فرد مسئول می‌رسد، ناودان‌ها و خروجی‌های آب را باز نگه دارد و حالت برفی را طبق دستورالعمل سازنده فعال کند. پس از وصل برق، روشن شدن دمنده‌ها و بازگشت شکل بالشتک‌ها را کنترل و هر بالشتک مشکوک را برای بازدید ثبت کند."
+        }
+      ],
+      "cta": {
+        "headline": "پیش از برف و خاموشی بعدی، شبکه هوا و برق پشتیبان پوشش ETFE را بازبینی کنید",
+        "text": "مدارک طراحی پوشش، مشخصات واحد هوا و برق پشتیبان، سوابق هشدار و عکس بالشتک‌هایی که زیر برف تغییرشکل داده‌اند را ارسال کنید تا تیم فنی سی‌پانل فرضیات بار برف، مسیر برق، حالت برفی، هشدار و دستورالعمل بهره‌برداری زمستانی را بررسی کند."
+      }
+    },
+    "en": {
+      "title": "ETFE Cushions Under Snow: When Power Cuts Take the Air Pressure",
+      "metaDescription": "ETFE cushions under snow rely on air pressure. Learn how power cuts affect snow mode, check valves and snow ponding, and what to test before the next outage.",
+      "primaryKeyword": "ETFE cushions under snow",
+      "summary": "An ETFE cushion carries snow through internal air pressure and foil tension, so in snow the air unit is part of the structure. When power fails, check valves hold pressure only for a limited time; then the cushion softens and snow and water collect in the dip. With scheduled outages now coinciding with snow, backup power, remote alarms and a snow procedure should be tested before the next snowfall.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "Heavy snow and scheduled outages in the same week: a scenario every cushion roof must be ready for",
+        "body": "Iranian forecasts have warned of snow, blizzards and frost across much of the country from Tuesday, the seventeenth of Azar (the eighth of December), with orange warnings for most provinces. At the same time, daily outage timetables for Tehran and other provinces keep being published: power cuts are no longer a rare event but a recurring schedule. For anyone operating a shopping-centre atrium, sports hall, greenhouse or public space roofed with ETFE cushions, this overlap has a specific meaning. An ETFE cushion gets its shape and stiffness from low-pressure air that the blower unit supplies continuously, so in snow the blowers are not just building services; they are part of the load-bearing system. Snow on the roof combined with an unpowered air unit is exactly the condition designers of pneumatic envelopes worry about most. The questions owners are asking are clear: if the power goes, how long will the cushions keep their shape? Should the snow be cleared? Is a generator needed, or is a battery enough? If an alarm goes off at midnight, who sees it? The answers depend on the roof geometry, the air-unit design and operational readiness, and they need to be settled before the next snowfall.",
+        "points": [
+          "If the air unit sits on a circuit without backup power, every announced outage means every blower stops, even while snow is falling.",
+          "A cushion that looks more depressed under snow than its neighbours, or whose outer layer has rippled or wrinkled, is probably under-pressurised.",
+          "Snow lingers in the valleys between cushions, along the profiles and behind taller walls, and if the perimeter gutter freezes, meltwater has nowhere to go.",
+          "A pressure-loss or power-failure alarm that only shows on the air unit's local panel will not be seen at night or on holidays.",
+          "If the air unit does not restart automatically when power returns, the cushions stay without air until an operator arrives.",
+          "Trying to clear snow from on top of the roof, or striking the foil from below with a long pole, is itself a source of new holes and damage."
+        ]
+      },
+      "cause": {
+        "title": "An ETFE cushion's stiffness comes from air: snow, pressure and power form one chain",
+        "body": "An ETFE cushion consists of several thin foil layers clamped around their perimeter in aluminium profiles. Internal air pressure keeps the outer layer taut, and when snow settles on it, that tension together with the trapped air carries the load to the profiles and supporting structure. That is why the designer sets cushion size, layer thickness and curvature from the site's snow and wind loads. Enough curvature helps snow slide off and sends water to the perimeter gutter. Where curvature is shallow or drifting is likely, measures such as thicker foil, extra layers, support cables beneath the cushion and snow sensors are used. A snow sensor or weather station lets the air unit raise the internal pressure of all or some cushions at high-risk times. The key point is that snow mode, sensors, alarms and leak compensation all depend on electricity. When power fails, the blowers stop and the check valves keep as much air in the cushions as they can. Manufacturers describe this hold time as a few hours, depending on weather, but minor leaks, cold air and wind shorten it. Once pressure drops, the outer layer sags under the snow and forms a dip. The dip collects more snow and water, and that extra load deepens it further, a cycle that does not stop by itself. The outer layer may then touch the middle or inner layer, passing load to layers not designed for it, while edges and clamps take concentrated load. In heated spaces, heat escaping through the cushion helps melt the snow in contact with the foil, but that meltwater is only harmless if the gutter is open; on unheated canopies, snow stays on the roof longer.",
+        "points": [
+          "Internal pressure is part of the cushion's load capacity; the more it drops, the more the snow shows up as deformation, dishing and local load.",
+          "Raising pressure for snow only works if blowers, sensors and controls have power; there is no snow mode without electricity.",
+          "A check valve slows pressure loss but does not stop it; hold time depends on leaks, temperature and wind and should not be relied on blindly.",
+          "The dip in a soft cushion collects more snow and water, and that load deepens the dip; the later the response, the harder it is to recover the shape.",
+          "A frozen perimeter gutter backs up meltwater and keeps load on the edges and profiles.",
+          "Backup power that exists only on drawings and has never been tested under load may fail in the first snowy outage."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of the snow, air pressure and power chain in an ETFE cushion (pending verification)",
+        "description": "The verified diagram should show a section through a multi-layer cushion in three states: powered at design pressure with a taut outer layer shedding snow; in snow mode at raised pressure; and after a long power cut, with the outer layer sagging, snow and water collected in the dip and the outer layer approaching the inner one. Beside it, the power path from the grid and backup supply to the air unit, snow sensor, check valve and remote alarm route should be drawn. This technical asset is still pending verification.",
+        "callouts": [
+          "Taut outer layer at design pressure",
+          "Snow mode and snow sensor",
+          "Dip and snow accumulation after pressure loss",
+          "Backup power, check valve and remote alarm"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for preparing an ETFE roof for a winter of snow and outages",
+        "steps": [
+          {
+            "title": "Review the snow design assumptions",
+            "description": "Collect and review the site snow-load design documents, cushion geometry and curvature, layer thickness and number, any support cables beneath the cushions, snow sensors and the pressure-raising logic. Mark where snow will accumulate, such as valleys, beside taller walls and behind parapets."
+          },
+          {
+            "title": "Define the air unit's power path and behaviour when power returns",
+            "description": "Establish which circuit feeds the air unit, whether it is connected to a generator with a transfer switch, and whether controls and alarms run on battery backup. Check and document how the unit behaves when power returns: automatic restart, blower start sequence and return to the pre-outage mode."
+          },
+          {
+            "title": "Pre-winter service of the air unit",
+            "description": "Replace filters, check every blower and the check valves, inspect air pipework and connections, and calibrate pressure and snow sensors. Test that power-failure and pressure-loss alarms reach the responsible person remotely, so they do not stay on the local panel."
+          },
+          {
+            "title": "Controlled test of the outage scenario",
+            "description": "On a day without snow, simulate a power cut under control: observe and record the transfer time to backup power, cushion pressure behaviour, alarm delivery and restart once power is restored. Any fault found in the test is fixed before the next snowfall."
+          },
+          {
+            "title": "A snow operating procedure",
+            "description": "Define who receives alarms and what happens before forecast snow or an announced outage: checking generator fuel and readiness, confirming snow mode per the manufacturer's instructions, keeping gutters clear and restricting access beneath any zone losing pressure. Walking on the foil and clearing snow with sharp tools are prohibited; snow is removed only with access and methods approved by the manufacturer."
+          },
+          {
+            "title": "Post-snow inspection and records",
+            "description": "After every heavy snowfall or long outage, inspect cushion shape, edges, clamps and gutters, and compare pressure and blower run records during the outage with normal operation. Any cushion that has not fully recovered its shape, or has kept the blowers running for long periods, is flagged for close inspection and repair."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "If the power fails, does an ETFE cushion deflate immediately?",
+          "answer": "No. The air unit's check valves stop air flowing back through the blower path, so the cushions hold pressure for a while. Manufacturers describe this as a few hours, depending on weather. In snow, though, that limited window is decisive: if the outage runs long or a cushion has a small leak, pressure drops before the snowfall ends."
+        },
+        {
+          "question": "Can an ETFE cushion roof carry snow load?",
+          "answer": "Yes, if it was designed for the site's snow load and design pressure is maintained. Cushion size, layer thickness and number, curvature, support cables and snow sensors are chosen on that basis. Capacity depends on internal pressure: under the same snow that is harmless in normal operation, a cushion that has lost pressure develops large deformation, dishing and concentrated load, and may be damaged."
+        },
+        {
+          "question": "What is snow mode, or raising pressure during snow?",
+          "answer": "In some systems the air unit can raise the internal pressure of all or some cushions during snow, stiffening the outer layer so no dip forms. It can be triggered manually or automatically by a snow sensor and weather station. The pressure value and trigger are set by the system designer and manufacturer, and operators should not change them without instructions."
+        },
+        {
+          "question": "Does an ETFE air unit need a generator, or is battery backup enough?",
+          "answer": "It depends on outage length and system size. Battery backup is usually designed to keep controls running and send alarms, and in some systems to run the blowers for a short time. For outages lasting several hours in the snow season, connecting the air unit to a generator or the building's emergency circuit is more sensible. Both must be tested under real load, not just on paper."
+        },
+        {
+          "question": "Should snow be cleared from an ETFE roof?",
+          "answer": "On a correctly designed roof operated at proper pressure, snow usually slides off thanks to the curvature or melts with heat from inside. Nobody should walk on the foil or remove snow with shovels, sharp tools or blows from below. If snow has built up in dips or along edges, the decision to remove it, and the method, should be taken with a trained team, safe access and the manufacturer's approval."
+        },
+        {
+          "question": "An outage is announced and snow is forecast: what should the operator do beforehand?",
+          "answer": "Check generator readiness and fuel or backup battery charge, confirm that air-unit alarms reach the responsible person's phone, keep gutters and outlets clear, and enable snow mode according to the manufacturer's instructions. When power returns, confirm the blowers restart and the cushions regain their shape, and log any suspicious cushion for inspection."
+        }
+      ],
+      "cta": {
+        "headline": "Review your ETFE roof's air network and backup power before the next snow and outage",
+        "text": "Send the roof design documents, air-unit and backup-power details, alarm records and photos of cushions that deformed under snow, and SIPANEL's technical team will review the snow-load assumptions, power path, snow mode, alarms and winter operating procedure."
+      }
+    },
+    "ar": {
+      "title": "وسائد ETFE تحت الثلج؛ عندما يسلب انقطاع الكهرباء ضغط الهواء",
+      "metaDescription": "وسائد ETFE تحت الثلج تعتمد على ضغط الهواء. تعرف على أثر انقطاع الكهرباء على وضع الثلج وصمام عدم الرجوع وتجمع الثلج، وما يجب اختباره قبل الانقطاع التالي.",
+      "primaryKeyword": "وسائد ETFE تحت الثلج",
+      "summary": "تتحمل وسادة ETFE حمل الثلج بضغط الهواء الداخلي وشد الفويل، لذا تصبح وحدة الهواء في الثلج جزءاً من المنشأ. عند انقطاع الكهرباء تحفظ صمامات عدم الرجوع الضغط مدة محدودة فقط، ثم تلين الوسادة ويتجمع الثلج والماء في التجويف. ومع تزامن الانقطاعات المجدولة مع الثلج، يجب اختبار الكهرباء الاحتياطية والإنذار عن بعد وإجراءات الثلج قبل الهطول التالي.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "ثلج كثيف وانقطاع مجدول للكهرباء في أسبوع واحد؛ سيناريو يجب أن يستعد له كل سقف وسائدي",
+        "body": "حذرت توقعات الأرصاد في إيران من تساقط الثلوج والعواصف الثلجية والصقيع في مناطق واسعة ابتداءً من يوم الثلاثاء الثامن من ديسمبر ألفين وستة وعشرين، مع إنذار برتقالي لمعظم المحافظات. وفي الوقت نفسه ما زالت جداول الانقطاع اليومي للكهرباء تصدر لطهران ومحافظات أخرى، فلم يعد الانقطاع حدثاً نادراً بل برنامجاً متكرراً. ولمن يشغل أتريوم مركز تجاري أو صالة رياضية أو بيتاً زجاجياً أو فضاءً عاماً مسقوفاً بوسائد ETFE، لهذا التزامن معنى محدد. تستمد وسادة ETFE شكلها وصلابتها من هواء منخفض الضغط تزوده وحدة النفخ باستمرار، لذلك فالمراوح في الثلج ليست مجرد تجهيزات خدمية بل جزء من النظام الحامل. والجمع بين ثلج على السقف ووحدة هواء بلا كهرباء هو بالضبط الحالة التي يخشاها مصممو الأغلفة الهوائية أكثر من غيرها. والأسئلة المطروحة واضحة: إذا انقطعت الكهرباء فكم تحافظ الوسائد على شكلها؟ هل يجب إزالة الثلج؟ هل يلزم مولد أم تكفي البطارية؟ ومن يرى الإنذار إذا انطلق في منتصف الليل؟ تعتمد الإجابات على هندسة السقف وتصميم وحدة الهواء وجاهزية التشغيل، ويجب حسمها قبل الثلج القادم.",
+        "points": [
+          "إذا كانت وحدة الهواء على دائرة بلا كهرباء احتياطية، فكل انقطاع معلن يعني توقف جميع المراوح حتى أثناء تساقط الثلج.",
+          "الوسادة التي تبدو أكثر انخفاضاً تحت الثلج من جاراتها، أو تموجت طبقتها الخارجية وتجعدت، غالباً ما تفتقد الضغط الكافي.",
+          "يبقى الثلج أطول في الأودية بين الوسائد وعلى امتداد البروفيلات وخلف الجدران الأعلى، وإذا تجمد المزراب المحيطي فلا مخرج لماء الذوبان.",
+          "إنذار فقدان الضغط أو انقطاع الكهرباء الذي يظهر على لوحة الوحدة المحلية فقط لن يراه أحد ليلاً أو في العطل.",
+          "إذا لم تعد وحدة الهواء للتشغيل تلقائياً بعد عودة الكهرباء، تبقى الوسائد بلا هواء حتى وصول المشغل.",
+          "محاولة إزالة الثلج من فوق السقف أو ضرب الفويل من الأسفل بعصا طويلة مصدر بحد ذاته لثقوب وأضرار جديدة."
+        ]
+      },
+      "cause": {
+        "title": "صلابة وسادة ETFE تأتي من الهواء؛ الثلج والضغط والكهرباء حلقة واحدة",
+        "body": "تتكون وسادة ETFE من عدة طبقات رقيقة من الفويل مثبتة على محيطها داخل بروفيلات ألمنيوم. يحافظ ضغط الهواء الداخلي على شد الطبقة الخارجية، وعندما يستقر الثلج عليها ينقل هذا الشد مع الهواء المحبوس الحمل إلى البروفيلات والهيكل الداعم. لهذا يحدد المصمم حجم الوسادة وسماكة الطبقات والانحناء وفق أحمال الثلج والرياح في الموقع. يساعد الانحناء الكافي على انزلاق الثلج وتوجيه الماء إلى المزراب المحيطي. وحيث يكون الانحناء قليلاً أو يرجح تراكم الثلج، تستخدم حلول مثل فويل أسمك وطبقات إضافية وكابلات دعم أسفل الوسادة وحساسات ثلج. ويتيح حساس الثلج أو محطة الأرصاد لوحدة الهواء رفع الضغط الداخلي لكل الوسائد أو بعضها في أوقات الخطر. والنقطة الأساسية أن وضع الثلج والحساسات والإنذار وتعويض التسرب كلها تعتمد على الكهرباء. عند الانقطاع تتوقف المراوح وتحتفظ صمامات عدم الرجوع بأكبر قدر ممكن من الهواء. وتصف مصادر المصنعين مدة الاحتفاظ بأنها بضع ساعات حسب الطقس، لكن التسربات الصغيرة والبرد والرياح تقصرها. وعندما ينخفض الضغط تترهل الطبقة الخارجية تحت الثلج ويتكون تجويف يجمع مزيداً من الثلج والماء، فيزداد التجويف عمقاً في دورة لا تتوقف من تلقاء نفسها. وقد تلامس الطبقة الخارجية عندئذ الطبقة الوسطى أو الداخلية فينتقل الحمل إلى طبقات لم تصمم له، وتتلقى الحواف والمشابك حملاً مركزاً. وفي الفضاءات المدفأة تساعد الحرارة المتسربة عبر الوسادة على إذابة الثلج الملامس للفويل، لكن ماء الذوبان لا يكون آمناً إلا إذا كان المزراب مفتوحاً؛ أما في المظلات غير المدفأة فيبقى الثلج على السقف مدة أطول.",
+        "points": [
+          "الضغط الداخلي جزء من قدرة الوسادة على حمل الأثقال؛ كلما انخفض ظهر الثلج تشوهاً وتجويفاً وحملاً موضعياً.",
+          "رفع الضغط وقت الثلج لا يعمل إلا إذا توفرت الكهرباء للمراوح والحساسات والتحكم؛ لا وضع ثلج بلا كهرباء.",
+          "صمام عدم الرجوع يبطئ فقدان الضغط ولا يوقفه؛ مدة الاحتفاظ تتبع التسربات والحرارة والرياح ولا يعتمد عليها دون حساب.",
+          "تجويف الوسادة اللينة يجمع ثلجاً وماءً أكثر، وهذا الحمل يعمق التجويف؛ وكلما تأخرت الاستجابة صعبت استعادة الشكل.",
+          "المزراب المحيطي المتجمد يرد ماء الذوبان ويبقي الحمل على الحواف والبروفيلات.",
+          "الكهرباء الاحتياطية الموجودة على المخططات فقط ولم تختبر تحت الحمل قد تفشل في أول انقطاع مع الثلج."
+        ]
+      },
+      "visual": {
+        "title": "مخطط حلقة الثلج وضغط الهواء والكهرباء في وسادة ETFE (بانتظار التحقق)",
+        "description": "يجب أن يعرض المخطط المعتمد مقطعاً لوسادة متعددة الطبقات في ثلاث حالات: مع الكهرباء وضغط التصميم والطبقة الخارجية مشدودة والثلج ينزلق؛ وفي وضع الثلج بضغط مرتفع؛ وبعد انقطاع طويل حيث ترهلت الطبقة الخارجية وتجمع الثلج والماء في التجويف واقتربت من الطبقة الداخلية. وإلى جانبه مسار الكهرباء من الشبكة والمصدر الاحتياطي إلى وحدة الهواء وحساس الثلج وصمام عدم الرجوع ومسار الإنذار عن بعد. هذا الأصل الفني ما زال بانتظار التحقق.",
+        "callouts": [
+          "طبقة خارجية مشدودة بضغط التصميم",
+          "وضع الثلج وحساس الثلج",
+          "تجويف وتجمع ثلج بعد فقدان الضغط",
+          "كهرباء احتياطية وصمام عدم رجوع وإنذار عن بعد"
+        ]
+      },
+      "execution": {
+        "title": "منهجية SIPANEL لتهيئة سقف ETFE لشتاء الثلج والانقطاعات",
+        "steps": [
+          {
+            "title": "مراجعة فرضيات تصميم الثلج",
+            "description": "تجمع وتراجع وثائق تصميم حمل الثلج في الموقع وهندسة الوسائد وانحناؤها وسماكة الطبقات وعددها ووجود كابلات دعم أسفلها وحساسات الثلج ومنطق رفع الضغط. وتحدد على المخطط أماكن تراكم الثلج مثل الأودية وجوار الجدران الأعلى وخلف الستائر الحاجزة."
+          },
+          {
+            "title": "تحديد مسار كهرباء وحدة الهواء وسلوكها بعد عودة التيار",
+            "description": "يحدد أي دائرة تغذي وحدة الهواء، وهل هي موصولة بمولد عبر مفتاح تحويل، وهل يعمل التحكم والإنذار ببطارية احتياطية. ويفحص ويوثق سلوك الوحدة عند عودة الكهرباء: إعادة التشغيل التلقائي وتسلسل تشغيل المراوح والعودة إلى الوضع السابق للانقطاع."
+          },
+          {
+            "title": "صيانة وحدة الهواء قبل الشتاء",
+            "description": "تستبدل المرشحات ويفحص عمل جميع المراوح وصمامات عدم الرجوع وتراجع أنابيب الهواء ووصلاتها وتعاير حساسات الضغط والثلج. ويختبر وصول إنذار انقطاع الكهرباء وفقدان الضغط إلى الشخص المسؤول عن بعد حتى لا يبقى على اللوحة المحلية."
+          },
+          {
+            "title": "اختبار مضبوط لسيناريو الانقطاع",
+            "description": "في يوم بلا ثلج يحاكى انقطاع الكهرباء بشكل مضبوط: يراقب ويسجل زمن التحول إلى المصدر الاحتياطي وسلوك ضغط الوسائد ووصول الإنذار وإعادة التشغيل بعد عودة التيار. وأي خلل يكتشف يعالج قبل الثلج التالي."
+          },
+          {
+            "title": "إجراءات التشغيل في الثلج",
+            "description": "يحدد من يستلم الإنذار وما الذي يجري قبل ثلج متوقع أو انقطاع معلن: التحقق من وقود المولد وجاهزيته، وتفعيل وضع الثلج وفق تعليمات المصنع، وإبقاء المزاريب مفتوحة، وتقييد الوصول أسفل أي منطقة تفقد الضغط. ويمنع المشي على الفويل وإزالة الثلج بأدوات حادة، ولا يزال الثلج إلا بوسائل وصول وطرق يعتمدها المصنع."
+          },
+          {
+            "title": "الفحص بعد الثلج وتوثيق السجلات",
+            "description": "بعد كل تساقط كثيف أو انقطاع طويل يفحص شكل الوسائد والحواف والمشابك والمزاريب، وتقارن سجلات الضغط وتشغيل المراوح خلال الانقطاع بالتشغيل العادي. وكل وسادة لم تستعد شكلها كاملاً أو أبقت المراوح تعمل مدة طويلة تعلم للفحص القريب والإصلاح."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "إذا انقطعت الكهرباء، هل تفرغ وسادة ETFE فوراً؟",
+          "answer": "لا. تمنع صمامات عدم الرجوع في وحدة الهواء عودة الهواء عبر مسار المروحة، فتحتفظ الوسائد بضغطها لفترة. وتصفها مصادر المصنعين ببضع ساعات حسب الطقس. لكن هذه الفترة المحدودة حاسمة في الثلج: إذا طال الانقطاع أو كان في الوسادة تسرب صغير، ينخفض الضغط قبل انتهاء التساقط."
+        },
+        {
+          "question": "هل يتحمل سقف وسائد ETFE حمل الثلج؟",
+          "answer": "نعم، إذا صمم لحمل الثلج في الموقع وحوفظ على ضغط التصميم. ويختار حجم الوسادة وسماكة الطبقات وعددها والانحناء وكابلات الدعم وحساسات الثلج على هذا الأساس. وتعتمد القدرة على الضغط الداخلي: الوسادة التي فقدت ضغطها تتعرض تحت الثلج نفسه الذي لا يسبب مشكلة في التشغيل العادي لتشوه كبير وتجويف وحمل مركز، وقد تتضرر."
+        },
+        {
+          "question": "ما هو وضع الثلج أو رفع الضغط أثناء الثلج؟",
+          "answer": "في بعض الأنظمة تستطيع وحدة الهواء رفع الضغط الداخلي لكل الوسائد أو بعضها وقت الثلج، فتزداد صلابة الطبقة الخارجية ولا يتكون تجويف. ويفعل يدوياً أو تلقائياً عبر حساس ثلج ومحطة أرصاد. ويحدد مصمم النظام والمصنع قيمة الضغط وتوقيت التفعيل، ولا ينبغي للمشغل تغييرها دون تعليمات."
+        },
+        {
+          "question": "هل تحتاج وحدة هواء ETFE إلى مولد أم تكفي البطارية الاحتياطية؟",
+          "answer": "يعتمد ذلك على مدة الانقطاعات وحجم النظام. تصمم البطارية الاحتياطية عادة لإبقاء التحكم يعمل وإرسال الإنذار، وفي بعض الأنظمة لتشغيل المراوح مدة قصيرة. أما للانقطاعات الممتدة لساعات في موسم الثلج فربط وحدة الهواء بمولد أو بدائرة الطوارئ في المبنى أكثر منطقية. ويجب اختبار الاثنين تحت حمل حقيقي لا على الورق فقط."
+        },
+        {
+          "question": "هل يجب إزالة الثلج عن سقف ETFE؟",
+          "answer": "في سقف مصمم جيداً ويشغل بضغط كاف، ينزلق الثلج عادة بفضل الانحناء أو يذوب بحرارة الداخل. ولا يجوز لأحد المشي على الفويل أو إزالة الثلج بمجرفة أو أداة حادة أو بالضرب من الأسفل. وإذا تراكم الثلج في التجاويف أو عند الحواف، فقرار إزالته وطريقتها يتخذان مع فريق مدرب ووصول آمن وموافقة المصنع."
+        },
+        {
+          "question": "أعلن انقطاع والثلج متوقع؛ ماذا يفعل المشغل مسبقاً؟",
+          "answer": "يتحقق من جاهزية المولد ووقوده أو من شحن البطارية الاحتياطية، ويتأكد أن إنذار وحدة الهواء يصل إلى هاتف المسؤول، ويبقي المزاريب والمخارج مفتوحة، ويفعل وضع الثلج وفق تعليمات المصنع. وعند عودة الكهرباء يتأكد من إعادة تشغيل المراوح واستعادة الوسائد شكلها، ويسجل أي وسادة مشكوك فيها للفحص."
+        }
+      ],
+      "cta": {
+        "headline": "راجعوا شبكة الهواء والكهرباء الاحتياطية لسقف ETFE قبل الثلج والانقطاع التاليين",
+        "text": "أرسلوا وثائق تصميم السقف وبيانات وحدة الهواء والكهرباء الاحتياطية وسجلات الإنذار وصور الوسائد التي تشوهت تحت الثلج، ليراجع الفريق الفني في SIPANEL فرضيات حمل الثلج ومسار الكهرباء ووضع الثلج والإنذار وإجراءات التشغيل الشتوية."
+      }
+    },
+    "ru": {
+      "title": "Подушки ETFE под снегом: когда отключение света снимает давление",
+      "metaDescription": "Подушки ETFE под снегом держатся на давлении воздуха. Как отключение света влияет на снежный режим, обратные клапаны и скопление снега и что проверить заранее.",
+      "primaryKeyword": "подушки ETFE под снегом",
+      "summary": "Подушка ETFE воспринимает снег за счёт внутреннего давления и натяжения плёнки, поэтому в снегопад воздушная установка — часть несущей системы. При отключении обратные клапаны держат давление лишь ограниченное время, затем подушка размягчается, а снег и вода собираются в прогибе. Раз плановые отключения совпадают со снегом, резервное питание, тревогу и снежный регламент нужно проверить до следующего снегопада.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "Сильный снег и плановые отключения в одну неделю: сценарий, к которому должна быть готова каждая пневмокровля",
+        "body": "Иранские синоптики предупреждают о снегопадах, метелях и заморозках на большей части страны начиная со вторника, восьмого декабря две тысячи двадцать шестого года, с оранжевым уровнем опасности для большинства провинций. Одновременно продолжают публиковаться ежедневные графики отключений электроэнергии для Тегерана и других провинций: отключение стало не редкостью, а регулярным расписанием. Для эксплуатации атриума торгового центра, спортивного зала, оранжереи или общественного пространства под подушками ETFE это совпадение имеет конкретный смысл. Подушка ETFE получает форму и жёсткость от воздуха низкого давления, который вентиляторная установка подаёт непрерывно, поэтому в снег вентиляторы — не просто инженерное оборудование, а часть несущей системы. Снег на кровле в сочетании с обесточенной воздушной установкой — именно та ситуация, которой проектировщики пневматических оболочек опасаются больше всего. Вопросы владельцев понятны: если пропадёт электричество, сколько подушки сохранят форму? Нужно ли убирать снег? Нужен ли генератор или хватит аккумулятора? Кто увидит сигнал тревоги, если он сработает ночью? Ответы зависят от геометрии кровли, проекта воздушной установки и готовности эксплуатации, и их нужно получить до следующего снегопада.",
+        "points": [
+          "Если воздушная установка подключена к линии без резервного питания, каждое объявленное отключение означает остановку всех вентиляторов даже во время снегопада.",
+          "Подушка, которая под снегом выглядит более просевшей, чем соседние, или у которой наружный слой пошёл волнами и складками, вероятно, недостаточно наддута.",
+          "Снег дольше задерживается в ендовах между подушками, вдоль профилей и за более высокими стенами, а при замёрзшем периметральном желобе талой воде некуда уходить.",
+          "Сигнал о падении давления или пропадании питания, который отображается только на местной панели установки, ночью и в выходные никто не увидит.",
+          "Если установка не перезапускается автоматически после возвращения питания, подушки остаются без воздуха до прихода оператора.",
+          "Попытка счищать снег, стоя на кровле, или сбивать его снизу длинным шестом сама по себе приводит к новым проколам и повреждениям."
+        ]
+      },
+      "cause": {
+        "title": "Жёсткость подушки ETFE создаёт воздух: снег, давление и электричество — одна цепочка",
+        "body": "Подушка ETFE состоит из нескольких тонких слоёв плёнки, зажатых по периметру в алюминиевых профилях. Внутреннее давление держит наружный слой натянутым, и когда на него ложится снег, это натяжение вместе с запертым воздухом передаёт нагрузку на профили и несущую конструкцию. Поэтому проектировщик назначает размер подушки, толщину слоёв и кривизну по снеговой и ветровой нагрузке площадки. Достаточная кривизна помогает снегу соскальзывать и направляет воду в периметральный желоб. Где кривизна мала или вероятны снеговые мешки, применяют более толстую плёнку, дополнительные слои, поддерживающие тросы под подушкой и датчики снега. Датчик снега или метеостанция позволяют установке повышать внутреннее давление всех или части подушек в опасные периоды. Ключевой момент: снежный режим, датчики, сигнализация и компенсация утечек зависят от электричества. При отключении вентиляторы останавливаются, а обратные клапаны удерживают в подушках как можно больше воздуха. Производители оценивают это время в несколько часов в зависимости от погоды, но мелкие утечки, холод и ветер его сокращают. Когда давление падает, наружный слой провисает под снегом и образует чашу. Чаша собирает ещё больше снега и воды, и эта дополнительная нагрузка углубляет её — цикл, который сам не останавливается. Наружный слой может коснуться среднего или внутреннего слоя и передать нагрузку слоям, на которые она не рассчитана, а кромки и прижимы получают сосредоточенную нагрузку. В отапливаемых помещениях тепло, уходящее через подушку, помогает подтаивать снегу у плёнки, но талая вода безопасна только при открытом желобе; на неотапливаемых навесах снег держится на кровле дольше.",
+        "points": [
+          "Внутреннее давление — часть несущей способности подушки; чем сильнее оно падает, тем больше снег проявляется как деформация, прогиб и местная нагрузка.",
+          "Повышение давления в снегопад работает, только если у вентиляторов, датчиков и управления есть питание; без электричества снежного режима нет.",
+          "Обратный клапан замедляет потерю давления, но не останавливает её; время удержания зависит от утечек, температуры и ветра, и полагаться на него вслепую нельзя.",
+          "Прогиб мягкой подушки собирает больше снега и воды, а эта нагрузка углубляет прогиб; чем позже реакция, тем труднее вернуть форму.",
+          "Замёрзший периметральный желоб подпирает талую воду и удерживает нагрузку на кромках и профилях.",
+          "Резервное питание, существующее только на чертежах и ни разу не проверенное под нагрузкой, может не сработать при первом отключении во время снегопада."
+        ]
+      },
+      "visual": {
+        "title": "Схема цепочки «снег — давление — электричество» в подушке ETFE (ожидает проверки)",
+        "description": "Утверждённая схема должна показать разрез многослойной подушки в трёх состояниях: с питанием и проектным давлением, когда наружный слой натянут и снег соскальзывает; в снежном режиме с повышенным давлением; и после длительного отключения, когда наружный слой провис, снег и вода собрались в чаше, а наружный слой приблизился к внутреннему. Рядом — путь питания от сети и резервного источника к воздушной установке, датчику снега, обратному клапану и каналу дистанционной сигнализации. Этот технический материал пока ожидает проверки.",
+        "callouts": [
+          "Натянутый наружный слой при проектном давлении",
+          "Снежный режим и датчик снега",
+          "Прогиб и скопление снега после потери давления",
+          "Резервное питание, обратный клапан и дистанционная тревога"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL: подготовка кровли ETFE к зиме со снегом и отключениями",
+        "steps": [
+          {
+            "title": "Проверка проектных допущений по снегу",
+            "description": "Собираются и анализируются проектные документы по снеговой нагрузке площадки, геометрия и кривизна подушек, толщина и число слоёв, наличие поддерживающих тросов, датчики снега и логика повышения давления. На плане отмечаются места накопления снега: ендовы, участки у более высоких стен и за парапетами."
+          },
+          {
+            "title": "Путь питания воздушной установки и её поведение после возвращения тока",
+            "description": "Выясняется, от какой линии питается установка, подключена ли она к генератору через переключатель, работают ли управление и сигнализация от резервного аккумулятора. Проверяется и документируется поведение после возвращения питания: автоматический перезапуск, порядок пуска вентиляторов и возврат в режим, действовавший до отключения."
+          },
+          {
+            "title": "Предзимнее обслуживание воздушной установки",
+            "description": "Меняются фильтры, проверяется работа всех вентиляторов и обратных клапанов, осматриваются воздуховоды и соединения, калибруются датчики давления и снега. Проверяется, что сигналы о пропадании питания и падении давления дистанционно доходят до ответственного лица, а не остаются на местной панели."
+          },
+          {
+            "title": "Контролируемая проверка сценария отключения",
+            "description": "В день без снега контролируемо имитируется отключение: наблюдаются и записываются время перехода на резервное питание, поведение давления в подушках, доставка сигнала тревоги и перезапуск после восстановления питания. Все выявленные недостатки устраняются до следующего снегопада."
+          },
+          {
+            "title": "Регламент эксплуатации в снег",
+            "description": "Определяется, кто получает сигналы тревоги и что делается перед прогнозируемым снегопадом или объявленным отключением: проверка топлива и готовности генератора, включение снежного режима по инструкции производителя, очистка желобов и ограничение доступа под зону, теряющую давление. Ходить по плёнке и счищать снег острыми инструментами запрещено; снег убирают только с доступом и методами, одобренными производителем."
+          },
+          {
+            "title": "Осмотр после снегопада и ведение записей",
+            "description": "После каждого сильного снегопада или длительного отключения осматриваются форма подушек, кромки, прижимы и желоба, а записи давления и работы вентиляторов во время отключения сравниваются с обычным режимом. Подушка, не восстановившая форму полностью или заставлявшая вентиляторы долго работать, отмечается для детального осмотра и ремонта."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Если пропадёт электричество, подушка ETFE сразу сдуется?",
+          "answer": "Нет. Обратные клапаны установки не дают воздуху уходить обратно через тракт вентилятора, и подушки какое-то время держат давление. Производители оценивают это время в несколько часов в зависимости от погоды. Но в снегопад именно это ограниченное окно решает всё: если отключение затянется или в подушке есть небольшая утечка, давление упадёт раньше, чем закончится снег."
+        },
+        {
+          "question": "Выдерживает ли кровля из подушек ETFE снеговую нагрузку?",
+          "answer": "Да, если она рассчитана на снеговую нагрузку площадки и проектное давление поддерживается. Размер подушки, толщина и число слоёв, кривизна, поддерживающие тросы и датчики снега выбираются именно исходя из этого. Несущая способность зависит от внутреннего давления: под тем же снегом, который в обычном режиме безопасен, подушка, потерявшая давление, получает большие деформации, прогиб и сосредоточенную нагрузку и может быть повреждена."
+        },
+        {
+          "question": "Что такое снежный режим, или повышение давления при снегопаде?",
+          "answer": "В некоторых системах установка может повышать внутреннее давление всех или части подушек во время снегопада, делая наружный слой жёстче, чтобы не образовывался прогиб. Режим включается вручную или автоматически по датчику снега и метеостанции. Величину давления и условия включения задают проектировщик и производитель системы, и эксплуатация не должна менять их без инструкции."
+        },
+        {
+          "question": "Нужен ли воздушной установке ETFE генератор или хватит резервного аккумулятора?",
+          "answer": "Это зависит от длительности отключений и размера системы. Резервный аккумулятор обычно рассчитан на работу управления и отправку сигнала тревоги, а в некоторых системах — на короткую работу вентиляторов. Для многочасовых отключений в снежный сезон разумнее подключить установку к генератору или аварийной линии здания. И то и другое нужно проверять под реальной нагрузкой, а не только на бумаге."
+        },
+        {
+          "question": "Нужно ли убирать снег с кровли ETFE?",
+          "answer": "На правильно спроектированной кровле с нормальным давлением снег обычно соскальзывает благодаря кривизне или подтаивает от тепла изнутри. Никто не должен ходить по плёнке или убирать снег лопатой, острым инструментом или ударами снизу. Если снег скопился в прогибах или у кромок, решение об уборке и её способ принимаются с обученной бригадой, при безопасном доступе и с согласия производителя."
+        },
+        {
+          "question": "Объявлено отключение и прогнозируется снег: что сделать заранее?",
+          "answer": "Проверить готовность и топливо генератора или заряд резервного аккумулятора, убедиться, что сигналы установки приходят на телефон ответственного, держать желоба и выпуски открытыми и включить снежный режим по инструкции производителя. После возвращения питания проконтролировать перезапуск вентиляторов и восстановление формы подушек, а подозрительные подушки записать для осмотра."
+        }
+      ],
+      "cta": {
+        "headline": "Проверьте воздушную сеть и резервное питание кровли ETFE до следующего снегопада и отключения",
+        "text": "Пришлите проектную документацию кровли, данные воздушной установки и резервного питания, журнал сигналов тревоги и фотографии подушек, деформировавшихся под снегом, — технический отдел SIPANEL проверит допущения по снеговой нагрузке, путь питания, снежный режим, сигнализацию и зимний регламент эксплуатации."
+      }
+    }
+  }
+}
