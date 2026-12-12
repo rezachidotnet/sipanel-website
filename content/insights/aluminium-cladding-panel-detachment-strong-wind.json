@@ -1,0 +1,447 @@
+{
+  "slug": "aluminium-cladding-panel-detachment-strong-wind",
+  "category": "cladding_facades",
+  "status": "published",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "faqIds": [
+    "panel-rattling-in-wind",
+    "which-panels-fail-first",
+    "is-silicone-enough-to-secure",
+    "inspect-after-windstorm-safely",
+    "larger-screw-in-enlarged-hole",
+    "older-facade-wind-review"
+  ],
+  "relatedProjects": [
+    "parand-city-entrance",
+    "erbil-eye-hospital-entrance-canopy"
+  ],
+  "relatedInsights": [
+    "aluminium-cladding-facade-joint-control",
+    "standing-seam-roof-wind-uplift-edge-corner-control"
+  ],
+  "relatedResources": [
+    "aluminium-cladding-layout-checklist"
+  ],
+  "trend": {
+    "topic": "Yellow strong-wind alert for Tehran on 21 Azar 1405 (12 Dec 2026) warning of objects falling from height: aluminium cladding panels loosening and detaching in strong wind",
+    "rationale": "Tehran's provincial meteorological office issued a yellow alert for strong winds on 21 Azar 1405 and explicitly warned about objects falling from height and damage to scaffolding and billboards; several outlets carried repeated Tehran wind warnings in Azar, alongside reported wind damage in other cities. Building owners with aluminium facades are asking whether loose or rattling panels are dangerous. The two existing cladding articles cover joint layout and rain penetration; neither explains the wind-suction load path from panel to backing wall, which is the question that matters after a wind alert.",
+    "observedAt": "2026-12-12",
+    "sources": [
+      "https://melliun.org/iran/556614",
+      "https://www.ghatreh.com/news/nn14050951009679230976/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%88%D8%B2%D8%B4-%D8%A8%D8%A7%D8%AF-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1-1405%D8%9B",
+      "https://www.mehrnews.com/news/7023418/%D9%88%D8%B2%D8%B4-%D8%A8%D8%A7%D8%AF-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D9%87%D9%86%D8%AF-%D8%A8%D9%87-%D8%AF%D8%B1%D8%AE%D8%AA%D8%A7%D9%86-%D9%88-%D8%AA%D8%A3%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1%DB%8C-%D8%AE%D8%B3%D8%A7%D8%B1%D8%AA-%D8%B2%D8%AF",
+      "https://www.buildingengineer.org.uk/news/repeat-failure-building-cladding-strong-winds-saw-panels-fall-street-below",
+      "https://cibse.org/get-involved/sfe-news/sfe-technical-committee-facade-failures-dissemination",
+      "https://www.isurv.com/info/390/features_archive/11484/defects_cladding_systems",
+      "https://www.dezeen.com/2025/02/25/florida-international-univesity-study-houston-derecho-hurricane-tall-building-impact/"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "جدا شدن پانل نمای آلومینیومی در باد؛ خطر از اتصال شروع می‌شود",
+      "metaDescription": "جدا شدن پانل نمای آلومینیومی در باد شدید از کجا شروع می‌شود؟ بخوانید مکش باد در لبه‌ها و گوشه‌ها چه می‌کند و زنجیره اتصال پانل تا دیوار چگونه بررسی شود.",
+      "primaryKeyword": "جدا شدن پانل نمای آلومینیومی در باد",
+      "summary": "پانل نمای آلومینیومی در باد شدید بیشتر با مکش از نما کنده می‌شود تا با فشار مستقیم، و این مکش در گوشه‌ها، نوار بالای نما، جان‌پناه و زیر سایبان‌ها شدیدتر است. معمولاً خود پانل نمی‌شکند؛ ضعیف‌ترین حلقه زنجیره اتصال، از پیچ و سوراخ ورق تا ریل، براکت و مهار در دیوار پشتی، وا می‌دهد. پس از هشدار باد، پانل لق یا لرزان را باید خطر سقوط دانست و مسیر بار را بررسی کرد، نه فقط درز را سیلیکون زد.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "پس از هشدار باد زرد؛ صدای تق‌تق پانل، درز ناهم‌اندازه و پیچی که پای نما پیدا می‌شود",
+        "body": "با هشدارهای پیاپی وزش باد شدید در تهران و چند استان دیگر، که هواشناسی در آن‌ها صریحاً به خطر سقوط اجسام از ارتفاع اشاره کرده است، بهره‌برداران ساختمان‌های اداری، تجاری، درمانی و صنعتی با نمای آلومینیومی پرسش تازه‌ای دارند: پانلی که در باد صدا می‌دهد یا کمی جابه‌جا شده خطرناک است یا نه؟ پاسخ کوتاه این است که پانل آلومینیومی سبک است، اما سطح بزرگی دارد و از ارتفاع، حتی یک قطعه آن می‌تواند برای عابر، خودرو و ورودی ساختمان خطر جدی باشد. تجربه بررسی خرابی نماها در دنیا نشان می‌دهد که بسیاری از پانل‌ها در بادهایی افتاده‌اند که شدید بوده‌اند اما استثنایی نبوده‌اند؛ یعنی مشکل از بار غیرعادی نبوده، از اتصالی بوده که از ابتدا یا به‌مرور ظرفیت خود را از دست داده است. نشانه‌ها معمولاً پیش از سقوط دیده یا شنیده می‌شوند و اگر جدی گرفته شوند، می‌توان پیش از باد بعدی اقدام کرد.",
+        "points": [
+          "صدای تق‌تق یا لرزش تکراری پانل در هنگام باد، به‌ویژه در گوشه‌های ساختمان و نوار بالای نما که نشان می‌دهد پانل روی تکیه‌گاه خود آزادانه حرکت می‌کند.",
+          "درزهایی که پس از باد ناهم‌اندازه شده‌اند، پانلی که از صفحه نما بیرون‌زده دیده می‌شود یا لبه‌ای که نسبت به پانل کناری پله پیدا کرده است.",
+          "پیچ، پرچ، واشر یا تکه‌های سیلانت که پای نما، روی سایبان یا در پیاده‌رو پیدا می‌شود و منشأ آن معلوم نیست.",
+          "پاره شدن ورق دور سوراخ پیچ، تاب برداشتن گوشه پانل یا خم شدن لبه برگشته کاست که با دوربین یا از بالابر قابل دیدن است.",
+          "پانل‌های زیر سقف سایبان ورودی یا سقف کاذب بیرونی که در باد بالا و پایین می‌روند؛ این سطوح از زیر هم بار باد می‌گیرند.",
+          "نماهایی که قبلاً پانلی از آن‌ها افتاده و همان پانل با روش قبلی دوباره نصب شده است و اکنون باز صدا می‌دهد."
+        ]
+      },
+      "cause": {
+        "title": "مکش باد، پانل را از تکیه‌گاه بیرون می‌کشد؛ ضعیف‌ترین حلقه زنجیره اتصال تعیین‌کننده است",
+        "body": "باد وقتی به ساختمان برخورد می‌کند، روی جبهه رو به باد فشار مثبت ایجاد می‌کند، اما در جبهه‌های کناری، پشت به باد و به‌ویژه در لبه‌ها و گوشه‌ها جریان هوا از سطح جدا می‌شود و فشار منفی یا مکش پدید می‌آورد. در نمای پانلی، مکش یعنی نیرویی که پانل را از زیرسازه بیرون می‌کشد و این نیرو باید از پانل به پیچ یا قلاب، از آن به ریل، به براکت، به مهار و در نهایت به دیوار یا اسکلت پشتی برسد. بار باد طراحی بر اساس مبحث ششم مقررات ملی ساختمان و شرایط محل تعیین می‌شود و ضوابط آن برای لبه‌ها و گوشه‌ها مکش موضعی شدیدتری از میانه نما در نظر می‌گیرند. اگر فاصله بست‌ها در تمام نما یکسان اجرا شده باشد، همان منطقه‌ای که بیشترین بار را دارد کمترین ذخیره را دارد. افزون بر این، باد ثابت نیست و ضربان آن پانل را بارها جلو و عقب می‌برد؛ هر اتصالی که کمی لقی داشته باشد با هر رفت‌وبرگشت کمی بیشتر شل می‌شود.",
+        "points": [
+          "یکسان گرفتن فاصله بست‌ها و ریل‌ها در کل نما، بدون تقویت در گوشه‌ها، نوار بالایی، جان‌پناه و لبه سایبان‌ها که مکش موضعی در آن‌ها بیشتر است.",
+          "سوراخ‌هایی که در سایت دوباره سوراخ‌کاری یا گشاد شده‌اند، فاصله کم پیچ تا لبه ورق و بیرون کشیده شدن ورق از دور سر پیچ یا پرچ زیر بار مکش.",
+          "اشتباه در نقاط ثابت و لغزان: اگر همه اتصالات پانل ثابت بسته شوند، انبساط و انقباض حرارتی پانل را تاب می‌دهد و بست‌ها را خسته و شل می‌کند.",
+          "خطای تلورانس در سیستم‌های قلابی یا کاستی که درگیری قلاب روی ریل را کم می‌کند؛ ترکیب تغییر شکل ناشی از باد و حرکت حرارتی می‌تواند قلاب را تا مرز رها شدن ببرد.",
+          "مهار براکت در دیوار پشتی ضعیف، مثل بلوک توخالی یا بتن ترک‌خورده، که بدون آزمون بیرون‌کشش و بدون هماهنگی با طراح اسکلت اجرا شده است.",
+          "طراحی بدون پیش‌بینی خرابی یک بست: وقتی یک اتصال وا می‌دهد، بار آن به بست کناری منتقل می‌شود و اگر ذخیره‌ای نباشد، خرابی پانل‌به‌پانل پیش می‌رود."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام نواحی مکش باد و زنجیره اتصال پانل نمای آلومینیومی (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید دو بخش داشته باشد: نمای کلی ساختمان که نواحی مکش شدیدتر را در گوشه‌ها، نوار بالای نما، جان‌پناه و زیر سایبان ورودی متمایز کند، و مقطع یک اتصال که مسیر بار را از پانل به پیچ یا قلاب، ریل، براکت، مهار و دیوار پشتی نشان دهد، همراه با تفاوت نقطه ثابت و نقطه لغزان.",
+        "callouts": [
+          "نواحی گوشه و لبه با مکش شدیدتر",
+          "سوراخ و فاصله پیچ تا لبه ورق",
+          "نقطه ثابت و نقطه لغزان پانل",
+          "مهار براکت در دیوار پشتی",
+          "زیر سایبان و سقف کاذب بیرونی"
+        ]
+      },
+      "execution": {
+        "title": "منطق مهندسی سی‌پانل برای بررسی نمای آلومینیومی پس از باد شدید",
+        "steps": [
+          {
+            "title": "ایمن‌سازی پیش از هر بررسی",
+            "description": "زیر پانل‌های لق یا مشکوک، ورودی‌ها و پیاده‌رو محصور می‌شود و تا آرام شدن باد کسی برای بررسی به ارتفاع فرستاده نمی‌شود. بازدید اولیه از زمین، با دوربین یا پهپاد انجام می‌شود و کار در ارتفاع فقط با تیم آموزش‌دیده و تجهیزات دسترسی مناسب انجام می‌شود."
+          },
+          {
+            "title": "نقشه‌برداری نشانه‌ها بر اساس ناحیه باد",
+            "description": "پانل‌های لرزان، جابه‌جاشده یا آسیب‌دیده روی نمای ساختمان علامت‌گذاری و با نواحی گوشه، لبه بالایی، جان‌پناه و سایبان تطبیق داده می‌شوند. اگر نشانه‌ها در این نواحی متمرکز باشند، مسئله معمولاً در طراحی اتصال است، نه یک پانل تصادفی."
+          },
+          {
+            "title": "باز کردن نمونه و ردیابی مسیر بار",
+            "description": "در هر ناحیه بحرانی، چند پانل نمونه باز می‌شود تا نوع و وضعیت پیچ یا پرچ، شکل سوراخ، فاصله تا لبه، درگیری قلاب، اتصال ریل به براکت و وضعیت مهار در دیوار پشتی دیده شود. هر حلقه زنجیره جداگانه ثبت می‌شود."
+          },
+          {
+            "title": "مقایسه با مبنای طراحی و شاپ‌دراوینگ",
+            "description": "فاصله بست‌ها و ریل‌ها، نقاط ثابت و لغزان و تقویت لبه‌ها با محاسبه بار باد و شاپ‌دراوینگ مقایسه می‌شود. اگر شاپ‌دراوینگ وجود ندارد یا اجرا با آن فرق دارد، ابتدا وضع موجود برداشت و سپس ظرفیت آن بررسی می‌شود."
+          },
+          {
+            "title": "ترمیم بر اساس محاسبه، نه بر اساس عجله",
+            "description": "به جای پیچ درشت‌تر در سوراخ گشادشده، محل اتصال جدید طبق نظر مهندس تعیین می‌شود؛ در نواحی لبه و گوشه، بست یا ریل اضافه طبق محاسبه افزوده می‌شود؛ نقاط لغزان اصلاح و پانل‌های تاب‌برداشته تعویض می‌شوند. سیلیکون، چسب یا نوار به جای اتصال مکانیکی پذیرفته نمی‌شود."
+          },
+          {
+            "title": "صحت‌سنجی و برنامه بازدید پس از طوفان",
+            "description": "پس از ترمیم، نمونه‌ها دوباره کنترل و مستند می‌شوند و برای بهره‌بردار فهرست بازدید پس از هر هشدار باد تهیه می‌شود: پانل‌های لبه، سایبان‌ها، اتصالات ترمیم‌شده و هر قطعه‌ای که پای نما پیدا شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "پانل نما در باد صدا می‌دهد؛ آیا این یعنی ممکن است بیفتد؟",
+          "answer": "صدای تکراری یعنی پانل روی تکیه‌گاه خود حرکت می‌کند. همیشه به معنی سقوط قریب‌الوقوع نیست، اما نشان می‌دهد اتصال لقی دارد و هر بار که باد می‌وزد این لقی بیشتر می‌شود. تا بررسی انجام نشده، فضای زیر آن پانل را باید محصور کرد و پانل را از نزدیک دید."
+        },
+        {
+          "question": "کدام پانل‌های نما زودتر از بقیه در باد جدا می‌شوند؟",
+          "answer": "پانل‌های گوشه ساختمان، نوار بالای نما، درپوش و نمای جان‌پناه، و پانل‌های زیر سایبان یا سقف کاذب بیرونی. در این نواحی جریان هوا از سطح جدا می‌شود و مکش موضعی بیشتر است، بنابراین اگر اتصالات آن‌ها با میانه نما یکسان اجرا شده باشد، زودتر از بقیه وا می‌دهند."
+        },
+        {
+          "question": "آیا می‌توان پانل لق را با سیلیکون یا چسب محکم کرد؟",
+          "answer": "خیر. سیلیکون و چسب برای آب‌بندی درز هستند و برای تحمل مکش باد طراحی نشده‌اند. پانلی که با سیلیکون ثابت شود ممکن است چند هفته ساکت بماند، اما بار باد همچنان به اتصال معیوب می‌رسد و خطر فقط پنهان شده است. ترمیم باید مکانیکی و بر اساس محاسبه باشد."
+        },
+        {
+          "question": "بعد از باد شدید نما را چگونه و چه زمانی بررسی کنیم؟",
+          "answer": "بعد از آرام شدن کامل باد. ابتدا از زمین و با دوربین یا پهپاد پانل‌های جابه‌جاشده، درزهای ناهم‌اندازه و قطعات افتاده را پیدا کنید و زیر آن‌ها را محصور کنید. بررسی از نزدیک و باز کردن پانل فقط با تیم کار در ارتفاع و تجهیزات ایمن انجام شود، نه با نردبان و در حین باد."
+        },
+        {
+          "question": "اگر سوراخ پیچ گشاد شده، پیچ درشت‌تر کافی است؟",
+          "answer": "معمولاً نه. سوراخ گشادشده یعنی ورق دور آن آسیب دیده و فاصله تا لبه ممکن است کم شده باشد؛ پیچ درشت‌تر همان نقطه ضعیف را دوباره بار می‌کند. مهندس باید محل اتصال جدید یا قطعه تقویتی را تعیین کند و ظرفیت آن با بار باد همان ناحیه سنجیده شود."
+        },
+        {
+          "question": "نمای ما سال‌ها بدون مشکل بوده؛ باز هم بررسی لازم است؟",
+          "answer": "اگر هشدار باد پیاپی بوده، پانل‌ها صدا می‌دهند یا قطعه‌ای پای نما پیدا شده، بله. اتصالات در طول زمان بر اثر لرزش، حرکت حرارتی و خوردگی ظرفیت از دست می‌دهند و نبودن مشکل در گذشته تضمینی برای باد بعدی نیست. بازدید هدفمند نواحی لبه و گوشه هزینه کمی نسبت به خطر سقوط دارد."
+        }
+      ],
+      "cta": {
+        "headline": "پانل‌های نمای شما پس از باد صدا می‌دهند یا جابه‌جا شده‌اند؟",
+        "text": "عکس‌ها، موقعیت پانل‌های مشکوک و در صورت وجود شاپ‌دراوینگ نما را بفرستید تا تیم فنی سی‌پانل زنجیره اتصال و نواحی پرخطر نما را بررسی کند و منطق ترمیم را پیش از باد بعدی مشخص کند."
+      }
+    },
+    "en": {
+      "title": "Aluminium Cladding Panels Detaching in Wind: Start at the Fixings",
+      "metaDescription": "Why do aluminium cladding panels detach in strong wind? Learn how suction at edges and corners loads the fixings, and how to check the path from panel to wall.",
+      "primaryKeyword": "aluminium cladding panels detaching in wind",
+      "summary": "In strong wind, aluminium cladding panels are pulled off by suction more often than pushed in by pressure, and suction peaks at corners, the top band, parapets and canopy soffits. The panel rarely breaks; the weakest link of its fixing chain, from screw and hole to rail, bracket and wall anchor, gives way. After a wind alert, treat a rattling panel as a falling hazard and check its load path, not just the sealant.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "After a yellow wind alert: rattling panels, uneven joints and screws found at the foot of the facade",
+        "body": "With repeated strong-wind warnings in Tehran and several other provinces, in which the meteorological service explicitly warned of objects falling from height, operators of offices, retail, healthcare and industrial buildings with aluminium facades are asking a new question: is a panel that rattles in the wind, or has shifted slightly, actually dangerous? The short answer is that an aluminium panel is light but has a large surface, and from height even one piece is a serious hazard to pedestrians, vehicles and building entrances. Investigations of cladding failures internationally show that many panels have fallen in winds that were strong but not exceptional; the problem was not an unusual load but a fixing that had either lacked capacity from the start or lost it over time. The warning signs are usually visible or audible before a panel falls, and if they are taken seriously, action can be taken before the next windy day.",
+        "points": [
+          "Repeated knocking or vibration of a panel during wind, especially at building corners and along the top band, showing the panel is moving freely on its supports.",
+          "Joints that have become uneven after a storm, a panel that visibly stands proud of the facade plane, or an edge that now steps out from its neighbour.",
+          "Screws, rivets, washers or pieces of sealant found at the foot of the facade, on a canopy or on the pavement with no obvious origin.",
+          "Sheet torn around a fastener hole, a lifted panel corner or a bent return on a cassette edge, visible with binoculars or from a lift.",
+          "Soffit panels under entrance canopies or external ceilings moving up and down in the wind; these surfaces are also loaded by wind from below.",
+          "Facades where a panel has fallen before and was reinstalled the same way, and which are now rattling again."
+        ]
+      },
+      "cause": {
+        "title": "Wind suction pulls the panel off its supports; the weakest link in the fixing chain decides",
+        "body": "When wind meets a building, it creates positive pressure on the windward face, but on the side and leeward faces, and especially at edges and corners, the airflow separates from the surface and creates negative pressure, or suction. On a panel facade, suction is a force pulling the panel away from the substructure, and that force must travel from the panel into the screw or hook, into the rail, the bracket, the anchor and finally the backing wall or frame. Design wind load is set according to Part Six of Iran's National Building Regulations and the site conditions, and the rules assign higher local suction to edges and corners than to the middle of a facade. If fixings were spaced identically across the whole facade, the zone with the highest load has the least reserve. Wind is also not steady: gusts push the panel back and forth many times, and any fixing with a little play loosens slightly more with each cycle.",
+        "points": [
+          "Uniform fixing and rail spacing across the facade, with no strengthening at corners, the top band, parapets and canopy edges where local suction is higher.",
+          "Holes re-drilled or enlarged on site, too little distance from fastener to sheet edge, and the sheet pulling over the screw or rivet head under suction.",
+          "Wrong fixed and sliding points: if every connection of a panel is fixed, thermal expansion and contraction distort the panel and fatigue and loosen the fixings.",
+          "Tolerance errors in hook-on or cassette systems that reduce how far the hook engages the rail; wind deflection combined with thermal movement can bring it to the point of disengagement.",
+          "Weak bracket anchors in the backing wall, such as hollow blocks or cracked concrete, installed without pull-out testing and without coordination with the structural designer.",
+          "Design that ignores the loss of one fixing: when one connection fails, its load moves to the next one, and with no reserve the failure progresses panel by panel."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of wind suction zones and the aluminium cladding fixing chain (pending verification)",
+        "description": "The verified diagram should have two parts: an overall building elevation that distinguishes the higher-suction zones at corners, the top band, parapets and the underside of the entrance canopy, and a section through one connection showing the load path from panel to screw or hook, rail, bracket, anchor and backing wall, together with the difference between a fixed point and a sliding point.",
+        "callouts": [
+          "Corner and edge zones with higher suction",
+          "Hole and fastener edge distance",
+          "Fixed point and sliding point",
+          "Bracket anchor in the backing wall",
+          "Canopy soffit and external ceiling"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL engineering logic for checking an aluminium facade after strong wind",
+        "steps": [
+          {
+            "title": "Make the area safe before any inspection",
+            "description": "The area under loose or suspect panels, entrances and pavements is cordoned off, and nobody is sent up to inspect until the wind has dropped. The first survey is done from the ground with binoculars or a drone, and work at height only with a trained team and proper access equipment."
+          },
+          {
+            "title": "Map symptoms by wind zone",
+            "description": "Rattling, shifted or damaged panels are marked on the building elevation and compared with the corner, top band, parapet and canopy zones. If symptoms concentrate in these zones, the issue is usually the fixing design, not a random panel."
+          },
+          {
+            "title": "Open samples and trace the load path",
+            "description": "In each critical zone, a few sample panels are opened to see the fastener type and condition, hole shape, edge distance, hook engagement, rail-to-bracket connection and the anchor in the backing wall. Each link of the chain is recorded separately."
+          },
+          {
+            "title": "Compare with the design basis and shop drawings",
+            "description": "Fixing and rail spacing, fixed and sliding points and edge strengthening are compared with the wind load calculation and shop drawings. If no shop drawings exist, or the work differs from them, the as-built condition is surveyed first and its capacity then checked."
+          },
+          {
+            "title": "Repair by calculation, not in a hurry",
+            "description": "Instead of a bigger screw in an enlarged hole, a new fixing position is set by the engineer; extra fixings or rails are added at edges and corners as calculated; sliding points are corrected and distorted panels replaced. Silicone, adhesive or tape is not accepted in place of a mechanical fixing."
+          },
+          {
+            "title": "Verify and set a post-storm inspection routine",
+            "description": "After repair, samples are rechecked and documented, and the operator receives a checklist for every wind alert: edge panels, canopies, repaired fixings and any part found at the foot of the facade."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "A facade panel rattles in the wind; does that mean it may fall?",
+          "answer": "Repeated rattling means the panel is moving on its supports. It does not always mean a fall is imminent, but it shows the fixing has play, and every windy day increases it. Until it has been checked, cordon off the area below that panel and have it inspected up close."
+        },
+        {
+          "question": "Which facade panels detach first in wind?",
+          "answer": "Panels at building corners, along the top band of the facade, on parapets and copings, and on soffits under canopies or external ceilings. In these zones the airflow separates from the surface and local suction is higher, so if their fixings were installed the same as in the middle of the facade, they give way first."
+        },
+        {
+          "question": "Can a loose panel be secured with silicone or adhesive?",
+          "answer": "No. Silicone and adhesive are for sealing joints and are not designed to resist wind suction. A panel fixed with silicone may stay quiet for a few weeks, but the wind load still reaches the defective fixing and the risk has only been hidden. The repair must be mechanical and based on calculation."
+        },
+        {
+          "question": "How and when should a facade be inspected after strong wind?",
+          "answer": "Only after the wind has fully dropped. First, from the ground with binoculars or a drone, find shifted panels, uneven joints and fallen parts, and cordon off the area beneath them. Close inspection and opening panels should be done only by a work-at-height team with safe access equipment, never from a ladder and never while it is still windy."
+        },
+        {
+          "question": "If a screw hole has enlarged, is a larger screw enough?",
+          "answer": "Usually not. An enlarged hole means the sheet around it is damaged and the edge distance may now be too small; a larger screw reloads the same weak point. An engineer should define a new fixing position or a reinforcing piece, and its capacity should be checked against the wind load for that zone."
+        },
+        {
+          "question": "Our facade has been fine for years; does it still need checking?",
+          "answer": "Yes, if there have been repeated wind alerts, panels are rattling or parts have been found at the foot of the facade. Fixings lose capacity over time through vibration, thermal movement and corrosion, and a clean record is no assurance for the next storm. A targeted inspection of edge and corner zones costs little compared with the risk of a falling panel."
+        }
+      ],
+      "cta": {
+        "headline": "Are your facade panels rattling or shifting after strong wind?",
+        "text": "Send photos, the location of suspect panels and, if available, the facade shop drawings, and SIPANEL's technical team will review the fixing chain and high-risk zones and define the repair logic before the next storm."
+      }
+    },
+    "ar": {
+      "title": "انفصال ألواح واجهات الألمنيوم في الرياح؛ الخطر يبدأ من التثبيت",
+      "metaDescription": "لماذا تنفصل ألواح واجهات الألمنيوم في الرياح الشديدة؟ تعرّف على أثر الشفط عند الحواف والزوايا وكيف يُفحص مسار الحمل من اللوح حتى الجدار الخلفي.",
+      "primaryKeyword": "انفصال ألواح واجهات الألمنيوم في الرياح",
+      "summary": "في الرياح الشديدة تُنتزع ألواح واجهات الألمنيوم بالشفط أكثر مما تتضرر بالضغط المباشر، ويشتد الشفط عند الزوايا والشريط العلوي وستائر السطح وأسفل المظلات. نادراً ما ينكسر اللوح نفسه؛ بل تنهار أضعف حلقة في سلسلة التثبيت، من البرغي وثقب الصفيحة إلى السكة والكتيفة والمرساة في الجدار. بعد إنذار الرياح يُعامل اللوح المرتخي أو المهتز كخطر سقوط ويُفحص مسار الحمل، لا مانع التسرب فقط.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "بعد إنذار الرياح الأصفر: طقطقة الألواح وفواصل غير منتظمة وبراغٍ عند أسفل الواجهة",
+        "body": "مع تكرار إنذارات الرياح الشديدة في طهران وعدد من المحافظات الأخرى، والتي حذّرت فيها الأرصاد صراحةً من سقوط الأجسام من الارتفاعات، بات مشغلو المباني الإدارية والتجارية والصحية والصناعية ذات واجهات الألمنيوم يطرحون سؤالاً جديداً: هل اللوح الذي يصدر صوتاً في الرياح أو تحرك قليلاً خطير فعلاً؟ الجواب المختصر أن لوح الألمنيوم خفيف لكنه ذو مساحة كبيرة، ومن الارتفاع قد تشكل قطعة واحدة منه خطراً جدياً على المارة والسيارات ومداخل المبنى. وتُظهر تحقيقات أعطال الواجهات دولياً أن ألواحاً كثيرة سقطت في رياح كانت شديدة لكنها لم تكن استثنائية؛ أي أن المشكلة لم تكن في حمل غير اعتيادي، بل في تثبيت كان ضعيفاً منذ البداية أو فقد قدرته مع الوقت. وعادةً ما تظهر العلامات أو تُسمع قبل السقوط، وإذا أُخذت بجدية أمكن التدخل قبل موجة الرياح التالية.",
+        "points": [
+          "طقطقة أو اهتزاز متكرر للوح أثناء الرياح، خاصة عند زوايا المبنى وعلى امتداد الشريط العلوي، ما يدل على أن اللوح يتحرك بحرية فوق دعاماته.",
+          "فواصل أصبحت غير متساوية بعد العاصفة، أو لوح يبرز بوضوح عن مستوى الواجهة، أو حافة صارت متقدمة عن اللوح المجاور.",
+          "براغٍ أو مسامير برشام أو حلقات أو قطع من مانع التسرب يُعثر عليها أسفل الواجهة أو فوق المظلة أو على الرصيف دون مصدر واضح.",
+          "تمزق الصفيحة حول ثقب البرغي، أو ارتفاع زاوية اللوح، أو انحناء الحافة المرتدة في الألواح الصندوقية، وهو ما يمكن رؤيته بالمنظار أو من رافعة.",
+          "ألواح أسقف المظلات الخارجية أو الأسقف المعلقة الخارجية التي ترتفع وتنخفض في الرياح؛ فهذه الأسطح تتعرض لحمل الرياح من الأسفل أيضاً.",
+          "واجهات سقط منها لوح سابقاً وأُعيد تركيبه بالطريقة نفسها، وعادت الآن إلى الطقطقة."
+        ]
+      },
+      "cause": {
+        "title": "شفط الرياح يسحب اللوح من دعاماته؛ وأضعف حلقة في سلسلة التثبيت هي التي تحسم",
+        "body": "عندما تصطدم الرياح بالمبنى تولّد ضغطاً موجباً على الواجهة المواجهة لها، أما على الواجهات الجانبية والخلفية، وخاصة عند الحواف والزوايا، فينفصل تيار الهواء عن السطح ويتولد ضغط سالب أو شفط. وفي واجهة الألواح يعني الشفط قوة تسحب اللوح بعيداً عن الهيكل الحامل، ويجب أن تنتقل هذه القوة من اللوح إلى البرغي أو الخطاف، ثم إلى السكة والكتيفة والمرساة، وأخيراً إلى الجدار أو الهيكل الخلفي. ويُحدَّد حمل الرياح التصميمي وفق كود البناء المعتمد في بلد المشروع وظروف الموقع، وتنص هذه الأكواد عادةً على شفط موضعي أعلى عند الحواف والزوايا مقارنةً بوسط الواجهة. فإذا نُفّذت مسافات التثبيت متساوية في كامل الواجهة، كانت المنطقة الأعلى حملاً هي الأقل احتياطاً. كما أن الرياح ليست ثابتة؛ فالهبّات تدفع اللوح ذهاباً وإياباً مرات عديدة، وكل تثبيت فيه قليل من الخلوص يرتخي أكثر مع كل دورة.",
+        "points": [
+          "تساوي مسافات التثبيت والسكك في كامل الواجهة دون تقوية عند الزوايا والشريط العلوي وستائر السطح وحواف المظلات حيث يكون الشفط الموضعي أعلى.",
+          "ثقوب أُعيد حفرها أو توسعت في الموقع، ومسافة قليلة بين البرغي وحافة الصفيحة، وانسحاب الصفيحة فوق رأس البرغي أو البرشام تحت الشفط.",
+          "خطأ في نقاط التثبيت الثابتة والمنزلقة: إذا ثُبّتت جميع وصلات اللوح تثبيتاً ثابتاً، فإن التمدد والانكماش الحراري يشوّهان اللوح ويُتعبان التثبيتات ويرخيانها.",
+          "أخطاء التفاوت في أنظمة التعليق بالخطاف أو الألواح الصندوقية التي تقلل تداخل الخطاف مع السكة؛ وقد يؤدي اجتماع تشوه اللوح بفعل الرياح مع الحركة الحرارية إلى بلوغ الخطاف حد الانفلات.",
+          "مراسٍ ضعيفة للكتائف في الجدار الخلفي، مثل الطوب المفرغ أو الخرسانة المتشققة، نُفّذت دون اختبار سحب ودون تنسيق مع المصمم الإنشائي.",
+          "تصميم لا يأخذ في الحسبان فقدان نقطة تثبيت واحدة: عندما تنهار وصلة ينتقل حملها إلى الوصلة المجاورة، ومن دون احتياطي يتقدم الانهيار لوحاً بعد لوح."
+        ]
+      },
+      "visual": {
+        "title": "مخطط مناطق شفط الرياح وسلسلة تثبيت ألواح واجهات الألمنيوم (بانتظار التحقق)",
+        "description": "يجب أن يتضمن المخطط المعتمد جزأين: واجهة عامة للمبنى تميّز مناطق الشفط الأعلى عند الزوايا والشريط العلوي وستائر السطح وأسفل مظلة المدخل، ومقطعاً في وصلة واحدة يوضح مسار الحمل من اللوح إلى البرغي أو الخطاف ثم السكة والكتيفة والمرساة والجدار الخلفي، مع الفرق بين نقطة التثبيت الثابتة والمنزلقة.",
+        "callouts": [
+          "مناطق الزوايا والحواف ذات الشفط الأعلى",
+          "الثقب والمسافة إلى حافة الصفيحة",
+          "نقطة ثابتة ونقطة منزلقة",
+          "مرساة الكتيفة في الجدار الخلفي",
+          "أسفل المظلة والسقف الخارجي"
+        ]
+      },
+      "execution": {
+        "title": "منطق SIPANEL الهندسي لفحص واجهة الألمنيوم بعد الرياح الشديدة",
+        "steps": [
+          {
+            "title": "تأمين الموقع قبل أي فحص",
+            "description": "تُطوَّق المنطقة أسفل الألواح المرتخية أو المشكوك فيها والمداخل والأرصفة، ولا يُرسل أحد إلى الارتفاع للفحص قبل أن تهدأ الرياح. يُجرى المسح الأولي من الأرض بالمنظار أو بطائرة مسيّرة، ولا يُعمل على الارتفاع إلا بفريق مدرب ومعدات وصول مناسبة."
+          },
+          {
+            "title": "رسم خريطة العلامات حسب مناطق الرياح",
+            "description": "تُعلَّم الألواح المهتزة أو المزاحة أو المتضررة على واجهة المبنى وتُقارن بمناطق الزوايا والشريط العلوي وستائر السطح والمظلات. فإذا تركزت العلامات في هذه المناطق، فالمشكلة غالباً في تصميم التثبيت لا في لوح عشوائي."
+          },
+          {
+            "title": "فتح عينات وتتبع مسار الحمل",
+            "description": "في كل منطقة حرجة تُفتح بعض الألواح كعينات لمعاينة نوع البرغي أو البرشام وحالته، وشكل الثقب، والمسافة إلى الحافة، وتداخل الخطاف، ووصلة السكة بالكتيفة، وحالة المرساة في الجدار الخلفي. وتُسجَّل كل حلقة من السلسلة على حدة."
+          },
+          {
+            "title": "المقارنة مع أساس التصميم والمخططات التنفيذية",
+            "description": "تُقارن مسافات التثبيت والسكك، والنقاط الثابتة والمنزلقة، وتقوية الحواف بحسابات حمل الرياح والمخططات التنفيذية. وإذا لم تتوفر المخططات أو اختلف التنفيذ عنها، يُرفع الوضع القائم أولاً ثم تُفحص قدرته."
+          },
+          {
+            "title": "الإصلاح وفق الحساب لا على عجل",
+            "description": "بدلاً من برغي أكبر في ثقب متسع، يحدد المهندس موضع تثبيت جديداً؛ وتُضاف تثبيتات أو سكك عند الحواف والزوايا وفق الحساب؛ وتُصحح النقاط المنزلقة وتُستبدل الألواح المشوهة. ولا يُقبل السيليكون أو اللاصق أو الشريط بديلاً عن التثبيت الميكانيكي."
+          },
+          {
+            "title": "التحقق ووضع برنامج فحص بعد العواصف",
+            "description": "بعد الإصلاح تُعاد معاينة العينات وتوثيقها، ويحصل المشغل على قائمة فحص لكل إنذار رياح: ألواح الحواف، والمظلات، والتثبيتات المصلحة، وأي قطعة يُعثر عليها أسفل الواجهة."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "لوح الواجهة يطقطق في الرياح؛ هل يعني ذلك أنه قد يسقط؟",
+          "answer": "الطقطقة المتكررة تعني أن اللوح يتحرك فوق دعاماته. لا يعني ذلك دائماً أن السقوط وشيك، لكنه يدل على وجود خلوص في التثبيت يزداد مع كل يوم عاصف. وإلى أن يُفحص، يجب تطويق المنطقة أسفل ذلك اللوح ومعاينته عن قرب."
+        },
+        {
+          "question": "ما هي ألواح الواجهة التي تنفصل أولاً في الرياح؟",
+          "answer": "ألواح زوايا المبنى، والشريط العلوي للواجهة، وستائر السطح وأغطيتها، وألواح أسفل المظلات أو الأسقف الخارجية. ففي هذه المناطق ينفصل تيار الهواء عن السطح ويكون الشفط الموضعي أعلى، لذا إذا نُفّذت تثبيتاتها مثل وسط الواجهة فإنها تنهار أولاً."
+        },
+        {
+          "question": "هل يمكن تثبيت اللوح المرتخي بالسيليكون أو اللاصق؟",
+          "answer": "لا. السيليكون واللاصق مخصصان لإحكام الفواصل وليسا مصممين لمقاومة شفط الرياح. قد يبقى اللوح المثبت بالسيليكون صامتاً لبضعة أسابيع، لكن حمل الرياح ما زال يصل إلى التثبيت المعيب والخطر قد أُخفي فقط. يجب أن يكون الإصلاح ميكانيكياً ومبنياً على الحساب."
+        },
+        {
+          "question": "كيف ومتى تُفحص الواجهة بعد الرياح الشديدة؟",
+          "answer": "بعد أن تهدأ الرياح تماماً. أولاً، من الأرض بالمنظار أو بطائرة مسيّرة، حدّد الألواح المزاحة والفواصل غير المتساوية والقطع الساقطة، وطوّق المنطقة أسفلها. أما الفحص عن قرب وفتح الألواح فيجب أن يتم فقط بفريق عمل على الارتفاعات ومعدات وصول آمنة، لا بسلّم ولا أثناء الرياح."
+        },
+        {
+          "question": "إذا اتسع ثقب البرغي، هل يكفي برغي أكبر؟",
+          "answer": "غالباً لا. الثقب المتسع يعني أن الصفيحة حوله متضررة وأن المسافة إلى الحافة ربما أصبحت غير كافية؛ والبرغي الأكبر يعيد تحميل نقطة الضعف نفسها. يجب أن يحدد المهندس موضع تثبيت جديداً أو قطعة تقوية، وأن تُفحص قدرتها مقابل حمل الرياح في تلك المنطقة."
+        },
+        {
+          "question": "واجهتنا بلا مشاكل منذ سنوات؛ هل ما زالت تحتاج إلى فحص؟",
+          "answer": "نعم، إذا تكررت إنذارات الرياح أو كانت الألواح تطقطق أو عُثر على قطع أسفل الواجهة. فالتثبيتات تفقد قدرتها مع الوقت بسبب الاهتزاز والحركة الحرارية والتآكل، وغياب المشاكل سابقاً لا يضمن شيئاً في العاصفة التالية. والفحص الموجّه لمناطق الحواف والزوايا قليل الكلفة مقارنةً بخطر سقوط لوح."
+        }
+      ],
+      "cta": {
+        "headline": "هل تطقطق ألواح واجهتكم أو تزحزحت بعد الرياح الشديدة؟",
+        "text": "أرسلوا الصور ومواقع الألواح المشكوك فيها، والمخططات التنفيذية للواجهة إن وُجدت، ليراجع الفريق الفني في SIPANEL سلسلة التثبيت والمناطق عالية الخطورة ويحدد منطق الإصلاح قبل العاصفة التالية."
+      }
+    },
+    "ru": {
+      "title": "Отрыв панелей алюминиевого фасада ветром: всё решает крепёж",
+      "metaDescription": "Почему панели алюминиевого фасада отрываются при сильном ветре? Как отсос на углах и кромках нагружает крепёж и как проверить путь нагрузки от панели до стены.",
+      "primaryKeyword": "отрыв панелей алюминиевого фасада ветром",
+      "summary": "При сильном ветре панели алюминиевого фасада чаще срывает отсос, чем вдавливает давление; сильнее всего он на углах, в верхней полосе, на парапетах и под козырьками. Сама панель ломается редко: отказывает слабейшее звено крепежа, от винта и отверстия до направляющей, кронштейна и анкера в стене. После штормового предупреждения стучащую панель считают опасностью падения и проверяют путь нагрузки, а не только герметик.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "После жёлтого предупреждения о ветре: стук панелей, неровные швы и винты у подножия фасада",
+        "body": "На фоне повторяющихся предупреждений о сильном ветре в Тегеране и ряде других провинций, в которых метеослужба прямо предупреждала о падении предметов с высоты, эксплуатанты офисных, торговых, медицинских и промышленных зданий с алюминиевыми фасадами задают новый вопрос: опасна ли панель, которая стучит на ветру или немного сместилась? Короткий ответ: алюминиевая панель лёгкая, но имеет большую площадь, и с высоты даже один её фрагмент представляет серьёзную опасность для пешеходов, автомобилей и входов в здание. Расследования аварий фасадов в разных странах показывают, что многие панели падали при ветре сильном, но не исключительном: причиной была не необычная нагрузка, а крепёж, который либо изначально не имел достаточной несущей способности, либо утратил её со временем. Признаки обычно видны или слышны до падения, и если отнестись к ним серьёзно, можно принять меры до следующего ветреного дня.",
+        "points": [
+          "Повторяющийся стук или вибрация панели во время ветра, особенно на углах здания и в верхней полосе фасада: панель свободно перемещается на опорах.",
+          "Швы, ставшие неравномерными после шторма, панель, заметно выступающая из плоскости фасада, или кромка, образовавшая уступ относительно соседней.",
+          "Винты, заклёпки, шайбы или куски герметика у подножия фасада, на козырьке или на тротуаре без очевидного источника.",
+          "Разрыв листа вокруг отверстия крепежа, приподнятый угол панели или погнутый отгиб кассеты, заметные в бинокль или с подъёмника.",
+          "Панели подшивки под входными козырьками или наружными потолками, которые ходят вверх-вниз на ветру: эти поверхности нагружаются ветром и снизу.",
+          "Фасады, с которых панель уже падала и была установлена обратно тем же способом, и которые теперь снова стучат."
+        ]
+      },
+      "cause": {
+        "title": "Ветровой отсос срывает панель с опор, а решает самое слабое звено крепёжной цепи",
+        "body": "Встречая здание, ветер создаёт положительное давление на наветренной стороне, а на боковых и подветренных сторонах, особенно у кромок и углов, поток отрывается от поверхности и возникает отрицательное давление, то есть отсос. Для навесного панельного фасада отсос означает силу, оттягивающую панель от подсистемы, и эта сила должна пройти от панели в винт или крючок, затем в направляющую, кронштейн, анкер и, наконец, в несущую стену или каркас. Расчётная ветровая нагрузка определяется по действующим строительным нормам страны и условиям площадки, и нормы задают у кромок и углов более высокий местный отсос, чем в середине фасада. Если шаг крепления одинаков по всему фасаду, зона с наибольшей нагрузкой имеет наименьший запас. Кроме того, ветер не постоянен: порывы многократно раскачивают панель вперёд и назад, и любой крепёж с небольшим люфтом с каждым циклом ослабевает ещё немного.",
+        "points": [
+          "Одинаковый шаг крепежа и направляющих по всему фасаду без усиления на углах, в верхней полосе, на парапетах и кромках козырьков, где местный отсос выше.",
+          "Отверстия, пересверленные или разбитые на площадке, слишком малое расстояние от крепежа до кромки листа и протягивание листа через головку винта или заклёпки под отсосом.",
+          "Ошибки в неподвижных и скользящих точках: если все узлы панели жёсткие, температурное расширение и сжатие деформируют панель, утомляют и ослабляют крепёж.",
+          "Ошибки допусков в навесных крючковых и кассетных системах, уменьшающие зацепление крючка за направляющую; прогиб от ветра вместе с температурным движением может довести его до расцепления.",
+          "Слабые анкеры кронштейнов в несущей стене, например в пустотелых блоках или трещиноватом бетоне, установленные без испытаний на вырыв и без согласования с конструктором.",
+          "Проект без учёта отказа одного крепления: когда один узел отказывает, его нагрузка переходит на соседний, и при отсутствии запаса разрушение распространяется от панели к панели."
+        ]
+      },
+      "visual": {
+        "title": "Схема зон ветрового отсоса и крепёжной цепи панели алюминиевого фасада (ожидает проверки)",
+        "description": "Проверенная схема должна состоять из двух частей: общего фасада здания с выделением зон повышенного отсоса на углах, в верхней полосе, на парапетах и под входным козырьком, и разреза одного узла, показывающего путь нагрузки от панели к винту или крючку, направляющей, кронштейну, анкеру и несущей стене, а также разницу между неподвижной и скользящей точкой.",
+        "callouts": [
+          "Угловые и краевые зоны с повышенным отсосом",
+          "Отверстие и расстояние до кромки листа",
+          "Неподвижная и скользящая точка",
+          "Анкер кронштейна в несущей стене",
+          "Подшивка козырька и наружный потолок"
+        ]
+      },
+      "execution": {
+        "title": "Инженерная логика SIPANEL при проверке алюминиевого фасада после сильного ветра",
+        "steps": [
+          {
+            "title": "Обезопасить территорию до любого обследования",
+            "description": "Зона под болтающимися или подозрительными панелями, входы и тротуары ограждаются, и никого не отправляют на высоту, пока ветер не стихнет. Первичный осмотр выполняется с земли в бинокль или с дрона, а работы на высоте только обученной бригадой с надлежащим оборудованием доступа."
+          },
+          {
+            "title": "Нанести признаки на схему ветровых зон",
+            "description": "Стучащие, сместившиеся или повреждённые панели отмечаются на фасаде здания и сопоставляются с зонами углов, верхней полосы, парапетов и козырьков. Если признаки сосредоточены в этих зонах, проблема обычно в проекте крепления, а не в случайной панели."
+          },
+          {
+            "title": "Вскрыть образцы и проследить путь нагрузки",
+            "description": "В каждой критической зоне вскрывают несколько панелей, чтобы увидеть тип и состояние винтов или заклёпок, форму отверстий, расстояние до кромки, зацепление крючков, соединение направляющей с кронштейном и состояние анкера в несущей стене. Каждое звено цепи фиксируется отдельно."
+          },
+          {
+            "title": "Сравнить с расчётом и рабочей документацией",
+            "description": "Шаг крепежа и направляющих, неподвижные и скользящие точки и усиление кромок сравниваются с расчётом ветровой нагрузки и рабочими чертежами. Если чертежей нет или монтаж от них отличается, сначала обследуется фактическое состояние, затем проверяется его несущая способность."
+          },
+          {
+            "title": "Ремонт по расчёту, а не в спешке",
+            "description": "Вместо винта большего диаметра в разбитом отверстии инженер назначает новое место крепления; на кромках и углах по расчёту добавляются крепления или направляющие; скользящие точки исправляются, деформированные панели заменяются. Силикон, клей или лента вместо механического крепления не принимаются."
+          },
+          {
+            "title": "Проверка и регламент осмотра после штормов",
+            "description": "После ремонта образцы повторно проверяются и документируются, а эксплуатант получает чек-лист на каждое штормовое предупреждение: краевые панели, козырьки, отремонтированные узлы и любые детали, найденные у подножия фасада."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Фасадная панель стучит на ветру; значит ли это, что она может упасть?",
+          "answer": "Повторяющийся стук означает, что панель перемещается на опорах. Это не всегда говорит о скором падении, но показывает, что в креплении есть люфт, и каждый ветреный день его увеличивает. До проверки зону под этой панелью нужно оградить, а саму панель осмотреть вблизи."
+        },
+        {
+          "question": "Какие панели фасада отрываются ветром первыми?",
+          "answer": "Панели на углах здания, в верхней полосе фасада, на парапетах и их отливах, а также панели подшивки под козырьками и наружными потолками. В этих зонах поток отрывается от поверхности и местный отсос выше, поэтому если их крепление выполнено так же, как в середине фасада, они отказывают первыми."
+        },
+        {
+          "question": "Можно ли закрепить болтающуюся панель силиконом или клеем?",
+          "answer": "Нет. Силикон и клей предназначены для герметизации швов и не рассчитаны на ветровой отсос. Панель, закреплённая силиконом, может несколько недель не стучать, но ветровая нагрузка по-прежнему приходит на дефектный крепёж, и опасность просто скрыта. Ремонт должен быть механическим и основанным на расчёте."
+        },
+        {
+          "question": "Как и когда осматривать фасад после сильного ветра?",
+          "answer": "Только после полного затихания ветра. Сначала с земли в бинокль или с дрона найдите сместившиеся панели, неровные швы и упавшие детали и оградите зону под ними. Осмотр вблизи и вскрытие панелей выполняет только бригада для работ на высоте с безопасным оборудованием доступа, а не с лестницы и не во время ветра."
+        },
+        {
+          "question": "Если отверстие под винт разбито, достаточно ли винта большего размера?",
+          "answer": "Обычно нет. Разбитое отверстие означает, что лист вокруг него повреждён, а расстояние до кромки могло стать недостаточным; более крупный винт снова нагружает ту же слабую точку. Инженер должен назначить новое место крепления или усиливающий элемент и проверить его несущую способность на ветровую нагрузку этой зоны."
+        },
+        {
+          "question": "Наш фасад годами стоял без проблем; нужна ли проверка?",
+          "answer": "Да, если были повторные штормовые предупреждения, панели стучат или у подножия фасада находят детали. Крепёж со временем теряет несущую способность из-за вибрации, температурных движений и коррозии, и отсутствие проблем в прошлом не гарантирует ничего при следующем шторме. Целевой осмотр краевых и угловых зон стоит немного по сравнению с риском падения панели."
+        }
+      ],
+      "cta": {
+        "headline": "Панели вашего фасада стучат или сместились после сильного ветра?",
+        "text": "Пришлите фотографии, расположение подозрительных панелей и, если есть, рабочие чертежи фасада, и техническая команда SIPANEL проверит крепёжную цепь и зоны повышенного риска и определит логику ремонта до следующего шторма."
+      }
+    }
+  }
+}
