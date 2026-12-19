@@ -1,0 +1,412 @@
+{
+  "slug": "polycarbonate-rooflight-cracking-cold-snap-fixings",
+  "category": "daylighting_roofing",
+  "status": "published",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "faqIds": [
+    "cracks-start-at-screws",
+    "cold-brittleness",
+    "sealant-crack-repair",
+    "sheet-pulled-out-after-snow",
+    "winter-installation-allowance"
+  ],
+  "relatedProjects": [],
+  "relatedInsights": [
+    "rooflight-drip-leak-or-condensation-diagnosis",
+    "rooflight-fall-through-risk-winter-roof-work"
+  ],
+  "relatedResources": [
+    "roof-leakage-prevention-checklist"
+  ],
+  "trend": {
+    "topic": "Nationwide cold wave and new rain/snow system across Iran from 27 Azar to 4 Dey 1405 (18-25 Dec 2026): polycarbonate rooflight sheets cracking at fixings and pulling out of profiles in cold and snow",
+    "rationale": "On 24 Azar 1405 (15 Dec 2026) the national forecasting centre warned of a sharp temperature drop across 31 provinces from 27 Azar to 4 Dey with rain and mountain snow; on 26 Azar an orange rain/snow and frost warning was reported for East Azerbaijan. A deep cold snap is when polycarbonate rooflights contract hardest against their fixings, so owners find radial cracks at screws and sheets slipping in glazing bars. Daylighting is rotation #1; its existing articles cover leak-vs-condensation and fall-through safety, and the system page gives thermal movement one FAQ line. Mechanism reference: NZ Metal Roofing Code of Practice, installing translucent sheets.",
+    "observedAt": "2026-12-19",
+    "sources": [
+      "https://andishemoaser.ir/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B3%DB%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%9B-%DA%A9%D8%A7%D9%87%D8%B4-%DB%B1%DB%B5-%D8%AF/",
+      "https://ir.headtopics.com/news/16621740158832173939-90820921",
+      "https://metalroofing.org.nz/cop/natural-light/installing-translucent-sheets",
+      "https://architectureanddesign.com.au/editorial/product-news/Managing-thermal-expansion-in-polycarbonate-roofs"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "ترک خوردن ورق پلی‌کربنات نورگیر در سرما؛ ترک از کجا شروع می‌شود؟",
+      "metaDescription": "ترک خوردن ورق پلی‌کربنات نورگیر در سرما معمولاً از محل پیچ شروع می‌شود. علت انقباض، الگوی ترک، حد ترمیم و منطق سی‌پانل برای اصلاح اتصال را بخوانید.",
+      "primaryKeyword": "ترک خوردن ورق پلی‌کربنات نورگیر در سرما",
+      "summary": "در موج سرمای شدید، ورق پلی‌کربنات نورگیر بیشتر از ورق فلزی و سازه زیرین منقبض می‌شود. اگر سوراخ پیچ‌ها برای این حرکت لقی نداشته باشند، واشر بیش از حد سفت شده باشد یا ورق در پروفیل گیر کرده باشد، تنش دور پیچ متمرکز می‌شود و ترک از همان‌جا شروع می‌شود؛ برف و ضربه هنگام برف‌روبی آن را گسترش می‌دهد. راه‌حل، اصلاح اتصال و آزاد کردن حرکت ورق است، نه پوشاندن ترک با چسب و سیلیکون.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "بعد از سرمای ناگهانی، ترک‌ها دور پیچ‌های نورگیر پیدا می‌شوند",
+        "body": "در روزهایی که دما در فاصله کوتاهی به‌شدت افت می‌کند و پشت سر آن برف می‌نشیند، بهره‌برداران سوله‌ها، انبارها و سالن‌ها اغلب از زیر سقف متوجه خط‌های روشن و ترک‌های ریز روی نوار نورگیر می‌شوند. این ترک‌ها معمولاً تصادفی نیستند: بیشترشان از سوراخ پیچ یا لبه ورق شروع می‌شوند و به شکل شعاعی یا در امتداد طول ورق جلو می‌روند. گاهی هم ورق چندجداره در پروفیل آلومینیومی جابه‌جا شده، از زیر درپوش بیرون زده یا زیر برف شکم داده است. واکنش رایج این است که روی ترک سیلیکون زده شود یا پیچ‌ها محکم‌تر شوند؛ در حالی که هر دو کار همان قیدی را که ترک را ساخته شدیدتر می‌کند. ترکی که امروز فقط یک خط مویی است، در چرخه‌های بعدی سرما و گرما و زیر بار برف بزرگ می‌شود و هم راه نشتی باز می‌کند و هم ظرفیت ورق را پایین می‌آورد.",
+        "points": [
+          "ترک شعاعی که از سوراخ پیچ به بیرون باز می‌شود، رایج‌ترین نشانه آن است که ورق نتوانسته آزادانه منقبض شود.",
+          "ترک‌هایی که در امتداد طول ورق و از لبه بالایی یا پایینی شروع می‌شوند، اغلب به گیر کردن ورق در درپوش یا پروفیل انتهایی برمی‌گردند.",
+          "ورق چندجداره‌ای که در پروفیل جابه‌جا شده یا لبه‌اش از زیر درپوش بیرون آمده، نشان می‌دهد عمق درگیری یا جزئیات انتهایی برای حرکت حرارتی و بار برف کافی نبوده است.",
+          "شکستگی در وسط دهانه، دور از پیچ‌ها، بیشتر به بار متمرکز برف، یخ یا ضربه هنگام برف‌روبی مربوط است تا به انقباض.",
+          "ترک‌ها معمولاً اول از زیر سقف و در نور روز دیده می‌شوند؛ روی بام و زیر برف تقریباً قابل تشخیص نیستند و نباید برای دیدنشان روی نورگیر رفت."
+        ]
+      },
+      "cause": {
+        "title": "پلی‌کربنات بیشتر از فلز حرکت می‌کند و پیچ جلوی این حرکت را می‌گیرد",
+        "body": "پلی‌کربنات در برابر تغییر دما بیشتر از ورق فولادی و سازه زیرین منبسط و منقبض می‌شود و راهنماهای اجرای ورق‌های شفاف به همین دلیل بر سوراخ گشادتر از پیچ و واشر پخش‌کننده بار تأکید می‌کنند. وقتی ورق در هوای گرم با سوراخ هم‌اندازه پیچ نصب شده باشد، در سرمای شدید که طول آن کم می‌شود، دیواره سوراخ به بدنه پیچ فشار می‌آورد و تنش در یک نقطه کوچک جمع می‌شود. اگر واشر هم بیش از حد سفت شده باشد، ورق در همان نقطه قفل شده و راهی جز ترک خوردن ندارد. برف این تنش را با خمش ورق میان تکیه‌گاه‌ها اضافه می‌کند و لبه‌ها را به سمت وسط دهانه می‌کشد؛ اگر درگیری لبه در پروفیل کم باشد، ورق از جای خود بیرون می‌آید. ورق سالم پلی‌کربنات در سرما چقرمگی خود را تا حد زیادی حفظ می‌کند، اما ورقی که سال‌ها زیر آفتاب پیر شده یا با مواد ناسازگار تماس داشته، تردتر شده است و موج سرما فقط ضعفی را که از قبل وجود داشته آشکار می‌کند.",
+        "points": [
+          "سوراخ پیچ هم‌اندازه بدنه پیچ، یا پیچی که بدون پیش‌سوراخ مناسب مستقیم از ورق عبور داده شده، جایی برای انقباض باقی نمی‌گذارد.",
+          "واشری که بیش از حد فشرده شده، ورق را در محل پیچ قفل می‌کند و در عین حال سطح ورق را دور سوراخ تحت فشار قرار می‌دهد.",
+          "انتهای ورق که به درپوش یا پروفیل انتهایی چسبیده یا بدون فاصله آزاد بسته شده، در انقباض و انبساط ورق را می‌کشد یا هل می‌دهد.",
+          "برخی سیلانت‌ها، حلال‌ها و واشرهای ناسازگار با پلی‌کربنات می‌توانند سطح ورق را در اطراف اتصال دچار ترک‌خوردگی تنشی کنند.",
+          "پیر شدن ورق زیر تابش خورشید، به‌ویژه در ورقی که لایه محافظ آن رو به پایین نصب شده، مقاومت ورق را بدون نشانه ظاهری واضح کم می‌کند.",
+          "فاصله تکیه‌گاه‌ها و عمق درگیری ورق در پروفیل که بدون توجه به بار برف محل تعیین شده، خمش و بیرون‌زدگی ورق زیر برف را محتمل می‌کند."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام انقباض ورق پلی‌کربنات در محل پیچ (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع و نمای اتصال ورق پلی‌کربنات به لاپه را نشان دهد: سوراخ گشادتر از پیچ با واشر پخش‌کننده بار در برابر سوراخ هم‌اندازه، جهت انقباض ورق در سرما، محل تمرکز تنش و مسیر رشد ترک، و فاصله آزاد انتهای ورق در پروفیل. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "سوراخ با لقی در برابر سوراخ هم‌اندازه",
+          "تمرکز تنش و شروع ترک",
+          "فاصله آزاد انتهای ورق در پروفیل"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای بررسی و اصلاح ترک نورگیر پلی‌کربنات",
+        "steps": [
+          {
+            "title": "بازدید ایمن از زیر سقف",
+            "description": "پس از موج سرما و برف، نوارهای نورگیر ابتدا از داخل سالن و در نور روز بررسی و محل ترک‌ها روی نقشه سقف ثبت می‌شود. برای دیدن ترک روی نورگیر راه رفته نمی‌شود و هر بازدید روی بام فقط با مسیر و حفاظ ایمن انجام می‌شود."
+          },
+          {
+            "title": "خواندن الگوی ترک",
+            "description": "ترک شعاعی از سوراخ پیچ به قید حرکتی، ترک از لبه انتهایی به گیر کردن ورق در پروفیل، و شکستگی در وسط دهانه به بار برف یا ضربه نسبت داده می‌شود. این تفکیک تعیین می‌کند اصلاح در جزئیات اتصال است یا در دهانه و نوع ورق."
+          },
+          {
+            "title": "بازبینی جزئیات اتصال و درگیری",
+            "description": "اندازه سوراخ نسبت به پیچ، نوع و میزان فشردگی واشر، فاصله آزاد انتهای ورق، عمق درگیری در پروفیل و فاصله تکیه‌گاه‌ها با شاپ‌دراوینگ و دستورالعمل سازنده ورق مقایسه می‌شود تا روشن شود کجا حرکت ورق مهار شده است."
+          },
+          {
+            "title": "کنترل سازگاری مواد",
+            "description": "سیلانت‌ها، نوارها و واشرهایی که در تماس با ورق‌اند، از نظر سازگاری با پلی‌کربنات بررسی می‌شوند؛ ماده ناسازگار حتی اگر ترک را موقتاً بپوشاند، خودش منشأ ترک بعدی است."
+          },
+          {
+            "title": "تصمیم میان ترمیم و تعویض",
+            "description": "ترک فعال روی ورق باربر با سیلیکون اصلاح نمی‌شود. ورق ترک‌خورده یا ترد شده با ورق مشخص و هم‌پروفیل تعویض و اتصال‌ها با سوراخ دارای لقی، واشر مناسب و گشتاور کنترل‌شده اجرا می‌شوند؛ اگر علت بار برف باشد، دهانه و نوع ورق هم بازنگری می‌شود."
+          },
+          {
+            "title": "ثبت و بازدید پس از سرمای بعدی",
+            "description": "محل‌های اصلاح‌شده عکس‌برداری و ثبت می‌شوند و پس از موج سرما یا برف بعدی دوباره از زیر سقف کنترل می‌شوند تا معلوم شود ترک جدیدی شکل نگرفته و ورق در جای خود باقی مانده است."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "چرا ورق پلی‌کربنات نورگیر دقیقاً دور پیچ‌ها ترک می‌خورد؟",
+          "answer": "چون پیچ تنها نقطه‌ای است که ورق در آن به سازه قفل شده است. پلی‌کربنات در سرما بیشتر از سازه فلزی کوتاه می‌شود؛ اگر سوراخ گشادتر از پیچ نباشد یا واشر بیش از حد سفت شده باشد، این حرکت به دیواره سوراخ فشار می‌آورد و تنش در همان نقطه جمع می‌شود تا ترک شروع شود."
+        },
+        {
+          "question": "آیا پلی‌کربنات در سرما شکننده می‌شود؟",
+          "answer": "ورق سالم پلی‌کربنات در سرما چقرمگی خود را تا حد زیادی حفظ می‌کند. مشکل معمولاً ترکیب سرما با عوامل دیگر است: ورقی که زیر آفتاب پیر شده، با سیلانت یا حلال ناسازگار تماس داشته یا در اتصال قفل شده است. سرما این ضعف‌ها را آشکار می‌کند، نه اینکه خودش به‌تنهایی ورق را بشکند."
+        },
+        {
+          "question": "می‌شود ترک ورق پلی‌کربنات را با چسب یا سیلیکون ترمیم کرد؟",
+          "answer": "برای ترک فعال روی ورق باربر، نه. سیلیکون ممکن است نشتی را چند هفته متوقف کند، اما علت یعنی قید حرکتی را برطرف نمی‌کند و برخی سیلانت‌ها خودشان با پلی‌کربنات سازگار نیستند. ترک در چرخه‌های بعدی جلو می‌رود؛ ورق ترک‌خورده باید تعویض و اتصال آن اصلاح شود."
+        },
+        {
+          "question": "چرا ورق نورگیر بعد از برف از جای خود بیرون زده یا شکم داده است؟",
+          "answer": "برف ورق را میان تکیه‌گاه‌ها (لاپه یا پروفیل) خم می‌کند و این خمش لبه‌های ورق را به سمت وسط دهانه می‌کشد. اگر عمق درگیری ورق در پروفیل کم باشد، فاصله تکیه‌گاه‌ها برای بار برف محل زیاد باشد یا درپوش درست بسته نشده باشد، ورق از پروفیل بیرون می‌آید. این وضعیت باید از نظر سازه‌ای بررسی شود، نه فقط با جا انداختن دوباره ورق."
+        },
+        {
+          "question": "آیا برای نصب ورق پلی‌کربنات در زمستان باید کار خاصی کرد؟",
+          "answer": "بله. ورقی که در هوای سرد نصب می‌شود در کوتاه‌ترین طول خود است و در گرمای تابستان بلندتر می‌شود؛ پس فاصله آزاد انتهایی و لقی سوراخ‌ها باید بر اساس دمای زمان نصب و دستورالعمل سازنده تنظیم شود. نصب در گرما هم برعکس است. سی‌پانل این تنظیم را در شاپ‌دراوینگ و کنترل اجرا تعریف می‌کند."
+        }
+      ],
+      "cta": {
+        "headline": "ترک‌های نورگیر را پیش از برف بعدی بررسی کنید",
+        "text": "عکس ترک‌ها از زیر سقف، نقشه یا شاپ‌دراوینگ نورگیر و مشخصات ورق و اتصال‌ها را برای سی‌پانل ارسال کنید تا تیم فنی الگوی ترک، جزئیات اتصال، سازگاری مواد و نیاز به تعویض یا اصلاح دهانه را بررسی کند."
+      }
+    },
+    "en": {
+      "title": "Polycarbonate Rooflight Cracking in Cold Weather: Where It Starts",
+      "metaDescription": "Polycarbonate rooflight cracking in cold weather usually starts at the fixings. Learn why, how to read the crack pattern, the repair limits and the right fix.",
+      "primaryKeyword": "polycarbonate rooflight cracking in cold weather",
+      "summary": "In a sharp cold snap, polycarbonate rooflight sheets contract more than the metal sheeting and structure beneath them. If fixing holes lack clearance, washers are overtightened or the sheet is trapped in its profile, stress concentrates at the screw and a crack starts there; snow and impact make it grow. The fix is to correct the fixing detail and free the sheet's movement, not to cover the crack with silicone.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "After a sudden cold snap, cracks appear around rooflight screws",
+        "body": "When temperatures fall sharply within a short time and snow follows, operators of industrial sheds, warehouses and halls often notice bright lines and fine cracks in the rooflight strips when they look up from inside. These cracks are rarely random. Most start at a screw hole or a sheet edge and run radially or along the sheet's length. Sometimes a multiwall sheet has also shifted in its aluminium glazing bar, slipped out from under the cap, or sagged under snow. The usual reaction is to run silicone over the crack or tighten the screws further, yet both make the restraint that caused the crack even worse. A crack that is only a hairline today grows through the next cycles of cold and warmth and under snow load, opening a leak path and reducing the sheet's capacity.",
+        "points": [
+          "A radial crack opening outward from a screw hole is the most common sign that the sheet could not contract freely.",
+          "Cracks running along the sheet's length from its upper or lower end often come from the sheet being trapped in the cap or end profile.",
+          "A multiwall sheet that has shifted in its profile or slipped out from under the cap shows that edge engagement or end detailing was not adequate for thermal movement and snow load.",
+          "A break in the middle of a span, away from the screws, is more often caused by concentrated snow, ice or impact during snow clearing than by contraction.",
+          "Cracks are usually first visible from below in daylight; on the roof and under snow they are almost impossible to see, and nobody should walk on a rooflight to look for them."
+        ]
+      },
+      "cause": {
+        "title": "Polycarbonate moves more than metal, and the screw holds it back",
+        "body": "Polycarbonate expands and contracts with temperature more than steel sheeting and the supporting structure, which is why installation guidance for translucent sheets stresses oversize holes and load-spreading washers. If a sheet was installed in warm weather with holes the same size as the screw, then in a deep cold snap, as the sheet shortens, the edge of the hole bears on the screw shank and stress gathers in one small point. If the washer is also overtightened, the sheet is locked at that point and has no option but to crack. Snow adds bending between supports and pulls the sheet edges toward mid-span; if the edge engagement in the profile is shallow, the sheet comes out of its seat. A sound polycarbonate sheet keeps much of its toughness in the cold, but a sheet that has aged for years in the sun or been in contact with incompatible materials has become more brittle, and the cold snap only reveals a weakness that already existed.",
+        "points": [
+          "A hole the same size as the screw shank, or a screw driven straight through the sheet without a proper pre-drilled clearance hole, leaves no room for contraction.",
+          "An overcompressed washer locks the sheet at the screw and at the same time loads the sheet surface around the hole.",
+          "A sheet end bonded to its cap or end profile, or closed without free clearance, is pulled or pushed by the sheet's own contraction and expansion.",
+          "Some sealants, solvents and washers that are incompatible with polycarbonate can cause stress cracking of the sheet surface around the fixing.",
+          "Sun ageing, especially of a sheet installed with its protected face downward, reduces the sheet's resistance without an obvious visible sign.",
+          "Support spacing and edge engagement set without regard to the local snow load make bending and pull-out of the sheet under snow more likely."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of polycarbonate contraction at the fixing (pending verification)",
+        "description": "The verified diagram should show a section and plan of a polycarbonate sheet fixed to a purlin: an oversize hole with a load-spreading washer compared with a tight hole, the direction of contraction in cold weather, where stress concentrates and how the crack grows, and the free end clearance of the sheet in its profile. This technical asset is still pending verification.",
+        "callouts": [
+          "Oversize hole versus tight hole",
+          "Stress concentration and crack start",
+          "Free end clearance in the profile"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for assessing and correcting polycarbonate rooflight cracks",
+        "steps": [
+          {
+            "title": "Inspect safely from below",
+            "description": "After a cold snap and snow, the rooflight strips are first checked from inside the hall in daylight, and crack locations are marked on the roof plan. Nobody walks on a rooflight to look at a crack, and any rooftop visit uses a defined route and fall protection."
+          },
+          {
+            "title": "Read the crack pattern",
+            "description": "A radial crack from a screw hole points to restrained movement, a crack from the sheet end points to the sheet being trapped in its profile, and a break at mid-span points to snow load or impact. This separation decides whether the correction belongs in the fixing detail or in the span and sheet type."
+          },
+          {
+            "title": "Review the fixing and edge-engagement details",
+            "description": "Hole size relative to the screw, washer type and compression, free end clearance, edge engagement in the profile and support spacing are compared with the shop drawings and the sheet manufacturer's instructions to find where the sheet's movement has been restrained."
+          },
+          {
+            "title": "Check material compatibility",
+            "description": "Sealants, tapes and washers in contact with the sheet are checked for compatibility with polycarbonate; an incompatible material may hide a crack for a while, but it becomes the source of the next one."
+          },
+          {
+            "title": "Decide between repair and replacement",
+            "description": "An active crack in a load-bearing sheet is not corrected with silicone. A cracked or embrittled sheet is replaced with a specified sheet of the same profile, and fixings are installed with clearance holes, suitable washers and controlled tightening; if snow load is the cause, the span and sheet type are also reviewed."
+          },
+          {
+            "title": "Record and re-inspect after the next cold spell",
+            "description": "Corrected locations are photographed and recorded, then checked again from below after the next cold snap or snowfall to confirm that no new crack has formed and the sheets have stayed in place."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Why do polycarbonate rooflight sheets crack exactly around the screws?",
+          "answer": "Because the screw is the only point where the sheet is locked to the structure. Polycarbonate shortens more than the metal structure in the cold; if the hole is not larger than the screw or the washer is overtightened, that movement presses on the edge of the hole and stress gathers there until a crack starts."
+        },
+        {
+          "question": "Does polycarbonate become brittle in the cold?",
+          "answer": "A sound polycarbonate sheet keeps much of its toughness in the cold. The problem is usually cold combined with other factors: a sheet that has aged in the sun, been in contact with an incompatible sealant or solvent, or been locked at its fixings. The cold reveals these weaknesses; it rarely breaks a sound sheet on its own."
+        },
+        {
+          "question": "Can a crack in a polycarbonate sheet be repaired with adhesive or silicone?",
+          "answer": "Not for an active crack in a load-bearing sheet. Silicone may stop a leak for a few weeks, but it does not remove the cause, which is restrained movement, and some sealants are themselves incompatible with polycarbonate. The crack keeps growing over later cycles; the cracked sheet should be replaced and its fixing corrected."
+        },
+        {
+          "question": "Why has a rooflight sheet slipped out of place or sagged after snow?",
+          "answer": "Snow bends the sheet between its supports (purlins or glazing bars), and that bending pulls the sheet edges toward mid-span. If edge engagement in the profile is shallow, support spacing is too wide for the local snow load, or the cap was not closed correctly, the sheet comes out of the profile. This needs a structural review, not just pushing the sheet back into place."
+        },
+        {
+          "question": "Does installing polycarbonate sheets in winter need anything special?",
+          "answer": "Yes. A sheet installed in cold weather is at its shortest and will lengthen in summer heat, so end clearance and hole clearance must be set according to the installation temperature and the manufacturer's instructions. Installing in hot weather is the reverse. SIPANEL defines this allowance in the shop drawings and execution control."
+        }
+      ],
+      "cta": {
+        "headline": "Have your rooflight cracks reviewed before the next snowfall",
+        "text": "Send photos of the cracks taken from below, the rooflight drawings or shop drawings, and the sheet and fixing specifications, and SIPANEL's technical team will review the crack pattern, fixing details, material compatibility and whether replacement or a span correction is needed."
+      }
+    },
+    "ar": {
+      "title": "تشقق ألواح البولي كربونات في المناور في البرد؛ من أين يبدأ؟",
+      "metaDescription": "تشقق ألواح البولي كربونات في المناور في البرد يبدأ عادة من مواضع البراغي. تعرّف على السبب وقراءة نمط الشقوق وحدود الإصلاح ومنطق SIPANEL لتصحيح التثبيت.",
+      "primaryKeyword": "تشقق ألواح البولي كربونات في المناور في البرد",
+      "summary": "في موجة البرد الحادة ينكمش لوح البولي كربونات في المنور أكثر من الصفائح المعدنية والهيكل الذي تحته. فإذا لم تكن ثقوب البراغي ذات خلوص يسمح بهذه الحركة، أو شُدّت الحلقات أكثر من اللازم، أو علق اللوح داخل المقطع، تتركز الإجهادات حول البرغي ويبدأ الشق من هناك، ثم يوسّعه الثلج والصدمات أثناء إزالة الثلوج. والحل هو تصحيح تفصيلة التثبيت وتحرير حركة اللوح، لا تغطية الشق بالغراء أو السيليكون.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "بعد برد مفاجئ تظهر الشقوق حول براغي المناور",
+        "body": "عندما تنخفض درجة الحرارة بشدة خلال وقت قصير ويعقبها الثلج، يلاحظ مشغلو المستودعات والهناجر والصالات الصناعية في أحيان كثيرة خطوطاً مضيئة وشقوقاً دقيقة في أشرطة المناور عند النظر إليها من الداخل. وهذه الشقوق نادراً ما تكون عشوائية؛ فأغلبها يبدأ من ثقب برغي أو من حافة اللوح ويمتد شعاعياً أو على طول اللوح. وأحياناً يكون اللوح متعدد الجدران قد تحرك داخل مقطع الألمنيوم، أو خرج من تحت الغطاء، أو تقوّس تحت الثلج. ورد الفعل الشائع هو وضع السيليكون على الشق أو زيادة شد البراغي، مع أن الأمرين يزيدان القيد الذي أحدث الشق. فالشق الذي يبدو اليوم شعرياً يكبر مع دورات البرد والدفء التالية وتحت حمل الثلج، فيفتح طريقاً للتسرب ويقلل قدرة اللوح.",
+        "points": [
+          "الشق الشعاعي الذي ينفتح من ثقب البرغي إلى الخارج هو أكثر العلامات شيوعاً على أن اللوح لم يتمكن من الانكماش بحرية.",
+          "الشقوق التي تمتد على طول اللوح من طرفه العلوي أو السفلي ترجع غالباً إلى علوق اللوح في الغطاء أو في المقطع الطرفي.",
+          "اللوح متعدد الجدران الذي تحرك في مقطعه أو خرجت حافته من تحت الغطاء يدل على أن عمق التثبيت أو التفاصيل الطرفية لم تكن كافية للحركة الحرارية وحمل الثلج.",
+          "الكسر في منتصف البحر بعيداً عن البراغي يرتبط في الغالب بحمل مركز من الثلج أو الجليد أو بصدمة أثناء إزالة الثلوج أكثر من ارتباطه بالانكماش.",
+          "تظهر الشقوق عادة أولاً من الأسفل في ضوء النهار، أما على السطح وتحت الثلج فيكاد يتعذر رؤيتها، ولا يجوز المشي على المنور للبحث عنها."
+        ]
+      },
+      "cause": {
+        "title": "البولي كربونات يتحرك أكثر من المعدن والبرغي يمنعه",
+        "body": "يتمدد البولي كربونات وينكمش مع تغير الحرارة أكثر من الصفائح الفولاذية والهيكل الحامل، ولهذا تشدد إرشادات تركيب الألواح الشفافة على الثقوب الأوسع من البرغي وعلى حلقات توزيع الحمل. فإذا رُكّب اللوح في طقس دافئ بثقوب بقدر البرغي تماماً، فإنه في موجة البرد الشديدة، ومع قصر طوله، يضغط جدار الثقب على ساق البرغي وتتجمع الإجهادات في نقطة صغيرة. وإذا كانت الحلقة مشدودة أكثر من اللازم، يصبح اللوح مقفلاً في تلك النقطة فلا يبقى له إلا التشقق. ويضيف الثلج انحناءً للوح بين نقاط الارتكاز ويسحب حوافه نحو منتصف البحر، فإذا كان عمق تثبيت الحافة في المقطع قليلاً خرج اللوح من موضعه. واللوح السليم من البولي كربونات يحتفظ إلى حد كبير بمتانته في البرد، أما اللوح الذي تقادم سنوات تحت الشمس أو لامس مواد غير متوافقة فقد صار أكثر هشاشة، وموجة البرد إنما تكشف ضعفاً كان موجوداً من قبل.",
+        "points": [
+          "الثقب المساوي لساق البرغي، أو البرغي الذي يُدخل مباشرة في اللوح دون ثقب مسبق مناسب، لا يترك مجالاً للانكماش.",
+          "الحلقة المضغوطة أكثر من اللازم تقفل اللوح عند البرغي وتضغط في الوقت نفسه سطح اللوح حول الثقب.",
+          "طرف اللوح الملصق بالغطاء أو بالمقطع الطرفي، أو المغلق دون خلوص حر، يُشد أو يُدفع مع انكماش اللوح وتمدده.",
+          "بعض المواد المانعة للتسرب والمذيبات والحلقات غير المتوافقة مع البولي كربونات قد تسبب تشققاً إجهادياً في سطح اللوح حول التثبيت.",
+          "تقادم اللوح تحت أشعة الشمس، ولا سيما اللوح الذي رُكّب ووجهه المحمي إلى الأسفل، يقلل مقاومته دون علامة ظاهرة واضحة.",
+          "تحديد المسافة بين نقاط الارتكاز وعمق تثبيت اللوح في المقطع دون مراعاة حمل الثلج في الموقع يجعل انحناء اللوح وخروجه تحت الثلج أمراً محتملاً."
+        ]
+      },
+      "visual": {
+        "title": "مخطط انكماش لوح البولي كربونات عند البرغي (بانتظار التحقق)",
+        "description": "ينبغي أن يبين المخطط المعتمد مقطعاً ومسقطاً لتثبيت لوح البولي كربونات على المداد: ثقب أوسع من البرغي مع حلقة توزيع الحمل مقابل ثقب مساوٍ له، واتجاه انكماش اللوح في البرد، وموضع تركز الإجهاد ومسار نمو الشق، والخلوص الحر لطرف اللوح في المقطع. هذا الأصل الفني لا يزال بانتظار التحقق.",
+        "callouts": [
+          "ثقب بخلوص مقابل ثقب مساوٍ",
+          "تركز الإجهاد وبداية الشق",
+          "الخلوص الحر لطرف اللوح في المقطع"
+        ]
+      },
+      "execution": {
+        "title": "منطق SIPANEL لفحص شقوق مناور البولي كربونات وتصحيحها",
+        "steps": [
+          {
+            "title": "فحص آمن من الأسفل",
+            "description": "بعد موجة البرد والثلج تُفحص أشرطة المناور أولاً من داخل الصالة في ضوء النهار، وتُسجل مواضع الشقوق على مخطط السطح. ولا يُمشى على المنور لرؤية شق، وأي زيارة للسطح تتم عبر مسار محدد ووسائل حماية من السقوط."
+          },
+          {
+            "title": "قراءة نمط الشق",
+            "description": "الشق الشعاعي من ثقب البرغي يدل على تقييد الحركة، والشق من طرف اللوح يدل على علوقه في المقطع، والكسر في منتصف البحر يدل على حمل الثلج أو الصدمة. وهذا الفصل يحدد هل التصحيح في تفصيلة التثبيت أم في البحر ونوع اللوح."
+          },
+          {
+            "title": "مراجعة تفاصيل التثبيت وعمق الإمساك",
+            "description": "يُقارن مقاس الثقب بالنسبة للبرغي، ونوع الحلقة ودرجة ضغطها، والخلوص الحر لطرف اللوح، وعمق الإمساك في المقطع، والمسافة بين نقاط الارتكاز بالمخططات التنفيذية وتعليمات الشركة المصنعة لمعرفة أين قُيّدت حركة اللوح."
+          },
+          {
+            "title": "التحقق من توافق المواد",
+            "description": "تُفحص المواد المانعة للتسرب والأشرطة والحلقات الملامسة للوح من حيث توافقها مع البولي كربونات، فالمادة غير المتوافقة قد تخفي الشق مؤقتاً لكنها تصبح مصدر الشق التالي."
+          },
+          {
+            "title": "القرار بين الإصلاح والاستبدال",
+            "description": "لا يُعالج الشق النشط في لوح حامل بالسيليكون. يُستبدل اللوح المتشقق أو الذي صار هشاً بلوح محدد المواصفات من المقطع نفسه، وتُنفذ التثبيتات بثقوب ذات خلوص وحلقات مناسبة وشد مضبوط، وإذا كان السبب حمل الثلج يُراجع البحر ونوع اللوح أيضاً."
+          },
+          {
+            "title": "التوثيق وإعادة الفحص بعد البرد التالي",
+            "description": "تُصور المواضع المصححة وتُوثق، ثم تُفحص من الأسفل مرة أخرى بعد موجة البرد أو الثلج التالية للتأكد من عدم ظهور شق جديد وبقاء الألواح في مواضعها."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "لماذا يتشقق لوح البولي كربونات في المنور حول البراغي تحديداً؟",
+          "answer": "لأن البرغي هو النقطة الوحيدة التي يُقفل فيها اللوح على الهيكل. فالبولي كربونات يقصر في البرد أكثر من الهيكل المعدني، وإذا لم يكن الثقب أوسع من البرغي أو كانت الحلقة مشدودة أكثر من اللازم، تضغط هذه الحركة على جدار الثقب وتتجمع الإجهادات هناك حتى يبدأ الشق."
+        },
+        {
+          "question": "هل يصبح البولي كربونات هشاً في البرد؟",
+          "answer": "اللوح السليم من البولي كربونات يحتفظ إلى حد كبير بمتانته في البرد. والمشكلة عادة هي اجتماع البرد مع عوامل أخرى: لوح تقادم تحت الشمس، أو لامس مادة مانعة للتسرب أو مذيباً غير متوافق، أو قُيّد عند التثبيت. البرد يكشف هذا الضعف، ونادراً ما يكسر لوحاً سليماً وحده."
+        },
+        {
+          "question": "هل يمكن إصلاح شق لوح البولي كربونات بالغراء أو السيليكون؟",
+          "answer": "ليس للشق النشط في لوح حامل. فالسيليكون قد يوقف التسرب بضعة أسابيع لكنه لا يزيل السبب وهو تقييد الحركة، وبعض المواد المانعة للتسرب نفسها غير متوافقة مع البولي كربونات. ويستمر الشق في النمو مع الدورات التالية، لذلك ينبغي استبدال اللوح المتشقق وتصحيح تثبيته."
+        },
+        {
+          "question": "لماذا خرج لوح المنور من موضعه أو تقوّس بعد الثلج؟",
+          "answer": "الثلج يحني اللوح بين نقاط ارتكازه (المدادات أو مقاطع التزجيج)، وهذا الانحناء يسحب حوافه نحو منتصف البحر. فإذا كان عمق إمساك الحافة في المقطع قليلاً، أو كانت المسافة بين نقاط الارتكاز كبيرة بالنسبة لحمل الثلج في الموقع، أو لم يُغلق الغطاء بشكل صحيح، يخرج اللوح من المقطع. وهذا يحتاج إلى مراجعة إنشائية لا إلى إعادة اللوح إلى مكانه فحسب."
+        },
+        {
+          "question": "هل يحتاج تركيب ألواح البولي كربونات في الشتاء إلى إجراء خاص؟",
+          "answer": "نعم. اللوح الذي يُركب في الطقس البارد يكون في أقصر طول له ثم يطول في حر الصيف، لذلك يجب ضبط الخلوص الطرفي وخلوص الثقوب وفق حرارة وقت التركيب وتعليمات الشركة المصنعة، والتركيب في الحر يكون بالعكس. وتحدد SIPANEL هذا الهامش في المخططات التنفيذية ومراقبة التنفيذ."
+        }
+      ],
+      "cta": {
+        "headline": "افحصوا شقوق المناور قبل الثلج القادم",
+        "text": "أرسلوا إلى SIPANEL صور الشقوق من الأسفل، ومخططات المنور أو المخططات التنفيذية، ومواصفات الألواح والتثبيتات، ليراجع الفريق الفني نمط الشقوق وتفاصيل التثبيت وتوافق المواد والحاجة إلى الاستبدال أو تصحيح البحر."
+      }
+    },
+    "ru": {
+      "title": "Трещины поликарбоната зенитных фонарей в мороз: где начинаются",
+      "metaDescription": "Трещины поликарбоната зенитных фонарей в мороз обычно начинаются у крепежа. Причина, чтение рисунка трещин, пределы ремонта и логика SIPANEL по узлу крепления.",
+      "primaryKeyword": "трещины поликарбоната зенитных фонарей в мороз",
+      "summary": "При резком похолодании лист поликарбоната в зенитном фонаре сжимается сильнее профлиста и каркаса под ним. Если у отверстий нет зазора, шайбы перетянуты или лист зажат в профиле, напряжение собирается у самореза, и трещина начинается там; снег и удары при уборке снега её расширяют. Решение — исправить узел крепления и освободить движение листа, а не закрывать трещину силиконом.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "После внезапного мороза вокруг саморезов фонаря появляются трещины",
+        "body": "Когда температура за короткое время резко падает, а следом выпадает снег, эксплуатационники складов, ангаров и производственных цехов часто замечают снизу светлые линии и мелкие трещины на полосах зенитных фонарей. Эти трещины редко бывают случайными: большинство начинается от отверстия под саморез или от кромки листа и идёт радиально или вдоль листа. Иногда сотовый лист к тому же сместился в алюминиевом профиле, вышел из-под прижимной крышки или прогнулся под снегом. Обычная реакция — нанести силикон на трещину или сильнее затянуть саморезы, хотя и то и другое лишь усиливает ту самую связь, которая вызвала трещину. Трещина, которая сегодня выглядит волосяной, растёт в следующих циклах мороза и потепления и под снеговой нагрузкой, открывая путь протечке и снижая несущую способность листа.",
+        "points": [
+          "Радиальная трещина, расходящаяся от отверстия под саморез, — самый частый признак того, что лист не смог свободно сжаться.",
+          "Трещины вдоль листа от верхнего или нижнего торца чаще всего связаны с тем, что лист зажат в прижимной крышке или торцевом профиле.",
+          "Сотовый лист, сместившийся в профиле или вышедший из-под крышки, показывает, что глубины заводки кромки или торцевых узлов не хватило для температурного движения и снеговой нагрузки.",
+          "Излом в середине пролёта, вдали от саморезов, чаще вызван сосредоточенной нагрузкой от снега, льда или ударом при уборке снега, чем сжатием.",
+          "Трещины обычно сначала видны снизу при дневном свете; на кровле и под снегом их почти невозможно заметить, и ходить по фонарю, чтобы их найти, нельзя."
+        ]
+      },
+      "cause": {
+        "title": "Поликарбонат движется сильнее металла, а саморез его удерживает",
+        "body": "Поликарбонат расширяется и сжимается при изменении температуры сильнее, чем стальной профлист и несущая конструкция, поэтому руководства по монтажу светопрозрачных листов настаивают на увеличенных отверстиях и шайбах, распределяющих нагрузку. Если лист смонтировали в тёплую погоду с отверстиями по диаметру самореза, то в сильный мороз, когда лист укорачивается, стенка отверстия упирается в тело самореза, и напряжение собирается в одной маленькой точке. Если шайба к тому же перетянута, лист в этой точке заблокирован, и ему остаётся только треснуть. Снег добавляет изгиб между опорами и тянет кромки листа к середине пролёта; если заводка кромки в профиль мала, лист выходит из посадочного места. Исправный лист поликарбоната в холоде в значительной мере сохраняет ударную вязкость, но лист, который годами старел на солнце или контактировал с несовместимыми материалами, становится более хрупким, и мороз лишь проявляет слабость, существовавшую и раньше.",
+        "points": [
+          "Отверстие по диаметру самореза или саморез, вкрученный прямо через лист без правильного предварительного сверления с зазором, не оставляют места для сжатия.",
+          "Пережатая шайба блокирует лист у самореза и одновременно нагружает поверхность листа вокруг отверстия.",
+          "Торец листа, приклеенный к крышке или торцевому профилю либо закрытый без свободного зазора, тянется или толкается при сжатии и расширении самого листа.",
+          "Некоторые герметики, растворители и шайбы, несовместимые с поликарбонатом, могут вызывать растрескивание под напряжением на поверхности листа вокруг крепежа.",
+          "Старение листа под солнцем, особенно если он смонтирован защищённой стороной вниз, снижает его стойкость без явных видимых признаков.",
+          "Шаг опор и глубина заводки листа в профиль, назначенные без учёта местной снеговой нагрузки, делают прогиб и выход листа под снегом вероятными."
+        ]
+      },
+      "visual": {
+        "title": "Схема сжатия листа поликарбоната у крепежа (ожидает проверки)",
+        "description": "Проверенная схема должна показать разрез и план крепления листа поликарбоната к прогону: увеличенное отверстие с распределяющей шайбой в сравнении с отверстием по диаметру самореза, направление сжатия листа в мороз, место концентрации напряжений и путь роста трещины, а также свободный торцевой зазор листа в профиле. Этот технический материал ещё ожидает проверки.",
+        "callouts": [
+          "Отверстие с зазором и отверстие без зазора",
+          "Концентрация напряжений и начало трещины",
+          "Свободный торцевой зазор в профиле"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL по обследованию и устранению трещин поликарбонатных фонарей",
+        "steps": [
+          {
+            "title": "Безопасный осмотр снизу",
+            "description": "После мороза и снегопада полосы фонарей сначала осматривают изнутри цеха при дневном свете, а места трещин отмечают на плане кровли. По фонарю ради осмотра трещины не ходят, а любой выход на кровлю выполняется по определённому маршруту и со страховкой от падения."
+          },
+          {
+            "title": "Чтение рисунка трещин",
+            "description": "Радиальная трещина от отверстия указывает на стеснённое движение, трещина от торца — на зажатие листа в профиле, излом в середине пролёта — на снеговую нагрузку или удар. Это разделение определяет, что исправлять: узел крепления или пролёт и тип листа."
+          },
+          {
+            "title": "Проверка узлов крепления и заводки кромки",
+            "description": "Размер отверстия относительно самореза, тип и степень обжатия шайбы, свободный торцевой зазор, глубину заводки в профиль и шаг опор сравнивают с рабочими чертежами и инструкцией производителя листа, чтобы найти, где движение листа было ограничено."
+          },
+          {
+            "title": "Проверка совместимости материалов",
+            "description": "Герметики, ленты и шайбы, контактирующие с листом, проверяют на совместимость с поликарбонатом: несовместимый материал может на время скрыть трещину, но сам становится источником следующей."
+          },
+          {
+            "title": "Выбор между ремонтом и заменой",
+            "description": "Активную трещину в несущем листе силиконом не исправляют. Треснувший или охрупчившийся лист заменяют листом с заданными характеристиками того же профиля, а крепёж выполняют с отверстиями с зазором, подходящими шайбами и контролируемой затяжкой; если причина в снеговой нагрузке, пересматривают также пролёт и тип листа."
+          },
+          {
+            "title": "Фиксация и повторный осмотр после следующего мороза",
+            "description": "Исправленные места фотографируют и документируют, а после следующего похолодания или снегопада снова проверяют снизу, чтобы убедиться, что новых трещин нет и листы остались на месте."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Почему лист поликарбоната в фонаре трескается именно вокруг саморезов?",
+          "answer": "Потому что саморез — единственная точка, где лист жёстко связан с конструкцией. В мороз поликарбонат укорачивается сильнее металлического каркаса; если отверстие не больше самореза или шайба перетянута, это движение давит на стенку отверстия, и напряжение собирается там, пока не начнётся трещина."
+        },
+        {
+          "question": "Становится ли поликарбонат хрупким на морозе?",
+          "answer": "Исправный лист поликарбоната в холоде в значительной мере сохраняет ударную вязкость. Проблема обычно в сочетании мороза с другими факторами: лист состарился на солнце, контактировал с несовместимым герметиком или растворителем либо зажат в креплении. Мороз проявляет эти слабости, но сам по себе редко ломает исправный лист."
+        },
+        {
+          "question": "Можно ли отремонтировать трещину в поликарбонате клеем или силиконом?",
+          "answer": "Для активной трещины в несущем листе — нет. Силикон может остановить протечку на несколько недель, но не устраняет причину — стеснённое движение, а некоторые герметики сами несовместимы с поликарбонатом. Трещина продолжает расти в следующих циклах; треснувший лист следует заменить, а его крепление исправить."
+        },
+        {
+          "question": "Почему лист фонаря после снегопада вышел из профиля или прогнулся?",
+          "answer": "Снег изгибает лист между опорами (прогонами или профилями), и этот изгиб тянет кромки листа к середине пролёта. Если заводка кромки в профиль мала, шаг опор слишком велик для местной снеговой нагрузки или крышка закрыта неправильно, лист выходит из профиля. Это требует конструктивной проверки, а не просто возврата листа на место."
+        },
+        {
+          "question": "Нужно ли что-то особое при монтаже поликарбоната зимой?",
+          "answer": "Да. Лист, смонтированный в холод, находится в самом коротком состоянии и летом удлинится, поэтому торцевой зазор и зазор в отверстиях нужно назначать по температуре монтажа и инструкции производителя. При монтаже в жару — наоборот. SIPANEL задаёт этот запас в рабочих чертежах и контроле монтажа."
+        }
+      ],
+      "cta": {
+        "headline": "Проверьте трещины фонарей до следующего снегопада",
+        "text": "Отправьте в SIPANEL фотографии трещин снизу, чертежи или рабочую документацию фонаря и характеристики листа и крепежа — технический отдел оценит рисунок трещин, узлы крепления, совместимость материалов и необходимость замены или корректировки пролёта."
+      }
+    }
+  }
+}

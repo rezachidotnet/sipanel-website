@@ -5,18 +5,19 @@ import article1 from '@/content/insights/aluminium-cladding-panel-detachment-str
 import article2 from '@/content/insights/aluminium-cladding-rain-penetration-behind-facade.json';
 import article3 from '@/content/insights/etfe-cushion-hail-puncture-inspection-repair.json';
 import article4 from '@/content/insights/etfe-cushion-snow-load-power-outage-pressure.json';
-import article5 from '@/content/insights/retractable-roof-power-outage-stuck-mid-travel.json';
-import article6 from '@/content/insights/retractable-roof-winter-snow-ice-operation.json';
-import article7 from '@/content/insights/rooflight-drip-leak-or-condensation-diagnosis.json';
-import article8 from '@/content/insights/rooflight-fall-through-risk-winter-roof-work.json';
-import article9 from '@/content/insights/sandwich-panel-building-heat-loss-air-leakage.json';
-import article10 from '@/content/insights/sandwich-panel-joint-leakage-risk.json';
-import article11 from '@/content/insights/sandwich-panel-roof-snow-load-drift-damage.json';
-import article12 from '@/content/insights/standing-seam-roof-drainage-logic.json';
-import article13 from '@/content/insights/standing-seam-roof-snow-slide-snow-guards.json';
-import article14 from '@/content/insights/standing-seam-roof-wind-uplift-edge-corner-control.json';
-import article15 from '@/content/insights/tensile-membrane-ponding-pre-winter-check.json';
-import article16 from '@/content/insights/tensile-membrane-wind-damage-inspection-after-storm.json';
+import article5 from '@/content/insights/polycarbonate-rooflight-cracking-cold-snap-fixings.json';
+import article6 from '@/content/insights/retractable-roof-power-outage-stuck-mid-travel.json';
+import article7 from '@/content/insights/retractable-roof-winter-snow-ice-operation.json';
+import article8 from '@/content/insights/rooflight-drip-leak-or-condensation-diagnosis.json';
+import article9 from '@/content/insights/rooflight-fall-through-risk-winter-roof-work.json';
+import article10 from '@/content/insights/sandwich-panel-building-heat-loss-air-leakage.json';
+import article11 from '@/content/insights/sandwich-panel-joint-leakage-risk.json';
+import article12 from '@/content/insights/sandwich-panel-roof-snow-load-drift-damage.json';
+import article13 from '@/content/insights/standing-seam-roof-drainage-logic.json';
+import article14 from '@/content/insights/standing-seam-roof-snow-slide-snow-guards.json';
+import article15 from '@/content/insights/standing-seam-roof-wind-uplift-edge-corner-control.json';
+import article16 from '@/content/insights/tensile-membrane-ponding-pre-winter-check.json';
+import article17 from '@/content/insights/tensile-membrane-wind-damage-inspection-after-storm.json';
 
 export const rawInsightArticleFiles: unknown[] = [
   article0,
@@ -35,5 +36,6 @@ export const rawInsightArticleFiles: unknown[] = [
   article13,
   article14,
   article15,
-  article16
+  article16,
+  article17
 ];
