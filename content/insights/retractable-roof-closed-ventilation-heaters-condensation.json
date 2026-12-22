@@ -1,0 +1,414 @@
+{
+  "slug": "retractable-roof-closed-ventilation-heaters-condensation",
+  "category": "retractable_roofs",
+  "status": "published",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "faqIds": [
+    "open-or-closed-on-pollution-days",
+    "drips-without-rain",
+    "gas-patio-heaters-closed-roof",
+    "leave-roof-slightly-open",
+    "where-to-place-extract-fan"
+  ],
+  "relatedProjects": [
+    "absaar-water-park"
+  ],
+  "relatedInsights": [
+    "retractable-roof-winter-snow-ice-operation",
+    "rooflight-drip-leak-or-condensation-diagnosis"
+  ],
+  "relatedResources": [],
+  "trend": {
+    "topic": "Air-pollution warnings for Tehran and nearby cities, 29 Azar-3 Dey 1405 (Dec 2026), from temperature inversion: retractable roofs kept closed for days, heaters, condensation and ventilation",
+    "rationale": "Outlets citing the Meteorological Organization reported yellow, then orange, air-pollution warnings for Tehran, Karaj, Arak and Isfahan from 29 Azar to 3 Dey 1405, caused by a stable atmosphere and intensified inversion, with lows near freezing. On such days restaurants, cafes and courtyards keep retractable roofs shut for long periods while gas heaters and kitchens run, so condensation and combustion products build up. Safety and health guidance confirms combustion heaters release water vapour and combustion products and need ventilation in enclosed dining spaces. Existing retractable-roof articles cover snow/ice and power outages; none covers ventilating the closed state.",
+    "observedAt": "2026-12-22",
+    "sources": [
+      "https://tabnak.ir/fa/news/4209210",
+      "https://tabnak.ir/fa/news/4209707",
+      "https://www.worksafebc.com/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces?lang=en",
+      "https://www.health.nsw.gov.au/environment/factsheets/Pages/unflued-gas-heaters.aspx",
+      "https://basc.pnnl.gov/resource-guides/unvented-combustion-appliances",
+      "https://cabriostructures.com/outdoor-dining-restaurant-tips/"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "تهویه فضای زیر سقف متحرک بسته در روزهای سرد و آلوده",
+      "metaDescription": "تهویه فضای زیر سقف متحرک بسته در روزهای وارونگی هوا چگونه کنترل شود؟ رطوبت، تعریق و گازهای بخاری، و منطق سی‌پانل برای تهویه بدون باز کردن کامل سقف.",
+      "primaryKeyword": "تهویه فضای زیر سقف متحرک بسته",
+      "summary": "وقتی سرما و آلودگی هوا سقف متحرک را چند روز بسته نگه می‌دارد، رستوران یا حیاط زیر آن عملاً به اتاقی بسته تبدیل می‌شود که برای آن طراحی نشده است. بخاری، آشپزخانه و افراد رطوبت و محصولات احتراق را بالا می‌برند و رطوبت روی پوسته و درزهای سرد به قطره تبدیل می‌شود. راه‌حل باز کردن سقف در هوای آلوده نیست؛ مسیر تهویه مستقل از حرکت سقف، نوع گرمایش و وضعیت‌های مجاز سقف باید با طراح تأسیسات تعریف شود.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "سقفی که برای آلودگی بسته مانده و هوای زیرش سنگین شده است",
+        "body": "در روزهایی که هواشناسی برای پایداری جو و وارونگی دما هشدار آلودگی صادر می‌کند، بهره‌برداران رستوران‌ها، کافه‌ها، تراس‌های پذیرایی و حیاط‌های مرکزی دارای سقف متحرک معمولاً یک تصمیم ساده می‌گیرند: سقف بسته بماند تا هوای سرد و آلوده وارد نشود. این تصمیم در ساعت اول منطقی است، اما وقتی چند روز ادامه پیدا می‌کند، نشانه‌های تازه‌ای ظاهر می‌شود. از نیمه شب تا صبح روی سطح داخلی پوسته، قاب‌ها و محل درزهای متحرک قطره جمع می‌شود و هنگام شروع کار روی میزها و کف می‌چکد. مهمانان از بوی غذا و هوای سنگین شکایت می‌کنند و شیشه‌ها یا پانل‌های شفاف کدر می‌شوند. در بسیاری از این فضاها بخاری‌های قارچی گازی یا بخاری‌های بدون دودکش زیر سقف روشن است، چون فضا در اصل به‌عنوان فضای باز پوشیده تجهیز شده بود. نتیجه، فضایی است که هیچ‌کس آن را به‌عنوان یک اتاق بسته طراحی نکرده، اما در عمل به‌مدت چند روز همان رفتار را دارد.",
+        "points": [
+          "قطره‌هایی که بعد از چند روز بسته ماندن سقف و بدون هیچ بارشی دیده می‌شوند، معمولاً نشانه تعریق ناشی از تجمع رطوبت داخلی هستند، نه نشت آب از بیرون.",
+          "کدر شدن سطح داخلی پوسته شفاف و قطره‌های ردیفی در امتداد قاب‌ها نشان می‌دهد هوای مرطوب به سطح سرد رسیده و راه خروجی ندارد.",
+          "بوی ماندگار غذا یا دود، و احساس سنگینی هوا در ساعات شلوغ، علامت کمبود تعویض هوا در وضعیت بسته است.",
+          "بخاری‌هایی که برای فضای باز انتخاب شده‌اند، حالا در فضایی کار می‌کنند که سقف و گاهی دیواره‌های کناری آن بسته است.",
+          "تصمیم باز یا بسته بودن سقف در روزهای آلوده بدون هیچ دستورالعمل مکتوبی به اپراتور هر شیفت واگذار شده است."
+        ]
+      },
+      "cause": {
+        "title": "فضای نیمه‌باز با بسته شدن سقف به اتاق بسته تبدیل می‌شود",
+        "body": "در بیشتر پروژه‌های سقف متحرک، تهویه به‌طور ضمنی به خود سقف سپرده شده است: فرض این است که هر وقت هوا مساعد باشد، سقف باز می‌شود و هوای داخل عوض می‌شود. در روزهای وارونگی دما، هوای بیرون هم سرد است و هم آلوده، پس این فرض عملاً از کار می‌افتد و سقف برای مدت طولانی بسته می‌ماند. در این حالت منابع رطوبت داخلی بدون وقفه کار می‌کنند. سوختن گاز، علاوه بر محصولات احتراق، بخار آب تولید می‌کند و بخاری بدون دودکش همه این‌ها را مستقیماً وارد هوای همان فضا می‌کند. آشپزخانه باز، ظرف‌های غذای گرم، گیاهان، استخر یا آب‌نما و تنفس افراد هم رطوبت اضافه می‌کنند. هوای گرم و مرطوب بالا می‌رود و زیر پوسته جمع می‌شود؛ جایی که سطح، به‌ویژه در قاب‌ها، ناودان‌های محل بسته‌شدن و محل هم‌پوشانی بخش‌های متحرک، سردترین نقطه است. پیوستگی عایق در این نقاط به‌دلیل نیاز به حرکت معمولاً کمتر از یک سقف ثابت است. از طرف دیگر، برس‌ها و نوارهای آب‌بندی که برای جلوگیری از ورود باران طراحی شده‌اند، نفوذ هوای ناخواسته را هم کم می‌کنند؛ بنابراین هر چه سقف آب‌بندتر باشد، تعویض هوای اتفاقی کمتر است. عامل آخر ایمنی است: بسیاری از سازندگان بخاری‌های فضای باز صراحتاً استفاده از آن‌ها را در فضای بسته مجاز نمی‌دانند و نهادهای ایمنی کار درباره تجمع مونوکسید کربن در فضاهای پذیرایی بیرونی که با سقف و دیوار بسته شده‌اند هشدار داده‌اند.",
+        "points": [
+          "تهویه فضا به باز شدن سقف وابسته شده است، در حالی که در روزهای سرد و آلوده باز کردن سقف گزینه قابل‌قبولی نیست.",
+          "سوختن گاز بخار آب و محصولات احتراق تولید می‌کند و بخاری بدون دودکش همه آن را در همان فضا رها می‌کند.",
+          "قاب‌ها، درزهای متحرک و ناودان‌های حالت بسته سردترین سطوح هستند و رطوبت اول روی آن‌ها به قطره تبدیل می‌شود.",
+          "آب‌بندی بهتر سقف در برابر باران، تعویض هوای ناخواسته را هم کم می‌کند و رطوبت را در فضا نگه می‌دارد.",
+          "دستورالعمل سازنده بخاری و شرایط فضای بسته در زمان انتخاب تجهیزات معمولاً با وضعیت بسته سقف تطبیق داده نشده است."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام جریان هوا و رطوبت زیر سقف متحرک بسته (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع یک فضای پذیرایی با سقف متحرک در وضعیت بسته را نشان دهد: منابع رطوبت و محصولات احتراق مانند بخاری و آشپزخانه، بالا رفتن هوای گرم و مرطوب، نقاط سرد قاب و درز متحرک که تعریق در آن‌ها شروع می‌شود، مسیر هدایت آب تعریق به زهکشی، و یک مسیر تهویه کنترل‌شده مستقل از حرکت سقف شامل ورودی هوای تازه و خروجی در نقطه بالا. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "منابع رطوبت و احتراق",
+          "نقاط سرد قاب و درز متحرک",
+          "مسیر آب تعریق",
+          "تهویه مستقل از حرکت سقف"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای تهویه و کنترل تعریق در وضعیت بسته",
+        "steps": [
+          {
+            "title": "روشن کردن ماهیت فضا در وضعیت بسته",
+            "description": "مدارک طراحی، کاربری فضا و فهرست تجهیزات گرمایشی و پخت زیر سقف بررسی می‌شود تا روشن شود فضا در وضعیت بسته به‌عنوان فضای بسته ارزیابی شده است یا نه. دستورالعمل سازنده هر بخاری درباره استفاده در فضای بسته یا نیمه‌بسته کنار همین مدارک گذاشته می‌شود. تعیین نرخ تهویه و نوع گرمایش با طراح تأسیسات و مسئول ایمنی است؛ نقش سی‌پانل این است که پوسته و منطق حرکت با آن تصمیم هماهنگ باشد."
+          },
+          {
+            "title": "تعریف مسیر تهویه مستقل از حرکت سقف",
+            "description": "با طراح تأسیسات مشخص می‌شود هوای تازه از کجا وارد و هوای مرطوب از کجا خارج شود، بدون اینکه سقف باز شود. خروجی معمولاً در نقطه بالا و نزدیک محل تجمع هوای گرم منطقی‌تر است. محل دریچه‌ها، لوورها یا عبور کانال از لبه ثابت، دیواره کناری یا سازه پیرامونی بررسی می‌شود تا آب‌بندی، ورود باران با باد و تداخل با محل جمع‌شدن پوشش کنترل شود."
+          },
+          {
+            "title": "بررسی وضعیت شکاف تهویه با سازنده مکانیزم",
+            "description": "اگر قرار است سقف برای تعویض هوا کمی باز بماند، باید از سازنده و طراح پرسیده شود که آیا چنین وضعیت میانی برای باد، باران و برف بررسی شده و سیستم کنترل می‌تواند آن را به‌طور تکرارپذیر نگه دارد. وضعیتی که در مدارک تعریف نشده، به‌عنوان وضعیت دائمی بهره‌برداری استفاده نمی‌شود و حسگرهای باد و باران باید در آن وضعیت هم فعال باشند."
+          },
+          {
+            "title": "کنترل نقاط سرد و مسیر آب تعریق",
+            "description": "محل‌هایی که قطره دیده شده روی پلان سقف ثبت می‌شوند تا با نقاط سرد قاب، درز متحرک و ناودان مقایسه شوند. جایی که هندسه پروفیل اجازه می‌دهد، آب تعریق با لبه چکان یا کانال جمع‌آوری به زهکشی هدایت می‌شود تا روی میز و مسیر عبور نریزد. هر اصلاح در جزئیات درز یا عایق با سازنده سیستم هماهنگ می‌شود تا حرکت و آب‌بندی آسیب نبیند."
+          },
+          {
+            "title": "هماهنگی حسگرها و هشدارها با منطق کنترل",
+            "description": "حسگرهای رطوبت و در صورت نیاز حسگر مونوکسید کربن، که انتخاب و محل آن‌ها با طراح تأسیسات است، به هشدار و فرمان تهویه وصل می‌شوند. اینکه آیا هر یک از این هشدارها باید به منطق حرکت سقف هم وصل شود، با سازنده سیستم کنترل بررسی می‌شود؛ سقفی که در باد یا باران خودبه‌خود باز شود ریسک تازه‌ای ایجاد می‌کند، پس تصمیم حرکت در این شرایط با اپراتور و پس از بازبینی چشمی می‌ماند."
+          },
+          {
+            "title": "دستورالعمل مکتوب روزهای آلودگی",
+            "description": "برای روزهای هشدار آلودگی و سرما یک روال ثابت نوشته می‌شود: کدام حالت تهویه فعال شود، کدام بخاری‌ها مطابق دستورالعمل سازنده مجاز هستند، تعویض هوا در چه ساعت‌هایی که کیفیت هوای بیرون بهتر است انجام شود، و چه کسی وضعیت قطره، کدری پوسته و هشدارها را در دفترچه ثبت کند. این ثبت‌ها بعداً نشان می‌دهد مشکل به تهویه، به گرمایش یا به جزئیات پوسته برمی‌گردد."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "در روزهای آلودگی هوا سقف متحرک را باز کنیم یا بسته نگه داریم؟",
+          "answer": "بسته نگه داشتن سقف در ساعات اوج آلودگی منطقی است، به شرط اینکه فضا راه دیگری برای تعویض هوا داشته باشد. اگر تهویه فضا فقط به باز شدن سقف وابسته است، مشکل در خود سقف نیست؛ باید با طراح تأسیسات مسیر ورود هوای تازه و خروج هوای مرطوب مستقل از حرکت سقف تعریف شود و تا آن زمان منابع رطوبت و احتراق در فضا محدود شوند."
+        },
+        {
+          "question": "سقف چند روز است بسته مانده و باران هم نباریده؛ چرا از آن آب می‌چکد؟",
+          "answer": "در این شرایط محتمل‌ترین علت تعریق است: رطوبت بخاری، آشپزخانه و افراد در فضا جمع شده و روی سردترین سطوح، یعنی قاب‌ها و درزهای متحرک، به قطره تبدیل می‌شود. برای اطمینان، محل و زمان قطره‌ها را ثبت کنید؛ قطره‌ای که در شب‌های سرد و بدون بارش و در امتداد قاب‌ها ظاهر می‌شود معمولاً تعریق است، اما قطره‌ای که فقط بعد از باران و در یک نقطه ثابت دیده می‌شود باید به‌عنوان نشتی بررسی شود."
+        },
+        {
+          "question": "آیا استفاده از بخاری قارچی گازی زیر سقف متحرک بسته مجاز است؟",
+          "answer": "پاسخ را دستورالعمل سازنده همان بخاری و طراح تأسیسات تعیین می‌کند، نه نوع سقف. بسیاری از سازندگان بخاری‌های فضای باز استفاده در فضای بسته را مجاز نمی‌دانند و فضایی که سقف آن بسته و دیواره‌هایش کشیده شده، ممکن است دیگر فضای باز حساب نشود. گرمایش برقی تابشی بخار آب و محصولات احتراق به هوای فضا اضافه نمی‌کند و در وضعیت بسته گزینه‌ای است که باید با طراح تأسیسات بررسی شود."
+        },
+        {
+          "question": "آیا می‌شود سقف را کمی باز گذاشت تا هوا عوض شود؟",
+          "answer": "فقط اگر سازنده و طراح تأیید کنند که این وضعیت میانی برای باد، باران و برف بررسی شده و سیستم کنترل می‌تواند آن را با اطمینان نگه دارد. باز گذاشتن سقف در موقعیتی که در مدارک تعریف نشده، ممکن است پوشش را در برابر باد آسیب‌پذیر کند یا آب را به محل جمع‌شدن پوشش هدایت کند. در روزهای آلوده هم این شکاف هوای آلوده بیرون را وارد می‌کند، پس معمولاً مسیر تهویه کنترل‌شده گزینه پایدارتری است."
+        },
+        {
+          "question": "هواکش یا فن را کجا نصب کنیم که به سقف آسیب نزند؟",
+          "answer": "خروجی هوای مرطوب معمولاً در نقطه بالای فضا، جایی که هوای گرم جمع می‌شود، مؤثرتر است، اما نباید روی پوشش متحرک یا در مسیر حرکت آن نصب شود. محل مناسب‌تر معمولاً لبه ثابت، دیواره کناری یا سازه پیرامونی است و هر عبور کانال یا دریچه از پوسته باید با جزئیات آب‌بندی و با هماهنگی سازنده سقف اجرا شود. ظرفیت و نوع فن را طراح تأسیسات تعیین می‌کند."
+        }
+      ],
+      "cta": {
+        "headline": "تهویه و تعریق سقف متحرک خود را پیش از روز آلوده بعدی بازبینی کنید",
+        "text": "مدارک سقف، دستورالعمل سازنده مکانیزم، فهرست بخاری‌ها و تجهیزات زیر سقف، و عکس یا گزارش محل قطره‌ها را ارسال کنید تا تیم فنی سی‌پانل وضعیت‌های مجاز سقف، نقاط سرد پوسته و امکان مسیر تهویه مستقل از حرکت را بررسی کند و با طراح تأسیسات پروژه هماهنگ شود."
+      }
+    },
+    "en": {
+      "title": "Ventilating spaces under a closed retractable roof on smoggy days",
+      "metaDescription": "Ventilating spaces under a closed retractable roof on inversion days: moisture, condensation, heater gases and SIPANEL's logic for venting without opening it.",
+      "primaryKeyword": "ventilating spaces under a closed retractable roof",
+      "summary": "When cold and smog keep a retractable roof shut for days, the restaurant or courtyard beneath becomes a closed room. Heaters, kitchens and people add moisture and combustion products, and the moisture drips from the cold skin and joints. Rather than opening into polluted air, define with the mechanical designer a ventilation path that needs no roof movement, the heating type and permitted roof states.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "A roof kept shut against pollution, and stale air building up underneath",
+        "body": "On days when the meteorological service issues pollution warnings because of a stable atmosphere and temperature inversion, operators of restaurants, cafes, hospitality terraces and courtyards with retractable roofs usually make a simple decision: keep the roof closed so cold, polluted air stays out. That decision makes sense for the first hour, but when it lasts several days new symptoms appear. From midnight to morning, droplets collect on the inner surface of the skin, on the frames and along the moving joints, and once service starts they drip onto tables and floors. Guests complain about lingering food smells and heavy air, and transparent panels fog over. In many of these spaces gas patio heaters or flueless heaters are running under the roof, because the space was originally equipped as a covered outdoor area. The result is a space nobody designed as a closed room that behaves exactly like one for days at a time.",
+        "points": [
+          "Drips that appear after the roof has been closed for several days, with no rain at all, usually indicate condensation from internal moisture build-up rather than water getting in from outside.",
+          "Fogging on the inside of a transparent skin and rows of droplets along the frames show that moist air has reached a cold surface and has no way out.",
+          "Persistent food or smoke odours and heavy air at busy hours are signs of insufficient air exchange in the closed state.",
+          "Heaters selected for open-air use are now running in a space whose roof, and sometimes side screens, are closed.",
+          "Whether the roof stays open or closed on polluted days has been left to each shift's operator without any written procedure."
+        ]
+      },
+      "cause": {
+        "title": "Closing the roof turns a semi-open space into a closed room",
+        "body": "In most retractable roof projects, ventilation has been implicitly handed to the roof itself: the assumption is that whenever the weather allows, the roof opens and the air underneath is refreshed. On inversion days the outside air is both cold and polluted, so that assumption stops working and the roof stays closed for long periods. Meanwhile internal moisture sources keep running. Burning gas produces water vapour in addition to combustion products, and a flueless heater releases all of it straight into the same space. An open kitchen, hot food service, plants, a pool or water feature, and people's breathing add more moisture. Warm moist air rises and collects under the skin, where the surface is coldest, especially at frames, closing-joint gutters and the overlaps between moving sections. Because these points have to move, insulation continuity there is usually lower than in a fixed roof. At the same time, the brushes and gaskets designed to keep rain out also reduce unintended air leakage, so the tighter the roof, the less incidental air exchange there is. The last factor is safety: many manufacturers of outdoor heaters explicitly state that they must not be used in enclosed areas, and occupational safety bodies have warned about carbon monoxide build-up in outdoor dining spaces that have been enclosed with roofs and walls.",
+        "points": [
+          "Ventilation of the space depends on opening the roof, while on cold, polluted days opening it is not an acceptable option.",
+          "Burning gas produces water vapour and combustion products, and a flueless heater releases all of it into the same space.",
+          "Frames, moving joints and closed-state gutters are the coldest surfaces, so moisture condenses there first.",
+          "Better rain sealing also cuts unintended air exchange and keeps moisture inside the space.",
+          "The heater manufacturer's instructions and the conditions of an enclosed space were usually never checked against the roof's closed state when the equipment was chosen."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of air and moisture flow under a closed retractable roof (pending verification)",
+        "description": "The verified diagram should show a section through a hospitality space with a retractable roof in the closed state: moisture and combustion sources such as heaters and the kitchen, warm moist air rising, the cold points at frames and moving joints where condensation starts, the path that leads condensate to drainage, and a controlled ventilation route independent of roof movement, including a fresh-air inlet and a high-level outlet. This technical asset is still pending verification.",
+        "callouts": [
+          "Moisture and combustion sources",
+          "Cold points at frames and moving joints",
+          "Condensate path",
+          "Ventilation independent of roof movement"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL logic for ventilation and condensation control in the closed state",
+        "steps": [
+          {
+            "title": "Clarify what the space is when the roof is closed",
+            "description": "Design documents, the space's use and the list of heating and cooking equipment under the roof are reviewed to establish whether the closed state was ever assessed as an enclosed space. Each heater manufacturer's instructions on use in enclosed or semi-enclosed areas are placed next to those documents. Ventilation rates and heating type are decided by the mechanical designer and the person responsible for safety; SIPANEL's role is to make the skin and the movement logic consistent with that decision."
+          },
+          {
+            "title": "Define a ventilation path independent of roof movement",
+            "description": "With the mechanical designer it is agreed where fresh air enters and where moist air leaves, without opening the roof. An outlet at high level, close to where warm air collects, is usually the more logical choice. Positions for vents, louvres or duct passages through the fixed edge, side walls or perimeter structure are reviewed so that sealing, wind-driven rain and interference with the parking zone of the moving cover are controlled."
+          },
+          {
+            "title": "Check a ventilation-gap state with the mechanism supplier",
+            "description": "If the roof is to stay slightly open for air exchange, the supplier and designer must confirm whether such an intermediate state has been checked for wind, rain and snow, and whether the control system can hold it repeatably. A position not defined in the documents is not used as a permanent operating state, and wind and rain sensors must remain active in that position too."
+          },
+          {
+            "title": "Control cold points and the condensate path",
+            "description": "Locations where drips have been seen are marked on the roof plan and compared with the cold points at frames, moving joints and gutters. Where the profile geometry allows, condensate is guided by a drip edge or collection channel to drainage so it does not fall onto tables and walkways. Any change to joint or insulation details is coordinated with the system supplier so that movement and sealing are not compromised."
+          },
+          {
+            "title": "Coordinate sensors and alarms with the control logic",
+            "description": "Humidity sensors and, where needed, carbon monoxide detection, selected and positioned by the mechanical designer, are linked to alarms and ventilation commands. Whether any of these alarms should also feed the roof's movement logic is reviewed with the control-system supplier; a roof that opens by itself in wind or rain creates a new risk, so the movement decision in these conditions stays with the operator after a visual check."
+          },
+          {
+            "title": "A written procedure for pollution days",
+            "description": "A fixed routine is written for pollution and cold warnings: which ventilation mode is activated, which heaters are permitted under the manufacturer's instructions, at what hours air is exchanged when outdoor air quality is better, and who records drips, fogging and alarms in a logbook. These records later show whether the problem lies in ventilation, in heating or in the skin details."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "On polluted days, should the retractable roof be opened or kept closed?",
+          "answer": "Keeping the roof closed during peak pollution hours is reasonable, provided the space has another way to exchange air. If ventilation depends only on opening the roof, the problem is not the roof itself; a fresh-air inlet and a moist-air outlet independent of roof movement should be defined with the mechanical designer, and until then moisture and combustion sources in the space should be limited."
+        },
+        {
+          "question": "The roof has been closed for days and it has not rained. Why is water dripping from it?",
+          "answer": "In these conditions the most likely cause is condensation: moisture from heaters, the kitchen and people has accumulated and turns into droplets on the coldest surfaces, the frames and moving joints. To be sure, record where and when the drips appear; drips that form along frames on cold, dry nights are usually condensation, while drips seen only after rain at one fixed point should be investigated as a leak."
+        },
+        {
+          "question": "Is it acceptable to run gas patio heaters under a closed retractable roof?",
+          "answer": "The answer is set by that heater's manufacturer instructions and the mechanical designer, not by the roof type. Many manufacturers of outdoor heaters do not permit use in enclosed areas, and a space whose roof is closed and side screens are drawn may no longer count as open air. Electric radiant heating adds no water vapour or combustion products to the air and is an option for the closed state that should be reviewed with the mechanical designer."
+        },
+        {
+          "question": "Can we leave the roof slightly open to let air change?",
+          "answer": "Only if the supplier and designer confirm that this intermediate state has been checked for wind, rain and snow and that the control system can hold it reliably. Leaving the roof in a position not defined in the documents may make the cover vulnerable to wind or guide water into its parking zone. On polluted days the gap also lets polluted outside air in, so a controlled ventilation path is usually the more durable option."
+        },
+        {
+          "question": "Where should an extract fan or vent go so it does not damage the roof?",
+          "answer": "A moist-air outlet is usually most effective at the top of the space, where warm air collects, but it must not be mounted on the moving cover or in its travel path. A better location is usually the fixed edge, a side wall or the perimeter structure, and any duct or vent passing through the skin must be detailed for watertightness in coordination with the roof supplier. Fan capacity and type are set by the mechanical designer."
+        }
+      ],
+      "cta": {
+        "headline": "Review ventilation and condensation under your retractable roof before the next pollution day",
+        "text": "Send the roof documents, the mechanism supplier's instructions, the list of heaters and equipment under the roof, and photos or notes of where drips occur, so SIPANEL's technical team can review the roof's permitted states, the cold points of the skin and the options for a ventilation path independent of movement, in coordination with the project's mechanical designer."
+      }
+    },
+    "ar": {
+      "title": "تهوية الفراغ تحت السقف المتحرك المغلق في الأيام الباردة والملوثة",
+      "metaDescription": "كيف تُضبط تهوية الفراغ تحت السقف المتحرك المغلق في أيام الانقلاب الحراري؟ الرطوبة والتكثف وغازات المدافئ، ومنهج SIPANEL للتهوية دون فتح السقف بالكامل.",
+      "primaryKeyword": "تهوية الفراغ تحت السقف المتحرك المغلق",
+      "summary": "عندما يُبقي البرد وتلوث الهواء السقف المتحرك مغلقاً لأيام، يتحول المطعم أو الفناء تحته إلى غرفة مغلقة لم يُصمم لها. ترفع المدافئ والمطبخ والأشخاص الرطوبة ونواتج الاحتراق، فتتحول الرطوبة إلى قطرات على الغلاف والفواصل الباردة. الحل ليس الفتح في هواء ملوث، بل تحديد مسار تهوية مستقل عن حركة السقف ونوع التدفئة والأوضاع المسموح بها للسقف مع مصمم الأنظمة الميكانيكية.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "سقف بقي مغلقاً بسبب التلوث وهواء ثقيل يتراكم تحته",
+        "body": "في الأيام التي تصدر فيها الأرصاد الجوية تحذيرات من التلوث بسبب استقرار الجو والانقلاب الحراري، يتخذ مشغلو المطاعم والمقاهي وتراسات الضيافة والأفنية ذات الأسقف المتحركة عادة قراراً بسيطاً: إبقاء السقف مغلقاً حتى لا يدخل الهواء البارد الملوث. هذا القرار منطقي في الساعة الأولى، لكنه حين يستمر عدة أيام تظهر أعراض جديدة. من منتصف الليل حتى الصباح تتجمع القطرات على السطح الداخلي للغلاف وعلى الإطارات وعلى امتداد الفواصل المتحركة، ومع بدء العمل تتساقط على الطاولات والأرضية. يشتكي الضيوف من روائح الطعام العالقة وثقل الهواء، وتتعكر الألواح الشفافة. وفي كثير من هذه الفراغات تعمل تحت السقف مدافئ غازية خارجية أو مدافئ بلا مدخنة، لأن الفراغ جُهز في الأصل كفراغ خارجي مسقوف. والنتيجة فراغ لم يصممه أحد كغرفة مغلقة، لكنه يتصرف مثلها تماماً لأيام.",
+        "points": [
+          "القطرات التي تظهر بعد إغلاق السقف لعدة أيام ومن دون أي هطول تدل عادة على تكثف ناتج عن تراكم الرطوبة الداخلية، لا على تسرب ماء من الخارج.",
+          "تعكر السطح الداخلي للغلاف الشفاف وصفوف القطرات على امتداد الإطارات يدلان على أن الهواء الرطب وصل إلى سطح بارد ولا يجد منفذاً.",
+          "روائح الطعام أو الدخان المستمرة وثقل الهواء في ساعات الذروة علامة على نقص تبديل الهواء في الوضع المغلق.",
+          "مدافئ اختيرت للاستخدام في الهواء الطلق تعمل الآن في فراغ سقفه مغلق، وأحياناً جوانبه أيضاً.",
+          "قرار فتح السقف أو إغلاقه في أيام التلوث متروك لمشغل كل وردية من دون أي تعليمات مكتوبة."
+        ]
+      },
+      "cause": {
+        "title": "إغلاق السقف يحوّل الفراغ شبه المفتوح إلى غرفة مغلقة",
+        "body": "في معظم مشاريع الأسقف المتحركة أُوكلت التهوية ضمنياً إلى السقف نفسه: الافتراض أنه كلما سمح الطقس يُفتح السقف ويتجدد الهواء تحته. في أيام الانقلاب الحراري يكون الهواء الخارجي بارداً وملوثاً معاً، فيتعطل هذا الافتراض عملياً ويبقى السقف مغلقاً لفترات طويلة. في هذه الأثناء تستمر مصادر الرطوبة الداخلية في العمل. احتراق الغاز ينتج بخار الماء إلى جانب نواتج الاحتراق، والمدفأة التي بلا مدخنة تطلق ذلك كله مباشرة في هواء الفراغ نفسه. ويضيف المطبخ المفتوح وتقديم الطعام الساخن والنباتات والمسبح أو النافورة وتنفس الأشخاص مزيداً من الرطوبة. يرتفع الهواء الدافئ الرطب ويتجمع تحت الغلاف حيث يكون السطح أبرد، خصوصاً عند الإطارات ومزاريب فاصل الإغلاق ومناطق التراكب بين الأجزاء المتحركة. ولأن هذه النقاط يجب أن تتحرك، تكون استمرارية العزل فيها عادةً أقل من السقف الثابت. وفي الوقت نفسه فإن الفرش والجوانات المصممة لمنع دخول المطر تقلل أيضاً تسرب الهواء غير المقصود، فكلما كان السقف أكثر إحكاماً قل التبديل العرضي للهواء. والعامل الأخير هو السلامة: كثير من مصنعي المدافئ الخارجية ينصون صراحة على عدم استخدامها في الأماكن المغلقة، وقد حذرت جهات السلامة المهنية من تراكم أول أكسيد الكربون في فراغات الطعام الخارجية التي أُغلقت بالأسقف والجدران.",
+        "points": [
+          "تهوية الفراغ مرتبطة بفتح السقف، بينما فتحه في الأيام الباردة والملوثة ليس خياراً مقبولاً.",
+          "احتراق الغاز ينتج بخار الماء ونواتج الاحتراق، والمدفأة التي بلا مدخنة تطلق ذلك كله في الفراغ نفسه.",
+          "الإطارات والفواصل المتحركة ومزاريب الوضع المغلق هي أبرد الأسطح، فيتكثف عليها البخار أولاً.",
+          "إحكام السقف بشكل أفضل ضد المطر يقلل أيضاً تبديل الهواء غير المقصود ويُبقي الرطوبة داخل الفراغ.",
+          "تعليمات مصنع المدفأة وشروط الفراغ المغلق لم تُقارن عادة بالوضع المغلق للسقف عند اختيار المعدات."
+        ]
+      },
+      "visual": {
+        "title": "مخطط حركة الهواء والرطوبة تحت سقف متحرك مغلق (بانتظار الاعتماد)",
+        "description": "يجب أن يُظهر المخطط المعتمد مقطعاً في فراغ ضيافة بسقف متحرك في الوضع المغلق: مصادر الرطوبة والاحتراق مثل المدافئ والمطبخ، وصعود الهواء الدافئ الرطب، ونقاط البرودة عند الإطارات والفواصل المتحركة حيث يبدأ التكثف، ومسار توجيه ماء التكثف إلى التصريف، ومسار تهوية مضبوطاً مستقلاً عن حركة السقف يشمل مدخلاً للهواء النقي ومخرجاً في نقطة عالية. هذا الأصل الفني ما زال بانتظار الاعتماد.",
+        "callouts": [
+          "مصادر الرطوبة والاحتراق",
+          "نقاط البرودة في الإطار والفاصل المتحرك",
+          "مسار ماء التكثف",
+          "تهوية مستقلة عن حركة السقف"
+        ]
+      },
+      "execution": {
+        "title": "منهج SIPANEL للتهوية وضبط التكثف في الوضع المغلق",
+        "steps": [
+          {
+            "title": "توضيح طبيعة الفراغ في الوضع المغلق",
+            "description": "تُراجع وثائق التصميم واستخدام الفراغ وقائمة معدات التدفئة والطهي تحت السقف لمعرفة ما إذا كان الوضع المغلق قد قُيّم كفراغ مغلق أم لا. وتوضع تعليمات مصنع كل مدفأة بشأن الاستخدام في الأماكن المغلقة أو شبه المغلقة إلى جانب هذه الوثائق. تحديد معدل التهوية ونوع التدفئة من مسؤولية مصمم الأنظمة الميكانيكية ومسؤول السلامة؛ ودور SIPANEL أن يكون الغلاف ومنطق الحركة متوافقين مع هذا القرار."
+          },
+          {
+            "title": "تحديد مسار تهوية مستقل عن حركة السقف",
+            "description": "يُتفق مع مصمم الأنظمة الميكانيكية على مكان دخول الهواء النقي ومكان خروج الهواء الرطب من دون فتح السقف. ويكون المخرج في نقطة عالية قريبة من مكان تجمع الهواء الدافئ عادة هو الخيار الأكثر منطقية. وتُراجع مواقع الفتحات أو اللوفرات أو مرور مجاري الهواء عبر الحافة الثابتة أو الجدران الجانبية أو الهيكل المحيط، بحيث يُضبط الإحكام ودخول المطر مع الرياح والتداخل مع منطقة تجميع الغطاء المتحرك."
+          },
+          {
+            "title": "التحقق من وضع فتحة التهوية مع مورد الآلية",
+            "description": "إذا كان المطلوب إبقاء السقف مفتوحاً قليلاً لتبديل الهواء، يجب أن يؤكد المورد والمصمم ما إذا كان هذا الوضع الوسيط قد فُحص للرياح والمطر والثلج، وما إذا كان نظام التحكم قادراً على تثبيته بشكل متكرر. الوضع غير المعرّف في الوثائق لا يُستخدم كوضع تشغيل دائم، ويجب أن تبقى حساسات الرياح والمطر فعالة في هذا الوضع أيضاً."
+          },
+          {
+            "title": "ضبط نقاط البرودة ومسار ماء التكثف",
+            "description": "تُسجل المواقع التي شوهدت فيها القطرات على مخطط السقف وتُقارن بنقاط البرودة في الإطارات والفواصل المتحركة والمزاريب. وحيث تسمح هندسة المقطع، يُوجَّه ماء التكثف بحافة تقطير أو قناة تجميع إلى التصريف حتى لا يسقط على الطاولات وممرات الحركة. وأي تعديل في تفاصيل الفاصل أو العزل يُنسق مع مورد النظام حتى لا تتضرر الحركة والإحكام."
+          },
+          {
+            "title": "تنسيق الحساسات والإنذارات مع منطق التحكم",
+            "description": "تُربط حساسات الرطوبة، وكاشف أول أكسيد الكربون عند الحاجة، اللذان يختارهما ويحدد موقعهما مصمم الأنظمة الميكانيكية، بالإنذار وأوامر التهوية. أما ما إذا كان يجب ربط أي من هذه الإنذارات بمنطق حركة السقف فيُراجع مع مورد نظام التحكم؛ فالسقف الذي يُفتح من تلقاء نفسه في الرياح أو المطر يخلق خطراً جديداً، لذلك يبقى قرار الحركة في هذه الظروف للمشغل بعد فحص بصري."
+          },
+          {
+            "title": "تعليمات مكتوبة لأيام التلوث",
+            "description": "يُكتب إجراء ثابت لأيام تحذيرات التلوث والبرد: أي وضع تهوية يُفعَّل، وأي المدافئ مسموح بها وفق تعليمات المصنع، وفي أي ساعات يُبدَّل الهواء عندما تكون جودة الهواء الخارجي أفضل، ومن يسجل القطرات وتعكر الغلاف والإنذارات في سجل. تُظهر هذه السجلات لاحقاً ما إذا كانت المشكلة في التهوية أم في التدفئة أم في تفاصيل الغلاف."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "في أيام تلوث الهواء، هل نفتح السقف المتحرك أم نبقيه مغلقاً؟",
+          "answer": "إبقاء السقف مغلقاً في ساعات ذروة التلوث أمر منطقي، بشرط أن يكون للفراغ طريق آخر لتبديل الهواء. إذا كانت تهوية الفراغ تعتمد فقط على فتح السقف، فالمشكلة ليست في السقف نفسه؛ يجب تحديد مدخل للهواء النقي ومخرج للهواء الرطب مستقلين عن حركة السقف مع مصمم الأنظمة الميكانيكية، وإلى ذلك الحين تُقلَّص مصادر الرطوبة والاحتراق في الفراغ."
+        },
+        {
+          "question": "السقف مغلق منذ أيام ولم تمطر؛ لماذا يتساقط منه الماء؟",
+          "answer": "في هذه الظروف السبب الأرجح هو التكثف: رطوبة المدافئ والمطبخ والأشخاص تراكمت في الفراغ وتتحول إلى قطرات على أبرد الأسطح، أي الإطارات والفواصل المتحركة. وللتأكد، سجّل مكان القطرات ووقتها؛ فالقطرات التي تظهر على امتداد الإطارات في الليالي الباردة الجافة تكون عادة تكثفاً، أما التي تظهر بعد المطر فقط وفي نقطة ثابتة واحدة فيجب فحصها كتسرب."
+        },
+        {
+          "question": "هل يُسمح باستخدام المدافئ الغازية الخارجية تحت سقف متحرك مغلق؟",
+          "answer": "الجواب تحدده تعليمات مصنع المدفأة نفسها ومصمم الأنظمة الميكانيكية، لا نوع السقف. كثير من مصنعي المدافئ الخارجية لا يسمحون باستخدامها في الأماكن المغلقة، والفراغ الذي أُغلق سقفه وأُسدلت ستائره الجانبية قد لا يُعد فراغاً مفتوحاً بعد الآن. التدفئة الكهربائية الإشعاعية لا تضيف بخار ماء ولا نواتج احتراق إلى هواء الفراغ، وهي خيار للوضع المغلق يجب دراسته مع مصمم الأنظمة الميكانيكية."
+        },
+        {
+          "question": "هل يمكن ترك السقف مفتوحاً قليلاً ليتجدد الهواء؟",
+          "answer": "فقط إذا أكد المورد والمصمم أن هذا الوضع الوسيط قد فُحص للرياح والمطر والثلج وأن نظام التحكم يستطيع تثبيته بثقة. ترك السقف في وضع غير معرّف في الوثائق قد يجعل الغطاء عرضة للرياح أو يوجه الماء إلى منطقة تجميعه. وفي أيام التلوث تُدخل هذه الفتحة الهواء الخارجي الملوث أيضاً، لذلك يكون مسار التهوية المضبوط عادة الخيار الأكثر استدامة."
+        },
+        {
+          "question": "أين نركّب مروحة الشفط أو فتحة التهوية حتى لا تضر بالسقف؟",
+          "answer": "يكون مخرج الهواء الرطب عادة أكثر فاعلية في أعلى الفراغ حيث يتجمع الهواء الدافئ، لكن لا يجوز تركيبه على الغطاء المتحرك أو في مسار حركته. والموقع الأنسب عادة هو الحافة الثابتة أو جدار جانبي أو الهيكل المحيط، وأي مرور لمجرى هواء أو فتحة عبر الغلاف يجب أن يُنفذ بتفاصيل إحكام وبالتنسيق مع مورد السقف. ويحدد مصمم الأنظمة الميكانيكية سعة المروحة ونوعها."
+        }
+      ],
+      "cta": {
+        "headline": "راجعوا تهوية السقف المتحرك والتكثف تحته قبل يوم التلوث القادم",
+        "text": "أرسلوا وثائق السقف وتعليمات مورد الآلية وقائمة المدافئ والمعدات تحت السقف وصوراً أو ملاحظات عن مواقع القطرات، ليراجع الفريق الفني في SIPANEL الأوضاع المسموح بها للسقف ونقاط البرودة في الغلاف وإمكانية مسار تهوية مستقل عن الحركة، بالتنسيق مع مصمم الأنظمة الميكانيكية للمشروع."
+      }
+    },
+    "ru": {
+      "title": "Вентиляция пространства под закрытой раздвижной кровлей в смог",
+      "metaDescription": "Как организовать вентиляцию пространства под закрытой раздвижной кровлей в дни инверсии: влага, конденсат, газы обогревателей и подход SIPANEL.",
+      "primaryKeyword": "вентиляция пространства под закрытой раздвижной кровлей",
+      "summary": "Когда холод и смог несколько дней держат раздвижную кровлю закрытой, ресторан или двор под ней становится закрытым помещением. Обогреватели, кухня и люди повышают влажность и продукты сгорания, и влага капает с холодной оболочки и стыков. Вместо открывания кровли в смог нужно с проектировщиком инженерных систем задать вентиляцию без движения кровли, тип отопления и допустимые положения.",
+      "readingMinutes": 8,
+      "problem": {
+        "title": "Кровля закрыта из-за смога, а воздух под ней становится тяжёлым",
+        "body": "В дни, когда метеослужба выпускает предупреждения о загрязнении воздуха из-за устойчивой атмосферы и температурной инверсии, операторы ресторанов, кафе, гостевых террас и внутренних дворов с раздвижными кровлями обычно принимают простое решение: держать кровлю закрытой, чтобы холодный загрязнённый воздух не попадал внутрь. В первый час это разумно, но когда так продолжается несколько дней, появляются новые признаки. С полуночи до утра на внутренней поверхности оболочки, на рамах и вдоль подвижных стыков собираются капли, а с началом работы они падают на столы и пол. Гости жалуются на стойкий запах еды и тяжёлый воздух, прозрачные панели запотевают. Во многих таких пространствах под кровлей работают газовые уличные обогреватели или обогреватели без дымохода, потому что изначально пространство оснащалось как крытая уличная зона. В итоге получается пространство, которое никто не проектировал как закрытое помещение, но которое днями ведёт себя именно так.",
+        "points": [
+          "Капли, появляющиеся после нескольких дней закрытой кровли без каких-либо осадков, обычно указывают на конденсат от накопившейся внутренней влаги, а не на протечку снаружи.",
+          "Запотевание внутренней стороны прозрачной оболочки и ряды капель вдоль рам показывают, что влажный воздух дошёл до холодной поверхности и не имеет выхода.",
+          "Стойкий запах еды или дыма и тяжёлый воздух в часы наплыва гостей говорят о недостаточном воздухообмене в закрытом положении.",
+          "Обогреватели, выбранные для работы на открытом воздухе, теперь работают в пространстве с закрытой кровлей, а иногда и закрытыми боковыми экранами.",
+          "Решение открывать или закрывать кровлю в дни смога оставлено оператору каждой смены без письменной инструкции."
+        ]
+      },
+      "cause": {
+        "title": "Закрытая кровля превращает полуоткрытое пространство в закрытое помещение",
+        "body": "В большинстве проектов раздвижных кровель вентиляция неявно возложена на саму кровлю: предполагается, что при подходящей погоде кровля открывается и воздух под ней обновляется. В дни инверсии наружный воздух одновременно холодный и загрязнённый, поэтому это допущение перестаёт работать, и кровля надолго остаётся закрытой. Тем временем внутренние источники влаги продолжают работать. При сжигании газа помимо продуктов сгорания образуется водяной пар, а обогреватель без дымохода выпускает всё это прямо в то же пространство. Открытая кухня, подача горячих блюд, растения, бассейн или фонтан и дыхание людей добавляют ещё влаги. Тёплый влажный воздух поднимается и скапливается под оболочкой, где поверхность холоднее всего, особенно у рам, желобов стыка закрывания и в зонах нахлёста подвижных секций. Поскольку эти места должны двигаться, непрерывность утепления в них обычно ниже, чем у неподвижной кровли. В то же время щётки и уплотнители, рассчитанные на защиту от дождя, уменьшают и неконтролируемую инфильтрацию воздуха, поэтому чем герметичнее кровля, тем меньше случайный воздухообмен. Последний фактор — безопасность: многие производители уличных обогревателей прямо запрещают их использование в закрытых помещениях, а органы охраны труда предупреждали о накоплении угарного газа в уличных зонах питания, закрытых кровлей и стенами.",
+        "points": [
+          "Вентиляция пространства зависит от открывания кровли, а в холодные загрязнённые дни открывать её неприемлемо.",
+          "При сжигании газа образуются водяной пар и продукты сгорания, и обогреватель без дымохода выпускает их в то же пространство.",
+          "Рамы, подвижные стыки и желоба закрытого положения — самые холодные поверхности, поэтому влага конденсируется на них первой.",
+          "Лучшая защита кровли от дождя одновременно сокращает неконтролируемый воздухообмен и удерживает влагу внутри.",
+          "Инструкции производителя обогревателя и условия закрытого помещения при выборе оборудования обычно не сопоставлялись с закрытым положением кровли."
+        ]
+      },
+      "visual": {
+        "title": "Схема движения воздуха и влаги под закрытой раздвижной кровлей (ожидает подтверждения)",
+        "description": "Подтверждённая схема должна показывать разрез гостевого пространства с раздвижной кровлей в закрытом положении: источники влаги и продуктов сгорания, такие как обогреватели и кухня, подъём тёплого влажного воздуха, холодные точки у рам и подвижных стыков, где начинается конденсация, путь отвода конденсата в водосток и контролируемый путь вентиляции, не зависящий от движения кровли, с притоком свежего воздуха и вытяжкой в верхней точке. Этот технический материал ещё ожидает подтверждения.",
+        "callouts": [
+          "Источники влаги и сгорания",
+          "Холодные точки рам и подвижных стыков",
+          "Путь конденсата",
+          "Вентиляция независимо от движения кровли"
+        ]
+      },
+      "execution": {
+        "title": "Подход SIPANEL к вентиляции и контролю конденсата в закрытом положении",
+        "steps": [
+          {
+            "title": "Определить, чем является пространство при закрытой кровле",
+            "description": "Проверяются проектная документация, назначение пространства и перечень отопительного и кухонного оборудования под кровлей, чтобы выяснить, оценивалось ли закрытое положение как закрытое помещение. Рядом с этими документами кладутся инструкции производителя каждого обогревателя о применении в закрытых и полузакрытых пространствах. Кратность воздухообмена и тип отопления определяют проектировщик инженерных систем и ответственный за безопасность; задача SIPANEL — согласовать с этим решением оболочку и логику движения."
+          },
+          {
+            "title": "Определить путь вентиляции, не зависящий от движения кровли",
+            "description": "С проектировщиком инженерных систем согласуется, где поступает свежий воздух и где удаляется влажный, без открывания кровли. Вытяжка в верхней точке, рядом с зоной скопления тёплого воздуха, обычно логичнее. Проверяются места для решёток, жалюзи или проходов воздуховодов через неподвижный край, боковые стены или окружающую конструкцию, чтобы контролировать герметичность, задувание дождя ветром и пересечение с зоной парковки подвижного покрытия."
+          },
+          {
+            "title": "Проверить положение вентиляционной щели с поставщиком механизма",
+            "description": "Если кровлю планируется оставлять слегка открытой для воздухообмена, поставщик и проектировщик должны подтвердить, проверено ли такое промежуточное положение на ветер, дождь и снег и может ли система управления стабильно его удерживать. Положение, не определённое в документации, не используется как постоянный эксплуатационный режим, а датчики ветра и дождя должны оставаться активными и в нём."
+          },
+          {
+            "title": "Контролировать холодные точки и путь конденсата",
+            "description": "Места, где замечены капли, отмечаются на плане кровли и сопоставляются с холодными точками рам, подвижных стыков и желобов. Там, где позволяет геометрия профиля, конденсат отводится капельником или сборным каналом в водосток, чтобы он не падал на столы и проходы. Любое изменение деталей стыка или утепления согласуется с поставщиком системы, чтобы не нарушить движение и герметичность."
+          },
+          {
+            "title": "Согласовать датчики и сигнализацию с логикой управления",
+            "description": "Датчики влажности и при необходимости датчики угарного газа, которые выбирает и размещает проектировщик инженерных систем, подключаются к сигнализации и командам вентиляции. Нужно ли связывать какие-либо из этих сигналов с логикой движения кровли, решается с поставщиком системы управления; кровля, самостоятельно открывающаяся при ветре или дожде, создаёт новый риск, поэтому решение о движении в таких условиях остаётся за оператором после визуального осмотра."
+          },
+          {
+            "title": "Письменная инструкция на дни смога",
+            "description": "Для дней с предупреждениями о загрязнении и холоде записывается постоянный порядок действий: какой режим вентиляции включается, какие обогреватели допускаются по инструкции производителя, в какие часы проводится воздухообмен, когда качество наружного воздуха лучше, и кто фиксирует капли, запотевание оболочки и сигналы в журнале. Эти записи потом показывают, связана ли проблема с вентиляцией, отоплением или деталями оболочки."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "В дни загрязнения воздуха раздвижную кровлю открывать или держать закрытой?",
+          "answer": "Держать кровлю закрытой в часы пикового загрязнения разумно при условии, что у пространства есть другой способ воздухообмена. Если вентиляция зависит только от открывания кровли, проблема не в самой кровле: с проектировщиком инженерных систем нужно определить приток свежего воздуха и удаление влажного независимо от движения кровли, а до этого ограничить источники влаги и сгорания в пространстве."
+        },
+        {
+          "question": "Кровля несколько дней закрыта, дождя не было. Почему с неё капает?",
+          "answer": "В таких условиях наиболее вероятная причина — конденсат: влага от обогревателей, кухни и людей накопилась в пространстве и выпадает каплями на самых холодных поверхностях — рамах и подвижных стыках. Чтобы убедиться, фиксируйте место и время появления капель: капли вдоль рам в холодные сухие ночи обычно являются конденсатом, а капли, которые появляются только после дождя в одной и той же точке, нужно проверять как протечку."
+        },
+        {
+          "question": "Можно ли использовать газовые уличные обогреватели под закрытой раздвижной кровлей?",
+          "answer": "Ответ определяют инструкция производителя конкретного обогревателя и проектировщик инженерных систем, а не тип кровли. Многие производители уличных обогревателей не допускают их применения в закрытых помещениях, а пространство с закрытой кровлей и опущенными боковыми экранами может уже не считаться открытым. Электрическое инфракрасное отопление не добавляет в воздух водяной пар и продукты сгорания и является вариантом для закрытого положения, который следует рассмотреть с проектировщиком инженерных систем."
+        },
+        {
+          "question": "Можно ли оставить кровлю слегка приоткрытой для смены воздуха?",
+          "answer": "Только если поставщик и проектировщик подтвердят, что это промежуточное положение проверено на ветер, дождь и снег и система управления надёжно его удерживает. Кровля, оставленная в положении, не определённом документацией, может стать уязвимой для ветра или направить воду в зону парковки покрытия. В дни смога такая щель к тому же впускает загрязнённый наружный воздух, поэтому контролируемый путь вентиляции обычно надёжнее."
+        },
+        {
+          "question": "Где установить вытяжной вентилятор или решётку, чтобы не повредить кровлю?",
+          "answer": "Вытяжка влажного воздуха обычно эффективнее в верхней части пространства, где скапливается тёплый воздух, но её нельзя монтировать на подвижном покрытии или на пути его движения. Более подходящее место — неподвижный край, боковая стена или окружающая конструкция, а любой проход воздуховода или решётки через оболочку выполняется с герметизирующими деталями по согласованию с поставщиком кровли. Производительность и тип вентилятора определяет проектировщик инженерных систем."
+        }
+      ],
+      "cta": {
+        "headline": "Проверьте вентиляцию и конденсат под раздвижной кровлей до следующего дня смога",
+        "text": "Пришлите документацию кровли, инструкции поставщика механизма, перечень обогревателей и оборудования под кровлей, а также фото или заметки о местах появления капель, чтобы технический отдел SIPANEL проверил допустимые положения кровли, холодные точки оболочки и возможность пути вентиляции, не зависящего от движения, в координации с проектировщиком инженерных систем проекта."
+      }
+    }
+  }
+}
