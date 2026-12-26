@@ -1,0 +1,440 @@
+{
+  "slug": "tensile-membrane-cleaning-after-air-pollution",
+  "category": "tensile_membranes",
+  "status": "published",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "faqIds": [
+    "pressure-washer-use",
+    "stubborn-stain-products",
+    "cleaning-timing-cold-weather",
+    "faster-soiling-after-cleaning",
+    "rain-self-cleaning",
+    "dark-spots-mould"
+  ],
+  "relatedProjects": [
+    "marun-petrochemical-visitor-terminal"
+  ],
+  "relatedInsights": [
+    "tensile-membrane-ponding-pre-winter-check",
+    "tensile-membrane-wind-damage-inspection-after-storm"
+  ],
+  "relatedResources": [],
+  "trend": {
+    "topic": "Orange air-pollution warnings for Tehran from inversion and stagnant air (30 Azar-2 Dey and 5-7 Dey 1405, Dec 2026): soiled tensile fabric canopies and safe cleaning",
+    "rationale": "Tehran provincial meteorology issued orange air-pollution warnings for 30 Azar-2 Dey 1405 (21-23 Dec 2026), citing temperature inversion and calm air, and for 5-7 Dey 1405 (26-28 Dec 2026), citing atmospheric stability and local dust, with rain and snow forecast from late 7 Dey. Settled particulates turn light fabric canopies grey and the first rain leaves streaks, so operators start washing them, often with pressure washers or solvents. Manufacturer care guides warn that wrong products or methods strip the dirt-resistant topcoat. No SIPANEL article or system page covers membrane cleaning.",
+    "observedAt": "2026-12-26",
+    "sources": [
+      "https://tabnak.ir/fa/news/4210432/%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86",
+      "https://tabnak.ir/fa/news/4209707/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87",
+      "https://www.specifiedby.com/architen-landrell-manufacturing-limited/exteriors-lowe/architen-care-and-maintenance-pvc-coated-polyester_d6271c9f.pdf",
+      "https://www.trivantage.com/itemfiles/pdfs/cleaning/Saint_Clair_Textiles_PVC_Coated_Polyester_Cleaning.pdf",
+      "https://www.architen.com/wp-content/uploads/architen_files/736a616ad4d3f4de82027ccefee411a5.pdf",
+      "https://www.herculite.com/blog/how-to-clean-vinyl-fabrics",
+      "https://www.herculite.com/hubfs/Content/Resources/pdf/Tent_and_Structure_/wideside_care_cleaning_.pdf"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "شستشوی سقف پارچه‌ای پس از روزهای آلوده؛ چه چیزی پوشش را خراب می‌کند؟",
+      "metaDescription": "شستشوی سقف پارچه‌ای پس از آلودگی هوا را چگونه انجام دهیم؟ نقش لایه محافظ سطحی، روش‌ها و مواد آسیب‌زا، زمان مناسب در زمستان و منطق اجرایی سی‌پانل.",
+      "primaryKeyword": "شستشوی سقف پارچه‌ای",
+      "summary": "دارایی اصلی سقف پارچه‌ای در برابر آلودگی، لایه محافظ سطحی آن است که چسبیدن آلاینده‌ها را کم می‌کند. شستشوی نادرست با حلال، ساینده، برس زبر یا جت پرفشار متمرکز همین لایه را از بین می‌برد و پارچه پس از آن سریع‌تر کثیف می‌شود. شستشو باید با مواد سازگار با نوع پارچه، بدون ایستادن روی غشا، در روزی بدون یخبندان و همراه با بازرسی درزها و یراق‌آلات انجام شود.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "پس از هفته‌های هوای ساکن، پارچه سایبان خاکستری و لکه‌دار شده است",
+        "body": "در روزهایی که هوای تهران و شهرهای بزرگ به‌دلیل وارونگی دما و سکون جو در وضعیت هشدار آلودگی قرار می‌گیرد، ذرات معلق، دوده و گردوغبار محلی هر روز روی سطح بالایی سایبان‌های پارچه‌ای می‌نشیند. پارچه‌های روشن و نیمه‌شفاف ورودی‌ها، پارکینگ‌ها، سکوهای ورزشی و حیاط‌های سرپوشیده به‌تدریج خاکستری می‌شوند و فضای زیر سایبان‌های نیمه‌شفاف تیره‌تر به نظر می‌رسد. اولین بارش پس از یک دوره خشک و آلوده هم معمولاً سطح را تمیز نمی‌کند؛ آب، آلودگی را از نواحی پرشیب می‌شوید و آن را به‌صورت رگه در امتداد درزها، کنار گیره‌ها و در نقاط پایین جمع می‌کند. در این مرحله بهره‌بردار برای بازگرداندن ظاهر سایبان سراغ کارواش پرفشار، مواد شوینده قوی، تینر یا الکل برای لکه‌های سمج، یا فرستادن یک کارگر روی پارچه می‌رود. هر کدام از این اقدام‌ها می‌تواند آسیبی بزند که با چشم دیده نمی‌شود اما در ماه‌های بعد خود را نشان می‌دهد: پارچه‌ای که زودتر از قبل کثیف می‌شود، لکه‌هایی که دیگر پاک نمی‌شوند، و گاهی سایش یا آسیب در درزها و لبه‌ها.",
+        "points": [
+          "خاکستری شدن یکنواخت سطح بالایی، اثر نشست آلاینده‌های هوا در روزهای ساکن است و به‌خودی‌خود نشانه خرابی پارچه نیست.",
+          "رگه‌های تیره در امتداد درزها و لبه‌ها پس از اولین باران نشان می‌دهد آب، آلودگی را کجا جمع و هدایت می‌کند.",
+          "حلقه‌های لای در نقاط پایین، علاوه بر کثیفی، محل آبگیری را هم نشان می‌دهند و ارزش بازرسی جداگانه دارند.",
+          "لکه‌های تیره نقطه‌ای که با آب ساده پاک نمی‌شوند ممکن است رشد کپک روی لایه آلودگی باشند، نه فقط گردوغبار.",
+          "سطحی که پس از شستشوهای قبلی زبر، کدر یا چسبناک شده، احتمالاً لایه محافظ خود را در بخشی از دست داده است.",
+          "ایستادن یا راه رفتن روی پارچه برای شستشو، هم خطر سقوط دارد و هم به پوشش سطحی و درزهای جوش فشار موضعی وارد می‌کند."
+        ]
+      },
+      "cause": {
+        "title": "تمیزی پارچه به لایه محافظ سطحی وابسته است، نه به شدت شستشو",
+        "body": "پارچه‌های معماری رایج مانند پلی‌استر با پوشش PVC، سطحی دارند که آلاینده‌ها به‌راحتی به آن می‌چسبند. به همین دلیل سازندگان روی این پارچه‌ها یک لایه محافظ سطحی یا لاک ضدآلودگی اعمال می‌کنند که چسبیدن ذرات را کم می‌کند و به سطح اجازه می‌دهد کثیفی را راحت‌تر پس بدهد. راهنماهای نگهداری سازندگان صراحتاً هشدار می‌دهند که مواد یا روش نادرست، این لایه را از روی پارچه برمی‌دارد و پس از آن پارچه سریع‌تر کثیف می‌شود و هر شستشو از قبلی سخت‌تر خواهد بود. یعنی شستشوی شدید شاید امروز سطح را روشن‌تر کند، اما سرمایه اصلی پارچه را مصرف می‌کند. از طرف دیگر، رها کردن طولانی آلودگی هم بی‌هزینه نیست. به گفته سازندگان، کثیفی که مدت‌ها روی سطح بماند ممکن است تا حدی به داخل پوشش نفوذ کند و دیگر قابل پاک کردن نباشد؛ سطوح مات یا برجسته هم کثیفی را بیشتر جذب می‌کنند. لایه آلودگی همراه با رطوبت زمستان بستر مناسبی برای رشد کپک است که می‌تواند لکه دائمی بگذارد. رفتار پارچه‌های شیشه‌ای با پوشش PTFE متفاوت است: سطح غیرچسبنده آن‌ها چسبیدن آلاینده‌ها را کم می‌کند و باران بخش بزرگی از کثیفی را می‌شوید؛ به همین دلیل در جاهایی که دسترسی برای شستشو دشوار است، این نوع غشا گزینه مناسب‌تری معرفی می‌شود. بنابراین روش شستشو از نوع پارچه، وضعیت لایه محافظ و شرایط دسترسی تعیین می‌شود، نه از میزان کثیفی ظاهری.",
+        "points": [
+          "لایه محافظ سطحی چسبیدن آلاینده‌ها را کم می‌کند؛ از بین رفتن آن یعنی کثیف شدن سریع‌تر در هر دوره آلودگی بعدی.",
+          "حلال‌ها، الکل‌ها، مواد نفتی، پودرها و خمیرهای ساینده و سفیدکننده‌های غلیظ در راهنماهای سازندگان جزو مواد آسیب‌زا آمده‌اند.",
+          "برس زبر، اسکاچ ساینده و جت پرفشار با پاشش متمرکز یا فاصله کم، پوشش را می‌ساید و می‌تواند پارچه را سوراخ کند.",
+          "کثیفی که مدت طولانی روی پارچه بماند ممکن است به داخل پوشش نفوذ کند و دیگر پاک نشود.",
+          "لایه آلودگی همراه با رطوبت و خشک نشدن کامل، شرایط رشد کپک و لکه دائمی را فراهم می‌کند.",
+          "پارچه شیشه‌ای با پوشش PTFE به‌دلیل سطح غیرچسبنده، رفتار متفاوتی در برابر آلودگی و باران دارد و روش نگهداری خود را می‌خواهد."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام لایه‌های پارچه و اثر شستشوی نادرست (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع پارچه را با الیاف پایه، پوشش اصلی و لایه محافظ سطحی نشان دهد؛ در یک سمت نشست آلاینده روی لایه سالم و شسته شدن آن با شستشوی ملایم، و در سمت دیگر سطح ساییده‌شده‌ای که آلودگی در آن گیر می‌کند. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "لایه محافظ سطحی",
+          "نشست آلاینده‌های هوا",
+          "سطح ساییده‌شده و جذب کثیفی",
+          "مسیر رگه‌های آب در درزها"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای شستشوی ایمن سقف پارچه‌ای",
+        "steps": [
+          {
+            "title": "شناسایی پارچه و دستورالعمل سازنده",
+            "description": "نوع غشا، نوع لایه محافظ سطحی و راهنمای نگهداری سازنده از مدارک پروژه استخراج می‌شود. اگر مدرکی در دسترس نیست، نوع پارچه پیش از انتخاب هر ماده یا ابزاری مشخص می‌شود، چون پارچه با پوشش PVC و پارچه شیشه‌ای با پوشش PTFE روش یکسانی ندارند."
+          },
+          {
+            "title": "نقشه‌برداری الگوی کثیفی از روی زمین",
+            "description": "از زمین یا بالابر، خاکستری شدن یکنواخت، رگه‌ها، حلقه‌های لای، لکه‌های نقطه‌ای و نواحی زبر یا کدر عکاسی و روی پلان سایبان علامت‌گذاری می‌شوند. این نقشه نشان می‌دهد کجا شستشوی معمولی کافی است، کجا احتمال کپک یا آسیب پوشش هست و کدام نقاط پایین باید از نظر آبگیری بررسی شوند."
+          },
+          {
+            "title": "انتخاب مواد و ابزار سازگار و آزمایش موضعی",
+            "description": "شستشو با آب تمیز، صابون یا شوینده خنثی، اسفنج یا برس نرم، زمان تماس کوتاه و آبکشی کامل انجام می‌شود. هر ماده‌ای برای لکه سمج یا کپک فقط با تأیید سازنده و پس از آزمایش روی یک ناحیه کوچک و کم‌دید به کار می‌رود. حلال، ساینده و جت پرفشار متمرکز کنار گذاشته می‌شوند."
+          },
+          {
+            "title": "برنامه دسترسی و ایمنی کار در ارتفاع",
+            "description": "هیچ‌کس روی پارچه راه نمی‌رود و بدون برنامه دسترسی از سازه بالا نمی‌رود. دسترسی با بالابر، داربست یا تیم آموزش‌دیده دسترسی با طناب برنامه‌ریزی می‌شود و زیر سایبان و مسیر ریزش آب محصور می‌شود تا رواناب کف‌آلود روی مسیر عبور یا سطحی که در سرما یخ می‌زند نریزد."
+          },
+          {
+            "title": "زمان‌بندی متناسب با هوای زمستان",
+            "description": "شستشو برای روزی خشک و بدون یخبندان، پس از پایان دوره هشدار آلودگی و با فرصت کافی برای خشک شدن کامل پارچه برنامه‌ریزی می‌شود. آب و کفی که در نقاط پایین یا لای درزها بماند در شب سرد یخ می‌زند و سطح لغزنده و رطوبت ماندگار ایجاد می‌کند."
+          },
+          {
+            "title": "بازرسی هم‌زمان و برنامه دوره‌ای نگهداری",
+            "description": "دسترسی شستشو فرصتی برای بازرسی نزدیک درزها، لبه‌ها، گیره‌ها، صفحات گوشه و خروجی‌های آب است و یافته‌ها ثبت می‌شوند. سپس برنامه بازدید و شستشوی دوره‌ای متناسب با آلودگی محل برای بهره‌بردار مکتوب می‌شود و در پروژه‌های جدید، دسترسی برای شستشو از همان مرحله انتخاب غشا در نظر گرفته می‌شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "آیا می‌توان سقف پارچه‌ای را با کارواش پرفشار شست؟",
+          "answer": "جت پرفشار با پاشش متمرکز یا از فاصله کم، لایه محافظ سطحی را می‌ساید و حتی می‌تواند پارچه را سوراخ کند. برخی سازندگان فقط برای کثیفی سنگین و با پاشش پهن و فاصله کافی آن را مجاز می‌دانند و برخی دیگر کلاً آن را ساینده می‌شمارند. پس پیش از استفاده باید دستورالعمل سازنده همان پارچه بررسی شود؛ روش پیش‌فرض، آب و شوینده خنثی با برس نرم است."
+        },
+        {
+          "question": "برای لکه‌های سمج می‌شود از تینر، الکل یا وایتکس استفاده کرد؟",
+          "answer": "در راهنماهای سازندگان، حلال‌ها، الکل‌ها، مواد نفتی و سفیدکننده‌های غلیظ جزو موادی هستند که به پوشش آسیب می‌زنند؛ حلال‌های پاک‌کننده رنگ و گرافیتی هم ممکن است به لاک سطحی پارچه آسیب بزنند. اگر لکه با روش ملایم پاک نشد، ماده تخصصی را فقط با تأیید سازنده و پس از آزمایش روی یک ناحیه کوچک به کار ببرید."
+        },
+        {
+          "question": "الان در روزهای سرد و آلوده باید سایبان را شست یا صبر کرد؟",
+          "answer": "در دوره هشدار آلودگی، آلاینده‌ها همچنان روی سطح می‌نشینند و در شب‌های سرد آب باقی‌مانده در نقاط پایین و درزها یخ می‌زند. بهتر است اکنون الگوی کثیفی ثبت و خروجی‌های آب باز نگه داشته شوند و شستشو برای روزی خشک، بدون یخبندان و پس از پایان دوره آلودگی برنامه‌ریزی شود. البته رها کردن طولانی آلودگی هم درست نیست، چون ممکن است به داخل پوشش نفوذ کند."
+        },
+        {
+          "question": "چرا سایبان ما بعد از هر شستشو زودتر از قبل کثیف می‌شود؟",
+          "answer": "این معمولاً نشانه آن است که لایه محافظ سطحی در شستشوهای قبلی با ساینده، حلال یا برس زبر آسیب دیده است. سطح ساییده‌شده آلاینده‌ها را بیشتر نگه می‌دارد و هر شستشو سخت‌تر از قبل می‌شود. در این حالت باید وضعیت پوشش بررسی و روش شستشو اصلاح شود، نه اینکه شدت آن بیشتر شود."
+        },
+        {
+          "question": "آیا باران خودش پارچه را تمیز نمی‌کند؟",
+          "answer": "در پارچه‌های شیشه‌ای با پوشش PTFE، سطح غیرچسبنده باعث می‌شود باران بخش بزرگی از کثیفی را بشوید. در پارچه‌های با پوشش PVC، باران پس از یک دوره خشک و آلوده معمولاً کثیفی را از نواحی پرشیب به درزها، لبه‌ها و نقاط پایین منتقل می‌کند و رگه می‌سازد. پس باران جایگزین شستشوی برنامه‌ریزی‌شده نیست، به‌ویژه در شهرهای آلوده."
+        },
+        {
+          "question": "لکه‌های سیاه نقطه‌ای که پاک نمی‌شوند چیست؟",
+          "answer": "در بسیاری از موارد کپکی است که در شرایط رطوبت روی لایه کثیفی رشد کرده و اگر رها شود ممکن است لکه دائمی بگذارد. برای آن باید ماده مورد تأیید سازنده با رقت مشخص و پس از آزمایش موضعی به کار رود، پارچه کاملاً آبکشی و خشک شود و علت ماندن رطوبت، مثلاً آبگیری در آن نقطه، هم بررسی شود."
+        }
+      ],
+      "cta": {
+        "headline": "پیش از شستشوی سقف پارچه‌ای، روش و دسترسی را بازبینی کنید",
+        "text": "عکس‌های سایبان از زمین، محل رگه‌ها و لکه‌ها و اگر در دسترس است نوع پارچه یا مدارک پروژه را ارسال کنید تا تیم فنی سی‌پانل روش شستشوی سازگار با غشا، برنامه دسترسی ایمن و بازرسی هم‌زمان درزها و یراق‌آلات را مشخص کند."
+      }
+    },
+    "en": {
+      "title": "Cleaning Fabric Membrane Roofs After Polluted Days: What Damages Them",
+      "metaDescription": "How to approach cleaning fabric membrane roofs after air pollution: the role of the topcoat, damaging methods and products, winter timing and SIPANEL logic.",
+      "primaryKeyword": "cleaning fabric membrane roofs",
+      "summary": "A fabric roof’s main defence against pollution is its surface topcoat, which reduces how firmly pollutants stick. Solvents, abrasives, hard brushes or a focused high-pressure jet strip that layer, and the fabric then soils faster. Clean with products compatible with the membrane type, without standing on the fabric, on a frost-free day, and inspect seams and fittings at the same time.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "After weeks of stagnant air, the canopy fabric has turned grey and streaked",
+        "body": "When Tehran and other large cities sit under air-pollution warnings because of temperature inversion and still air, particulates, soot and local dust settle every day on the top surface of fabric canopies. Light-coloured and translucent fabrics over entrances, car parks, stands and covered courtyards gradually turn grey, and the space under translucent canopies looks dimmer. The first rain after a dry, polluted spell usually does not clean the surface either: water washes dirt off the steeper areas and concentrates it in streaks along seams, beside clamps and at low points. At this stage operators who want the canopy to look right again reach for a high-pressure washer, strong detergents, thinner or alcohol for stubborn stains, or send a worker up onto the fabric. Each of these can cause damage that is not visible at first but shows itself in the following months: fabric that soils faster than before, stains that no longer come off, and sometimes abrasion or damage at seams and edges.",
+        "points": [
+          "Even greying of the top surface is the result of airborne pollutants settling during still days and is not in itself a sign of fabric failure.",
+          "Dark streaks along seams and edges after the first rain show where water collects and carries the dirt.",
+          "Silt rings at low points show ponding locations as well as dirt and deserve a separate inspection.",
+          "Dark spot stains that plain water does not remove may be mould growing on the dirt layer rather than dust alone.",
+          "A surface that has become rough, dull or tacky after earlier cleaning has probably lost part of its protective topcoat.",
+          "Standing or walking on the fabric to clean it carries a fall risk and puts local pressure on the surface coating and welded seams."
+        ]
+      },
+      "cause": {
+        "title": "A clean membrane depends on its topcoat, not on how hard it is scrubbed",
+        "body": "Common architectural fabrics such as PVC-coated polyester have a base coating to which pollutants readily adhere. Manufacturers therefore apply a protective topcoat or dirt-resistant lacquer that reduces particle adhesion and lets the surface release dirt more easily. Manufacturer care guides warn explicitly that the wrong products or methods strip this layer, after which the fabric picks up dirt faster and each clean becomes harder than the last. Aggressive cleaning may brighten the surface today, but it consumes the fabric's main asset. Leaving pollution on for a long time is not free either. According to manufacturers, dirt left on the surface for long periods can partly migrate into the coating and become impossible to remove, and matt or embossed surfaces absorb more dirt. A dirt layer combined with winter moisture is also a good substrate for mould, which can leave permanent stains. PTFE-coated glass fabrics behave differently: their non-stick surface resists pollutant adhesion and lets rain wash off most of the dirt, which is why this membrane type is recommended where cleaning access is difficult. The cleaning method is therefore set by the fabric type, the condition of the topcoat and the access conditions, not by how dirty the canopy looks.",
+        "points": [
+          "The topcoat reduces pollutant adhesion; losing it means faster soiling in every later pollution episode.",
+          "Manufacturer guides list solvents, alcohols, hydrocarbons, abrasive powders and pastes and concentrated bleaching agents as harmful.",
+          "Hard brushes, scouring pads and a focused or close-range high-pressure jet abrade the coating and can even puncture the fabric.",
+          "Dirt left on the fabric for a long time can migrate into the coating and stop being removable.",
+          "A dirt layer together with moisture and incomplete drying creates conditions for mould and permanent staining.",
+          "PTFE-coated glass fabric has a non-stick surface, behaves differently under pollution and rain, and needs its own maintenance method."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of fabric layers and the effect of wrong cleaning (pending verification)",
+        "description": "The verified diagram should show a fabric section with the base yarns, main coating and protective topcoat: on one side pollutants settling on an intact topcoat and coming off with gentle cleaning, on the other an abraded surface that traps dirt. This technical asset is still pending verification.",
+        "callouts": [
+          "Protective topcoat",
+          "Settled airborne pollutants",
+          "Abraded surface trapping dirt",
+          "Water streak path along seams"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL logic for safely cleaning a fabric roof",
+        "steps": [
+          {
+            "title": "Identify the fabric and the manufacturer's instructions",
+            "description": "The membrane type, the type of topcoat and the manufacturer's care guide are taken from the project documents. If no records exist, the fabric type is established before any product or tool is chosen, because PVC-coated and PTFE-coated glass fabrics do not share one method."
+          },
+          {
+            "title": "Map the soiling pattern from the ground",
+            "description": "From the ground or a lift, even greying, streaks, silt rings, spot stains and rough or dull areas are photographed and marked on the canopy plan. The map shows where ordinary cleaning is enough, where mould or coating damage is likely, and which low points need checking for ponding."
+          },
+          {
+            "title": "Choose compatible products and tools and test locally",
+            "description": "Cleaning uses clean water, a neutral soap or detergent, a sponge or soft brush, a short contact time and thorough rinsing. Any product for stubborn stains or mould is used only with the manufacturer's approval and after a trial on a small, inconspicuous area. Solvents, abrasives and focused high-pressure jets are excluded."
+          },
+          {
+            "title": "Plan access and work-at-height safety",
+            "description": "Nobody walks on the fabric, and nobody climbs the structure without a planned access method. Access is planned with a lift, scaffold or trained rope-access team, and the area under the canopy and the runoff path are fenced off so soapy water does not fall on walkways or on surfaces that freeze in cold weather."
+          },
+          {
+            "title": "Time the work for winter weather",
+            "description": "Cleaning is scheduled for a dry, frost-free day after the pollution warning period has ended, with enough time for the fabric to dry completely. Water and foam left at low points or in seams freeze on a cold night and create slippery surfaces and lingering moisture."
+          },
+          {
+            "title": "Inspect at the same time and set a maintenance programme",
+            "description": "Cleaning access is an opportunity for a close inspection of seams, edges, clamps, corner plates and drainage outlets, and findings are recorded. A periodic inspection and cleaning programme suited to local pollution is then written for the operator, and on new projects cleaning access is considered from the membrane selection stage."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Can a fabric roof be cleaned with a high-pressure washer?",
+          "answer": "A focused or close-range high-pressure jet abrades the protective topcoat and can even puncture the fabric. Some manufacturers allow it only for heavy soiling with a wide spray and adequate distance, while others class it as abrasive altogether. Check the instructions for that specific fabric first; the default method is water and a neutral detergent with a soft brush."
+        },
+        {
+          "question": "Can thinner, alcohol or bleach be used on stubborn stains?",
+          "answer": "Manufacturer guides list solvents, alcohols, hydrocarbons and concentrated bleaching agents among products that damage the coating, and graffiti solvents can damage the surface lacquer. If a stain does not come off with a gentle method, use a specialist product only with the manufacturer's approval and after a trial on a small area."
+        },
+        {
+          "question": "Should we clean the canopy now, in cold and polluted weather, or wait?",
+          "answer": "During a pollution warning, pollutants keep settling on the surface, and on cold nights water left at low points and in seams freezes. It is better to record the soiling pattern now, keep drainage outlets clear and schedule cleaning for a dry, frost-free day after the pollution period ends. Leaving pollution on for too long is not right either, because it can migrate into the coating."
+        },
+        {
+          "question": "Why does our canopy get dirty faster after every clean?",
+          "answer": "This usually means the topcoat was damaged in earlier cleaning by abrasives, solvents or hard brushes. An abraded surface holds more pollutants and each clean becomes harder than the last. In that case the coating condition should be assessed and the cleaning method corrected, not made more aggressive."
+        },
+        {
+          "question": "Doesn't rain clean the fabric by itself?",
+          "answer": "On PTFE-coated glass fabrics, the non-stick surface lets rain wash off much of the dirt. On PVC-coated fabrics, rain after a dry, polluted spell usually moves dirt from steeper areas to seams, edges and low points and leaves streaks. Rain is therefore not a substitute for planned cleaning, especially in polluted cities."
+        },
+        {
+          "question": "What are the black spots that will not wash off?",
+          "answer": "In many cases they are mould that has grown on the dirt layer in damp conditions, and if left it can leave permanent stains. Treat it with a manufacturer-approved product at the stated dilution after a local trial, rinse and dry the fabric thoroughly, and also investigate why moisture stays there, for example ponding at that point."
+        }
+      ],
+      "cta": {
+        "headline": "Before cleaning a fabric roof, review the method and access",
+        "text": "Send ground-level photos of the canopy, the location of streaks and stains, and the fabric type or project documents if available, so the SIPANEL technical team can define a membrane-compatible cleaning method, a safe access plan and a concurrent inspection of seams and fittings."
+      }
+    },
+    "ar": {
+      "title": "تنظيف الأسقف القماشية بعد أيام التلوث: ما الذي يتلف الطبقة الواقية؟",
+      "metaDescription": "كيف يتم تنظيف الأسقف القماشية بعد تلوث الهواء؟ دور الطبقة الواقية السطحية، والطرق والمواد الضارة، والتوقيت المناسب في الشتاء، ومنهجية SIPANEL التنفيذية.",
+      "primaryKeyword": "تنظيف الأسقف القماشية",
+      "summary": "الأصل الحقيقي للسقف القماشي في مواجهة التلوث هو طبقته الواقية السطحية التي تقلل التصاق الملوثات. التنظيف بالمذيبات أو المواد الكاشطة أو الفرش الخشنة أو نفث الماء عالي الضغط المركّز يزيل هذه الطبقة، فيتسخ القماش بعدها أسرع. يجب أن يتم التنظيف بمواد متوافقة مع نوع الغشاء، ودون الوقوف على القماش، في يوم خالٍ من الصقيع، ومع فحص الدرزات والتجهيزات في الوقت نفسه.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "بعد أسابيع من الهواء الراكد، أصبح قماش المظلة رمادياً ومخططاً بالبقع",
+        "body": "عندما تدخل طهران والمدن الكبرى في حالة إنذار من تلوث الهواء بسبب الانقلاب الحراري وسكون الجو، تترسب الجسيمات العالقة والسخام والغبار المحلي يومياً على السطح العلوي للمظلات القماشية. تتحول الأقمشة الفاتحة ونصف الشفافة فوق المداخل ومواقف السيارات والمدرجات والأفنية المسقوفة تدريجياً إلى اللون الرمادي، ويبدو الفراغ تحت المظلات نصف الشفافة أكثر قتامة. كما أن أول مطر بعد فترة جافة وملوثة لا ينظف السطح عادة؛ فالماء يغسل الأوساخ عن المناطق شديدة الميل ويجمعها على شكل خطوط على امتداد الدرزات وبجانب المشابك وفي النقاط المنخفضة. في هذه المرحلة يلجأ المشغّل، لاستعادة مظهر المظلة، إلى الغسيل بالضغط العالي أو المنظفات القوية أو التنر والكحول للبقع العنيدة، أو إلى إرسال عامل ليقف فوق القماش. وكل إجراء من هذه قد يسبب ضرراً لا يُرى في البداية لكنه يظهر في الأشهر التالية: قماش يتسخ أسرع من قبل، وبقع لم تعد تزول، وأحياناً تآكل أو ضرر في الدرزات والحواف.",
+        "points": [
+          "تحوّل السطح العلوي إلى الرمادي بشكل متجانس هو أثر ترسب ملوثات الهواء في الأيام الراكدة، وليس بحد ذاته علامة على تلف القماش.",
+          "الخطوط الداكنة على امتداد الدرزات والحواف بعد أول مطر تبيّن أين يجمع الماء الأوساخ ويوجّهها.",
+          "حلقات الطمي في النقاط المنخفضة تدل على مواضع تجمع المياه إلى جانب الاتساخ، وتستحق فحصاً مستقلاً.",
+          "البقع الداكنة النقطية التي لا تزول بالماء العادي قد تكون عفناً نما على طبقة الأوساخ لا مجرد غبار.",
+          "السطح الذي أصبح خشناً أو باهتاً أو لزجاً بعد عمليات تنظيف سابقة فقد على الأرجح جزءاً من طبقته الواقية.",
+          "الوقوف أو المشي على القماش لتنظيفه ينطوي على خطر السقوط ويضع ضغطاً موضعياً على الطلاء السطحي والدرزات الملحومة."
+        ]
+      },
+      "cause": {
+        "title": "نظافة الغشاء تعتمد على طبقته الواقية لا على شدة الفرك",
+        "body": "الأقمشة المعمارية الشائعة مثل البوليستر المطلي بـ PVC لها طلاء أساسي تلتصق به الملوثات بسهولة. لذلك يضع المصنّعون عليها طبقة واقية سطحية أو ورنيشاً مقاوماً للاتساخ يقلل التصاق الجسيمات ويسمح للسطح بالتخلص من الأوساخ بسهولة أكبر. وتحذّر أدلة الصيانة الصادرة عن المصنّعين صراحةً من أن المواد أو الطرق الخاطئة تزيل هذه الطبقة، وبعدها يتسخ القماش أسرع ويصبح كل تنظيف أصعب من سابقه. أي أن التنظيف العنيف قد يجعل السطح أفتح اليوم، لكنه يستهلك الأصل الحقيقي للقماش. في المقابل، فإن ترك التلوث لفترة طويلة ليس بلا ثمن أيضاً؛ إذ يذكر المصنّعون أن الأوساخ التي تبقى طويلاً على السطح قد تتغلغل جزئياً في الطلاء فلا يعود إزالتها ممكناً، كما أن الأسطح المطفأة أو المنقوشة تمتص الأوساخ أكثر. وطبقة الأوساخ مع رطوبة الشتاء تشكّل وسطاً مناسباً لنمو العفن الذي قد يترك بقعاً دائمة. أما أقمشة الألياف الزجاجية المطلية بـ PTFE فسلوكها مختلف؛ فسطحها غير اللاصق يقاوم التصاق الملوثات ويسمح للمطر بغسل معظم الأوساخ، ولهذا يُوصى بهذا النوع حيث يصعب الوصول للتنظيف. إذن طريقة التنظيف يحددها نوع القماش وحالة الطبقة الواقية وظروف الوصول، لا مقدار الاتساخ الظاهر.",
+        "points": [
+          "الطبقة الواقية تقلل التصاق الملوثات؛ وفقدانها يعني اتساخاً أسرع في كل موجة تلوث لاحقة.",
+          "تدرج أدلة المصنّعين المذيبات والكحولات والمواد الهيدروكربونية والمساحيق والمعاجين الكاشطة والمبيضات المركّزة ضمن المواد الضارة.",
+          "الفرش الخشنة والليف الكاشط ونفث الماء عالي الضغط المركّز أو من مسافة قريبة تكشط الطلاء وقد تثقب القماش.",
+          "الأوساخ التي تبقى طويلاً على القماش قد تتغلغل في الطلاء ولا تعود قابلة للإزالة.",
+          "طبقة الأوساخ مع الرطوبة وعدم الجفاف الكامل تهيّئ ظروف نمو العفن والبقع الدائمة.",
+          "قماش الألياف الزجاجية المطلي بـ PTFE ذو سطح غير لاصق، ويتصرف بشكل مختلف أمام التلوث والمطر ويحتاج طريقة صيانة خاصة به."
+        ]
+      },
+      "visual": {
+        "title": "مخطط طبقات القماش وأثر التنظيف الخاطئ (بانتظار الاعتماد)",
+        "description": "يجب أن يُظهر المخطط المعتمد مقطعاً في القماش بالألياف الأساسية والطلاء الرئيسي والطبقة الواقية السطحية؛ في جانب ترسب الملوثات على طبقة سليمة وزوالها بالتنظيف اللطيف، وفي الجانب الآخر سطح مكشوط تعلق به الأوساخ. هذا الأصل الفني لا يزال بانتظار الاعتماد.",
+        "callouts": [
+          "الطبقة الواقية السطحية",
+          "ترسب ملوثات الهواء",
+          "سطح مكشوط يحتجز الأوساخ",
+          "مسار خطوط الماء على الدرزات"
+        ]
+      },
+      "execution": {
+        "title": "منهجية SIPANEL للتنظيف الآمن للسقف القماشي",
+        "steps": [
+          {
+            "title": "تحديد نوع القماش وتعليمات المصنّع",
+            "description": "يُستخرج نوع الغشاء ونوع الطبقة الواقية ودليل الصيانة الصادر عن المصنّع من مستندات المشروع. وإذا لم تتوفر مستندات، يُحدد نوع القماش قبل اختيار أي مادة أو أداة، لأن القماش المطلي بـ PVC وقماش الألياف الزجاجية المطلي بـ PTFE لا يشتركان في طريقة واحدة."
+          },
+          {
+            "title": "رسم نمط الاتساخ من الأرض",
+            "description": "من الأرض أو من رافعة، يُصوَّر التحول الرمادي المتجانس والخطوط وحلقات الطمي والبقع النقطية والمناطق الخشنة أو الباهتة وتُحدد على مخطط المظلة. يبيّن هذا المخطط أين يكفي التنظيف العادي، وأين يُحتمل وجود عفن أو تلف في الطلاء، وأي النقاط المنخفضة تحتاج إلى فحص تجمع المياه."
+          },
+          {
+            "title": "اختيار مواد وأدوات متوافقة وتجربة موضعية",
+            "description": "يتم التنظيف بماء نظيف وصابون أو منظف متعادل وإسفنجة أو فرشاة ناعمة، مع زمن تلامس قصير وشطف كامل. أي مادة للبقع العنيدة أو العفن تُستخدم فقط بموافقة المصنّع وبعد تجربتها على منطقة صغيرة غير ظاهرة. وتُستبعد المذيبات والمواد الكاشطة ونفث الضغط العالي المركّز."
+          },
+          {
+            "title": "تخطيط الوصول وسلامة العمل على المرتفعات",
+            "description": "لا يمشي أحد على القماش، ولا يتسلق أحد الهيكل دون خطة وصول معتمدة. يُخطط الوصول بواسطة رافعة أو سقالة أو فريق مدرّب على العمل بالحبال، ويُطوَّق الفراغ تحت المظلة ومسار تصريف الماء حتى لا تسقط المياه الممزوجة بالصابون على ممرات المشاة أو على أسطح تتجمد في البرد."
+          },
+          {
+            "title": "جدولة العمل بما يناسب طقس الشتاء",
+            "description": "يُجدول التنظيف ليوم جاف خالٍ من الصقيع بعد انتهاء فترة إنذار التلوث، مع وقت كافٍ لجفاف القماش تماماً. فالماء والرغوة المتبقيان في النقاط المنخفضة أو بين الدرزات يتجمدان في الليل البارد ويُحدثان أسطحاً زلقة ورطوبة مستمرة."
+          },
+          {
+            "title": "الفحص المتزامن ووضع برنامج صيانة دوري",
+            "description": "يمثل الوصول للتنظيف فرصة لفحص قريب للدرزات والحواف والمشابك وألواح الزوايا ومخارج المياه، وتُسجَّل النتائج. ثم يُكتب للمشغّل برنامج فحص وتنظيف دوري يناسب مستوى التلوث في الموقع، وفي المشاريع الجديدة يُراعى الوصول للتنظيف منذ مرحلة اختيار الغشاء."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "هل يمكن تنظيف السقف القماشي بجهاز الغسيل عالي الضغط؟",
+          "answer": "النفث عالي الضغط المركّز أو من مسافة قريبة يكشط الطبقة الواقية السطحية وقد يثقب القماش. بعض المصنّعين يسمح به فقط للاتساخ الشديد مع رشاش واسع ومسافة كافية، وبعضهم يعدّه كاشطاً بالكامل. لذا يجب مراجعة تعليمات المصنّع لهذا القماش تحديداً أولاً؛ والطريقة الافتراضية هي الماء والمنظف المتعادل مع فرشاة ناعمة."
+        },
+        {
+          "question": "هل يمكن استخدام التنر أو الكحول أو المبيض للبقع العنيدة؟",
+          "answer": "تدرج أدلة المصنّعين المذيبات والكحولات والمواد الهيدروكربونية والمبيضات المركّزة ضمن المواد التي تتلف الطلاء، كما أن مذيبات إزالة الطلاء والكتابات قد تتلف الورنيش السطحي. إذا لم تزل البقعة بالطريقة اللطيفة، فاستخدم مادة متخصصة فقط بموافقة المصنّع وبعد تجربتها على منطقة صغيرة."
+        },
+        {
+          "question": "هل ننظف المظلة الآن في الأيام الباردة والملوثة أم ننتظر؟",
+          "answer": "خلال فترة إنذار التلوث تستمر الملوثات في الترسب على السطح، وفي الليالي الباردة يتجمد الماء المتبقي في النقاط المنخفضة والدرزات. الأفضل الآن تسجيل نمط الاتساخ وإبقاء مخارج المياه مفتوحة، وجدولة التنظيف ليوم جاف خالٍ من الصقيع بعد انتهاء فترة التلوث. لكن ترك التلوث طويلاً ليس صحيحاً أيضاً لأنه قد يتغلغل في الطلاء."
+        },
+        {
+          "question": "لماذا تتسخ مظلتنا أسرع بعد كل تنظيف؟",
+          "answer": "هذا يعني عادةً أن الطبقة الواقية تضررت في عمليات تنظيف سابقة بمواد كاشطة أو مذيبات أو فرش خشنة. فالسطح المكشوط يحتجز ملوثات أكثر ويصبح كل تنظيف أصعب من سابقه. في هذه الحالة يجب تقييم حالة الطلاء وتصحيح طريقة التنظيف، لا زيادة شدتها."
+        },
+        {
+          "question": "أليس المطر كافياً لتنظيف القماش بنفسه؟",
+          "answer": "في أقمشة الألياف الزجاجية المطلية بـ PTFE يسمح السطح غير اللاصق للمطر بغسل جزء كبير من الأوساخ. أما في الأقمشة المطلية بـ PVC فالمطر بعد فترة جافة وملوثة ينقل الأوساخ عادة من المناطق شديدة الميل إلى الدرزات والحواف والنقاط المنخفضة ويترك خطوطاً. لذلك لا يغني المطر عن التنظيف المخطط، خاصة في المدن الملوثة."
+        },
+        {
+          "question": "ما هي البقع السوداء النقطية التي لا تزول بالغسيل؟",
+          "answer": "في كثير من الحالات تكون عفناً نما على طبقة الأوساخ في ظروف رطبة، وإذا تُرك قد يخلّف بقعاً دائمة. يُعالج بمادة يعتمدها المصنّع بالتخفيف المحدد وبعد تجربة موضعية، ثم يُشطف القماش ويُجفف جيداً، مع التحقق من سبب بقاء الرطوبة في ذلك الموضع، مثل تجمع المياه فيه."
+        }
+      ],
+      "cta": {
+        "headline": "قبل تنظيف السقف القماشي، راجعوا الطريقة وخطة الوصول",
+        "text": "أرسلوا صوراً للمظلة من مستوى الأرض، ومواضع الخطوط والبقع، ونوع القماش أو مستندات المشروع إن توفرت، ليحدد الفريق الفني في SIPANEL طريقة تنظيف متوافقة مع الغشاء وخطة وصول آمنة وفحصاً متزامناً للدرزات والتجهيزات."
+      }
+    },
+    "ru": {
+      "title": "Очистка тентовой кровли после смога: что разрушает защитный слой",
+      "metaDescription": "Как подходить к очистке тентовой кровли после загрязнения воздуха: роль защитного лака, опасные методы и средства, сроки зимой и инженерная логика SIPANEL.",
+      "primaryKeyword": "очистка тентовой кровли",
+      "summary": "Главная защита тентовой кровли от загрязнения — поверхностный защитный слой, уменьшающий прилипание частиц. Растворители, абразивы, жёсткие щётки или сфокусированная струя высокого давления снимают его, и ткань затем пачкается быстрее. Очищать нужно совместимыми с мембраной средствами, не вставая на ткань, в день без заморозков, одновременно осматривая швы и фурнитуру.",
+      "readingMinutes": 6,
+      "problem": {
+        "title": "После недель застойного воздуха ткань навеса стала серой и покрылась потёками",
+        "body": "Когда в Тегеране и других крупных городах из-за температурной инверсии и безветрия действуют предупреждения о загрязнении воздуха, взвешенные частицы, сажа и местная пыль ежедневно оседают на верхней поверхности тентовых навесов. Светлые и полупрозрачные ткани над входами, парковками, трибунами и крытыми дворами постепенно сереют, а пространство под полупрозрачными навесами кажется темнее. Первый дождь после сухого и загрязнённого периода обычно тоже не очищает поверхность: вода смывает грязь с крутых участков и собирает её потёками вдоль швов, у зажимов и в низких точках. На этом этапе эксплуатирующая сторона, чтобы вернуть навесу вид, берётся за мойку высокого давления, сильные моющие средства, растворитель или спирт для стойких пятен либо отправляет рабочего прямо на ткань. Каждое из этих действий может нанести повреждение, которое сначала не видно, но проявляется в следующие месяцы: ткань загрязняется быстрее прежнего, пятна перестают отмываться, иногда появляется истирание или повреждение швов и кромок.",
+        "points": [
+          "Равномерное посерение верхней поверхности — результат оседания загрязнений воздуха в безветренные дни и само по себе не означает разрушения ткани.",
+          "Тёмные потёки вдоль швов и кромок после первого дождя показывают, где вода собирает и переносит грязь.",
+          "Кольца ила в низких точках указывают не только на грязь, но и на места застоя воды и требуют отдельного осмотра.",
+          "Тёмные точечные пятна, которые не смываются простой водой, могут быть плесенью на слое грязи, а не просто пылью.",
+          "Поверхность, ставшая шероховатой, матовой или липкой после прежних очисток, вероятно, частично утратила защитный слой.",
+          "Стоять или ходить по ткани ради очистки опасно падением и создаёт местную нагрузку на покрытие и сварные швы."
+        ]
+      },
+      "cause": {
+        "title": "Чистота мембраны зависит от защитного слоя, а не от силы мытья",
+        "body": "У распространённых архитектурных тканей, например полиэстера с покрытием PVC, базовое покрытие легко удерживает загрязнения. Поэтому производители наносят поверх него защитный слой или грязеотталкивающий лак, который уменьшает прилипание частиц и помогает поверхности легче отдавать грязь. Руководства производителей по уходу прямо предупреждают: неподходящие средства или методы снимают этот слой, после чего ткань загрязняется быстрее, а каждая следующая очистка даётся труднее предыдущей. Агрессивная мойка может сегодня сделать поверхность светлее, но расходует главный ресурс ткани. С другой стороны, оставлять загрязнение надолго тоже нельзя без последствий. По данным производителей, грязь, долго лежащая на поверхности, может частично проникнуть в покрытие и перестать удаляться, а матовые и тиснёные поверхности впитывают грязь сильнее. Слой грязи вместе с зимней влагой — хорошая среда для плесени, которая может оставить стойкие пятна. Стеклоткань с покрытием PTFE ведёт себя иначе: её антиадгезионная поверхность препятствует прилипанию загрязнений, и дождь смывает большую часть грязи, поэтому такую мембрану рекомендуют там, где доступ для очистки затруднён. Следовательно, метод очистки определяется типом ткани, состоянием защитного слоя и условиями доступа, а не тем, насколько грязным выглядит навес.",
+        "points": [
+          "Защитный слой уменьшает прилипание загрязнений; его потеря означает более быстрое загрязнение при каждом следующем эпизоде смога.",
+          "Руководства производителей относят к вредным растворители, спирты, углеводороды, абразивные порошки и пасты и концентрированные отбеливатели.",
+          "Жёсткие щётки, абразивные губки и сфокусированная или близкая струя высокого давления истирают покрытие и могут даже проколоть ткань.",
+          "Грязь, долго остающаяся на ткани, может проникнуть в покрытие и перестать удаляться.",
+          "Слой грязи вместе с влагой и неполным высыханием создаёт условия для плесени и стойких пятен.",
+          "Стеклоткань с покрытием PTFE имеет антиадгезионную поверхность, иначе реагирует на загрязнение и дождь и требует собственного метода ухода."
+        ]
+      },
+      "visual": {
+        "title": "Схема слоёв ткани и последствий неправильной очистки (ожидает подтверждения)",
+        "description": "Подтверждённая схема должна показать разрез ткани с несущими нитями, основным покрытием и защитным слоем: с одной стороны — оседание загрязнений на целом слое и их удаление мягкой очисткой, с другой — истёртую поверхность, удерживающую грязь. Этот технический материал пока ожидает подтверждения.",
+        "callouts": [
+          "Защитный поверхностный слой",
+          "Осевшие загрязнения воздуха",
+          "Истёртая поверхность удерживает грязь",
+          "Путь потёков воды вдоль швов"
+        ]
+      },
+      "execution": {
+        "title": "Инженерная логика SIPANEL для безопасной очистки тентовой кровли",
+        "steps": [
+          {
+            "title": "Определение ткани и инструкций производителя",
+            "description": "Тип мембраны, тип защитного слоя и руководство производителя по уходу берутся из документации проекта. Если документов нет, тип ткани устанавливается до выбора любого средства или инструмента, потому что для ткани с покрытием PVC и стеклоткани с покрытием PTFE нет единого метода."
+          },
+          {
+            "title": "Карта загрязнений с уровня земли",
+            "description": "С земли или с подъёмника фотографируются и отмечаются на плане навеса равномерное посерение, потёки, кольца ила, точечные пятна и шероховатые или матовые участки. Карта показывает, где достаточно обычной очистки, где вероятны плесень или повреждение покрытия и какие низкие точки нужно проверить на застой воды."
+          },
+          {
+            "title": "Совместимые средства и инструменты, пробный участок",
+            "description": "Очистка выполняется чистой водой, нейтральным мылом или моющим средством, губкой или мягкой щёткой, с коротким временем воздействия и полным ополаскиванием. Любое средство для стойких пятен или плесени применяется только с одобрения производителя и после пробы на небольшом незаметном участке. Растворители, абразивы и сфокусированная струя высокого давления исключаются."
+          },
+          {
+            "title": "План доступа и безопасность работ на высоте",
+            "description": "Никто не ходит по ткани и не поднимается на конструкцию без заранее спланированного способа доступа. Доступ планируется с подъёмника, лесов или силами обученной бригады промышленного альпинизма, а зона под навесом и путь стока ограждаются, чтобы мыльная вода не попадала на пешеходные пути и поверхности, замерзающие в холод."
+          },
+          {
+            "title": "Сроки с учётом зимней погоды",
+            "description": "Очистку назначают на сухой день без заморозков, после окончания периода предупреждения о загрязнении и с достаточным временем для полного высыхания ткани. Вода и пена, оставшиеся в низких точках или в швах, замерзают холодной ночью, создают скользкие поверхности и сохраняют влагу."
+          },
+          {
+            "title": "Одновременный осмотр и программа обслуживания",
+            "description": "Доступ для очистки — возможность внимательно осмотреть швы, кромки, зажимы, угловые пластины и водоотводы, а результаты фиксируются. Затем для эксплуатирующей стороны составляется программа периодических осмотров и очистки с учётом загрязнённости места, а в новых проектах доступ для очистки учитывается уже при выборе мембраны."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Можно ли мыть тентовую кровлю мойкой высокого давления?",
+          "answer": "Сфокусированная или близкая струя высокого давления истирает защитный слой и может даже проколоть ткань. Одни производители допускают её только при сильном загрязнении, с широким факелом и достаточным расстоянием, другие считают её абразивной в принципе. Поэтому сначала проверьте инструкцию для конкретной ткани; базовый метод — вода и нейтральное моющее средство с мягкой щёткой."
+        },
+        {
+          "question": "Можно ли применять растворитель, спирт или отбеливатель для стойких пятен?",
+          "answer": "Руководства производителей относят растворители, спирты, углеводороды и концентрированные отбеливатели к средствам, повреждающим покрытие, а средства для удаления граффити могут повредить поверхностный лак. Если пятно не уходит при мягкой очистке, используйте специальное средство только с одобрения производителя и после пробы на небольшом участке."
+        },
+        {
+          "question": "Мыть навес сейчас, в холод и смог, или подождать?",
+          "answer": "Пока действует предупреждение о загрязнении, частицы продолжают оседать, а холодной ночью вода в низких точках и швах замерзает. Лучше сейчас зафиксировать картину загрязнения, держать водоотводы открытыми и назначить очистку на сухой день без заморозков после окончания периода смога. Но и надолго оставлять загрязнение нельзя: оно может проникнуть в покрытие."
+        },
+        {
+          "question": "Почему навес после каждой очистки пачкается быстрее?",
+          "answer": "Обычно это значит, что защитный слой был повреждён при прежних очистках абразивами, растворителями или жёсткими щётками. Истёртая поверхность удерживает больше загрязнений, и каждая очистка труднее предыдущей. В этом случае нужно оценить состояние покрытия и исправить метод очистки, а не усиливать его."
+        },
+        {
+          "question": "Разве дождь сам не очищает ткань?",
+          "answer": "На стеклоткани с покрытием PTFE антиадгезионная поверхность позволяет дождю смыть значительную часть грязи. На тканях с покрытием PVC дождь после сухого загрязнённого периода обычно переносит грязь с крутых участков к швам, кромкам и низким точкам и оставляет потёки. Поэтому дождь не заменяет плановую очистку, особенно в загрязнённых городах."
+        },
+        {
+          "question": "Что за чёрные точечные пятна, которые не отмываются?",
+          "answer": "Во многих случаях это плесень, выросшая на слое грязи во влажных условиях; если её оставить, она может дать стойкие пятна. Её обрабатывают одобренным производителем средством в указанном разведении после пробы на участке, затем ткань тщательно ополаскивают и сушат, а также выясняют, почему там задерживается влага, например из-за застоя воды."
+        }
+      ],
+      "cta": {
+        "headline": "Перед очисткой тентовой кровли проверьте метод и доступ",
+        "text": "Пришлите снимки навеса с уровня земли, места потёков и пятен, а также тип ткани или документацию проекта, если они есть, чтобы техническая команда SIPANEL определила совместимый с мембраной метод очистки, безопасный план доступа и одновременный осмотр швов и фурнитуры."
+      }
+    }
+  }
+}

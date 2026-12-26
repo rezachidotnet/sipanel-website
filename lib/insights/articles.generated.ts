@@ -17,8 +17,9 @@ import article13 from '@/content/insights/sandwich-panel-roof-snow-load-drift-da
 import article14 from '@/content/insights/standing-seam-roof-drainage-logic.json';
 import article15 from '@/content/insights/standing-seam-roof-snow-slide-snow-guards.json';
 import article16 from '@/content/insights/standing-seam-roof-wind-uplift-edge-corner-control.json';
-import article17 from '@/content/insights/tensile-membrane-ponding-pre-winter-check.json';
-import article18 from '@/content/insights/tensile-membrane-wind-damage-inspection-after-storm.json';
+import article17 from '@/content/insights/tensile-membrane-cleaning-after-air-pollution.json';
+import article18 from '@/content/insights/tensile-membrane-ponding-pre-winter-check.json';
+import article19 from '@/content/insights/tensile-membrane-wind-damage-inspection-after-storm.json';
 
 export const rawInsightArticleFiles: unknown[] = [
   article0,
@@ -39,5 +40,6 @@ export const rawInsightArticleFiles: unknown[] = [
   article15,
   article16,
   article17,
-  article18
+  article18,
+  article19
 ];
