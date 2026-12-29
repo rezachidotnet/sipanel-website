@@ -1,0 +1,439 @@
+{
+  "slug": "etfe-cushion-internal-condensation-dry-air-supply",
+  "category": "etfe_systems",
+  "status": "published",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "faqIds": [
+    "is-internal-mist-a-roof-leak",
+    "why-condensation-on-cold-nights",
+    "can-owner-drain-water-from-cushion",
+    "does-switching-off-air-unit-help",
+    "can-dirt-inside-cushion-be-cleaned",
+    "what-to-check-before-next-cold-wave"
+  ],
+  "relatedProjects": [],
+  "relatedInsights": [
+    "etfe-cushion-snow-load-power-outage-pressure",
+    "rooflight-drip-leak-or-condensation-diagnosis"
+  ],
+  "relatedResources": [],
+  "trend": {
+    "topic": "Orange snow/rain warnings for 16 Iranian provinces from 7 Dey 1405 and a colder spell forecast (late Dec 2026): mist and droplets forming inside ETFE cushions on cold nights",
+    "rationale": "Dated Iranian headlines of 7-8 Dey 1405 report orange snow/rain warnings for 16 provinces and colder days ahead, so cushion outer foils now run at their coldest. ETFE is rotation #1; its two articles cover hail and snow with power cuts, and the system page lists air pressure but not air drying. This article covers internal condensation: continuous top-up air due to unavoidable leaks, the dryer and filter in the air unit, humid intake air, leak-driven moisture and dirt, diagnosis versus rain leaks, and dry-air flushing. Mechanisms from Architen's design and care guides and a 2026 JFDE paper. Persian news pages were not fetchable; their dated headlines were the signal.",
+    "observedAt": "2026-12-29",
+    "sources": [
+      "https://www.entekhab.ir/fa/news/954689/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A2%D8%A8-%D9%88-%D9%87%D9%88%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-7-%D8%AF%DB%8C-1405-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-16-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B8%D9%87%D8%B1",
+      "https://www.iranjib.ir/shownews/151428/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B1%DB%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1/",
+      "https://nournews.ir/fa/news/379185/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A2%D8%A8-%D9%88-%D9%87%D9%88%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87%DB%B8-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A8%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D8%A8%D8%B1%D9%81-%D9%88-%D8%B1%D8%B9%D8%AF%D9%88%D8%A8%D8%B1%D9%82-%D8%AF%D8%B1-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B3%D8%AA",
+      "https://namnak.com/tehran-snow-weather-forecast.p127242",
+      "https://www.architen.com/wp-content/uploads/2022/01/Architen-ETFE-System-Guide-to-Design-3.pdf",
+      "https://www.specifiedby.com/architen-landrell-manufacturing-limited/etfe-cushion/architen-care-and-maintenance-etfe-cushion-roofs_bb48e1d6.pdf",
+      "https://www.architen.com/articles/how-to-look-after-your-etfe-cushion-roof/",
+      "https://jfde.eu/index.php/jfde/article/download/358/277/4070"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "تعریق داخل بالشتک ETFE در سرما؛ مه و قطره از کجا می‌آید؟",
+      "metaDescription": "تعریق داخل بالشتک ETFE در شب‌های سرد نشانه هوای مرطوب در شبکه تأمین هواست. بخوانید علت مه و قطره بین لایه‌ها چیست و چه چیزی باید بازبینی شود.",
+      "primaryKeyword": "تعریق داخل بالشتک ETFE",
+      "summary": "مه یا قطره‌ای که در شب‌ها و صبح‌های سرد بین لایه‌های بالشتک ETFE دیده می‌شود، معمولاً نشت باران نیست؛ نشانه این است که هوای ورودی به بالشتک به اندازه کافی خشک نشده و رطوبت آن روی لایه بیرونیِ سرد میعان می‌کند. علت را باید در خشک‌کن و فیلتر واحد هوا، میزان نشتی بالشتک‌ها و منبع هوای ورودی جست‌وجو کرد، پیش از آنکه آب و آلودگی داخل بالشتک ماندگار شود.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "مه و قطره بین لایه‌های بالشتک در موج سرمای دی‌ماه",
+        "body": "از هفتم دی، هشدار نارنجی بارش برف و باران برای بخش بزرگی از کشور صادر شده و پیش‌بینی‌ها از سردتر شدن هوا در روزهای پایانی هفته خبر می‌دهند. در چنین شب‌هایی، لایه بیرونی بالشتک ETFE که مستقیم در معرض هوای سرد و آسمان شبانه است، از هر سطح دیگری در پوشش سردتر می‌شود. بهره‌بردار آتریوم، گلخانه یا سالنی که سقف بالشتکی دارد، ممکن است صبح‌ها ببیند که داخل بعضی بالشتک‌ها مه گرفته، روی سطح داخلی لایه بیرونی قطره نشسته یا در پایین‌ترین بخش لایه زیرین خطی از آب جمع شده است. واکنش اول معمولاً این است که «سقف نشت دارد». اما آبی که بین لایه‌های یک بالشتک بسته دیده می‌شود، معمولاً از بیرون نیامده است؛ همراه هوایی وارد شده که دمنده‌ها برای حفظ فشار، شبانه‌روز به داخل بالشتک می‌فرستند. این تفاوت مهم است، چون درمان نشت باران و درمان تعریق داخلی کاملاً متفاوت است و اقدام اشتباه، مانند سوراخ کردن فویل برای تخلیه آب، خودش آسیب تازه می‌سازد. اگر مشکل در همین زمستان شناخته نشود، رطوبت و گردوغباری که وارد بالشتک شده در آنجا می‌ماند، شفافیت را کم می‌کند و پاک کردن آن از داخل کاری تخصصی و دشوار است.",
+        "points": [
+          "مه یا لایه نازکی از قطره روی سطح داخلی لایه بیرونی که صبح‌های سرد ظاهر می‌شود و با گرم شدن روز کم می‌شود.",
+          "خط آب یا لکه‌های کوچک آب در پایین‌ترین بخش لایه زیرین بالشتک، معمولاً نزدیک لبه‌ها و پروفیل‌ها.",
+          "لکه‌های قهوه‌ای یا خاکستری روی فویل که پس از تبخیر قطره‌ها باقی می‌مانند و از پایین شبیه کثیفی بیرونی دیده می‌شوند.",
+          "رشد تیره یا سبزرنگ در گوشه‌ها، درزها و محل اتصال لوله هوا به بالشتک که نشانه رطوبت ماندگار است.",
+          "هم‌زمانی علائم با هشدار تابلوی واحد هوا، کارکرد طولانی‌تر دمنده‌ها یا دوره‌ای که واحد هوا سرویس نشده است.",
+          "تعریق فقط در چند بالشتک مشخص که اغلب به نشتی بیشتر همان بالشتک‌ها یا مسیر لوله آن‌ها برمی‌گردد."
+        ]
+      },
+      "cause": {
+        "title": "هوای مرطوب، سطح سرد و تأمین پیوسته هوا؛ سه عاملی که با هم تعریق می‌سازند",
+        "body": "بالشتک ETFE محفظه‌ای کاملاً آب‌بند نیست. فویل، درزهای جوش، اتصال لوله هوا و محل مهار لبه‌ها همیشه مقداری نشتی دارند و به همین دلیل واحد هوا باید پیوسته هوای تازه به داخل بفرستد تا فشار ثابت بماند. هر مقدار هوایی که وارد می‌شود، مقداری بخار آب و ذرات معلق هم با خود می‌آورد. برای جلوگیری از همین مسئله، واحدهای هوای این پوشش‌ها علاوه بر دمنده، فیلتر و خشک‌کن دارند تا هوای ورودی پیش از رسیدن به بالشتک تمیز و خشک شود. در شب سرد، دمای لایه بیرونی ممکن است به زیر نقطه شبنم هوای داخل بالشتک برسد. اگر هوا خشک باشد اتفاقی نمی‌افتد، اما اگر خشک‌کن از کار افتاده، ظرفیتش کم باشد یا هوای ورودی از محیطی بسیار مرطوب گرفته شود، بخار آب روی سطح داخلی لایه بیرونی میعان می‌کند و قطره‌ها به سمت پایین‌ترین نقطه می‌لغزند. نشتی بیش از حد معمول این زنجیره را تشدید می‌کند: هرچه بالشتک هوای بیشتری از دست بدهد، دمنده بیشتر کار می‌کند و رطوبت و گردوغبار بیشتری وارد می‌شود. فیلتر گرفته یا آسیب‌دیده هم راه ورود ذرات را باز می‌کند و ذرات در کنار رطوبت، بستر لکه و رشد کپک و جلبک را فراهم می‌کنند.",
+        "points": [
+          "خشک‌کن واحد هوا خاموش، معیوب یا با ظرفیت ناکافی است و هوای ورودی را به اندازه لازم خشک نمی‌کند.",
+          "دهانه مکش واحد هوا در فضایی مرطوب، مانند سالن استخر، آشپزخانه یا موتورخانه، قرار دارد و بار رطوبتی خشک‌کن را بالا می‌برد.",
+          "نشتی زیاد از درز جوش، سوراخ ریز، شیر یا اتصال لوله، حجم هوای ورودی و همراه آن رطوبت و گردوغبار را افزایش می‌دهد.",
+          "فیلتر گرفته، جابه‌جاشده یا آسیب‌دیده اجازه ورود ذرات را می‌دهد و ذرات در کنار رطوبت به لکه ماندگار تبدیل می‌شوند.",
+          "لوله هوایی که از فضای سرد عبور می‌کند و در نقطه پایین آن آب جمع شده، می‌تواند آب را همراه جریان هوا به بالشتک برساند.",
+          "سرویس عقب‌افتاده واحد هوا باعث می‌شود افت عملکرد خشک‌کن و فیلتر تا ظهور علائم در زمستان دیده نشود."
+        ]
+      },
+      "visual": {
+        "title": "دیاگرام مسیر رطوبت از واحد هوا تا سطح سرد بالشتک ETFE (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع یک بالشتک چندلایه را در شب سرد نشان دهد: هوای ورودی از دهانه مکش، فیلتر، خشک‌کن و دمنده عبور می‌کند، از لوله‌ها و شیر یک‌طرفه به بالشتک می‌رسد و اگر خشک نشده باشد، روی سطح داخلی لایه بیرونی میعان می‌کند و در پایین‌ترین نقطه لایه زیرین جمع می‌شود. در کنار آن، تفاوت تعریق داخل بالشتک با تعریق زیر لایه داخلی و نشت باران از لبه نشان داده شود. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "دهانه مکش، فیلتر و خشک‌کن",
+          "نشتی درز، شیر و اتصال لوله",
+          "میعان روی سطح داخلی لایه بیرونی",
+          "تفاوت با تعریق سمت فضای داخلی"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای ریشه‌یابی و کنترل تعریق داخل بالشتک ETFE",
+        "steps": [
+          {
+            "title": "ثبت دقیق علائم پیش از هر اقدام",
+            "description": "مشخص می‌شود آب دقیقاً کجاست: بین لایه‌های بالشتک، زیر لایه داخلی در سمت فضای ساختمان، یا روی پروفیل و لبه. شماره بالشتک‌های درگیر، ساعت مشاهده، وضعیت هوای بیرون و عکس از زاویه ثابت ثبت می‌شود. همین تفکیک تعیین می‌کند مسئله به شبکه تأمین هوا، رطوبت فضای داخلی یا آب‌بندی لبه مربوط است."
+          },
+          {
+            "title": "بازبینی واحد هوا توسط سرویس‌کار مجاز",
+            "description": "عملکرد خشک‌کن، وضعیت فیلترها، تخلیه آب خشک‌کن، هشدارهای ثبت‌شده و تنظیمات کنترلر بررسی می‌شود. بهره‌بردار نباید واحد را باز کند، تنظیمات را تغییر دهد یا آن را خاموش کند؛ خاموش کردن واحد برای «خشک شدن» بالشتک فقط فشار را از بین می‌برد و رطوبت را بیرون نمی‌برد."
+          },
+          {
+            "title": "سنجش تقاضای هوا و ردیابی نشتی",
+            "description": "سوابق کارکرد دمنده‌ها با دوره عادی مقایسه می‌شود. اگر دمنده‌ها بیش از معمول کار می‌کنند، درزهای جوش، شیرها، اتصال لوله‌ها و محل مهار لبه بالشتک‌های درگیر از دسترسی ایمن بازدید و نقاط نشتی برای ترمیم علامت‌گذاری می‌شود."
+          },
+          {
+            "title": "کنترل منبع هوای ورودی و مسیر لوله‌ها",
+            "description": "محل دهانه مکش واحد هوا و رطوبت محیط اطراف آن بررسی می‌شود. مسیر لوله‌ها از نظر عبور از فضای سرد، نقاط پایینی که آب در آن‌ها جمع می‌شود و اتصال‌های شل بازبینی و در صورت لزوم اصلاح مسیر، جابه‌جایی دهانه مکش یا عایق‌کاری لوله پیشنهاد می‌شود."
+          },
+          {
+            "title": "خشک کردن و پاک‌سازی طبق روش سازنده",
+            "description": "پس از رفع علت، بالشتک‌های درگیر طبق دستور سازنده سیستم با هوای خشک تهویه می‌شوند تا رطوبت باقیمانده خارج شود. اگر لکه یا رشد بیولوژیک داخل بالشتک ایجاد شده باشد، پاک‌سازی داخلی فقط توسط متخصص و با روش مورد تأیید سازنده فویل انجام می‌شود، چون ETFE به‌راحتی خش برمی‌دارد."
+          },
+          {
+            "title": "برنامه پایش و سرویس زمستانی",
+            "description": "بازدید دوره‌ای از پایین، به‌ویژه در صبح‌های سرد، و سرویس منظم واحد هوا شامل خشک‌کن و فیلتر در برنامه نگهداری ثبت می‌شود. راهنماهای نگهداری سازندگان، سرویس واحد هوا را دو بار در سال توصیه می‌کنند؛ قرار دادن یکی از این سرویس‌ها پیش از شروع سرما، افت عملکرد خشک‌کن را پیش از ظهور علائم آشکار می‌کند."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "مه داخل بالشتک ETFE یعنی سقف نشت دارد؟",
+          "answer": "معمولاً نه. آبی که بین لایه‌های یک بالشتک بسته دیده می‌شود، اغلب از رطوبت هوای ورودی آمده است، نه از باران. نشت باران معمولاً در لبه‌ها، پروفیل‌ها یا ناودان و پس از بارش دیده می‌شود، در حالی که تعریق داخلی در شب‌ها و صبح‌های سرد و حتی بدون بارش ظاهر می‌شود. برای اطمینان باید محل دقیق آب و زمان ظهور آن ثبت شود."
+        },
+        {
+          "question": "چرا تعریق فقط در شب‌ها و صبح‌های سرد دیده می‌شود؟",
+          "answer": "چون در شب سرد، لایه بیرونی بالشتک سردترین سطح پوشش است و دمای آن ممکن است به زیر نقطه شبنم هوای داخل بالشتک برسد. اگر هوای ورودی به اندازه کافی خشک نشده باشد، بخار آب روی همین سطح میعان می‌کند. با گرم شدن روز بخشی از قطره‌ها تبخیر می‌شود، اما ذرات و لکه‌ها باقی می‌مانند و در شب سرد بعدی مشکل تکرار می‌شود."
+        },
+        {
+          "question": "آیا می‌توان آب جمع‌شده داخل بالشتک را تخلیه کرد؟",
+          "answer": "بهره‌بردار نباید فویل را سوراخ کند، اتصال لوله را باز کند یا با فشار دادن فویل آب را جابه‌جا کند. روش خارج کردن رطوبت به طراحی سیستم بستگی دارد و معمولاً با رفع علت و تهویه بالشتک با هوای خشک طبق دستور سازنده انجام می‌شود. هر اقدام روی خود بالشتک باید توسط متخصص و از دسترسی ایمن انجام شود."
+        },
+        {
+          "question": "خاموش کردن واحد هوا به خشک شدن بالشتک کمک می‌کند؟",
+          "answer": "نه. خاموش کردن واحد هوا فقط فشار بالشتک را به‌تدریج کم می‌کند و پوشش را در برابر باد و برف آسیب‌پذیر می‌سازد، در حالی که رطوبت داخل باقی می‌ماند. راهنماهای سازندگان از بهره‌بردار می‌خواهند واحد را خاموش نکند و تنظیمات آن را تغییر ندهد. راه درست، بازبینی خشک‌کن، فیلتر و نشتی توسط سرویس‌کار است."
+        },
+        {
+          "question": "لکه و کثیفی داخل بالشتک قابل پاک کردن است؟",
+          "answer": "پاک‌سازی داخل بالشتک ممکن است، اما کاری تخصصی و دشوار است و باید با روش مورد تأیید سازنده فویل انجام شود، چون ETFE به‌راحتی خش برمی‌دارد و به گرما حساس است. به همین دلیل منطق درست پیشگیری است: فیلتر سالم و هوای خشک، تا ذرات و رطوبت اصلاً وارد بالشتک نشوند."
+        },
+        {
+          "question": "پیش از موج سرمای بعدی چه چیزی را بررسی کنیم؟",
+          "answer": "هشدارهای تابلوی واحد هوا را بررسی کنید و از سرویس‌کار بخواهید وضعیت خشک‌کن و فیلترها را کنترل کند و سوابق کارکرد دمنده‌ها را با دوره عادی مقایسه کند. صبح‌های سرد بالشتک‌ها را از پایین نگاه کنید و هر بالشتکی را که مه یا خط آب دارد با شماره و عکس ثبت کنید. محل مکش واحد هوا را هم بررسی کنید تا هوا را از فضای مرطوب نگیرد."
+        }
+      ],
+      "cta": {
+        "headline": "اگر داخل بالشتک‌های ETFE مه یا قطره می‌بینید، شبکه هوا را پیش از سرمای بعدی بازبینی کنید",
+        "text": "عکس بالشتک‌های درگیر با ساعت مشاهده، مشخصات واحد هوا، سوابق سرویس و هشدارها و نقشه مسیر لوله‌ها را ارسال کنید تا تیم فنی سی‌پانل علت تعریق داخلی، نشتی بالشتک‌ها و منبع هوای ورودی را بررسی کند."
+      }
+    },
+    "en": {
+      "title": "Condensation Inside ETFE Cushions: Why Mist Forms on Cold Nights",
+      "metaDescription": "Condensation inside ETFE cushions on cold nights points to moist supply air. Learn why mist and drops form between foils and what should be checked first.",
+      "primaryKeyword": "condensation inside ETFE cushions",
+      "summary": "Mist or droplets seen between the layers of an ETFE cushion on cold nights and mornings are usually not a rain leak. They show that the air fed into the cushion has not been dried enough, and its moisture is condensing on the cold outer foil. Look for the cause in the air unit's dryer and filter, the cushions' leakage and the source of intake air, before water and dirt settle inside the cushion.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Mist and droplets between cushion layers during the December cold spell",
+        "body": "Since the seventh of Dey (late December), orange warnings for snow and rain have covered a large part of Iran, and forecasts point to colder days at the end of the week. On such nights the outer layer of an ETFE cushion, exposed directly to cold air and the night sky, becomes the coldest surface of the whole roof. The operator of an atrium, greenhouse or hall with a cushion roof may find in the morning that some cushions have misted up inside, that droplets sit on the inner face of the outer foil, or that a line of water has gathered at the lowest part of the bottom layer. The first reaction is usually “the roof is leaking”. But water seen between the layers of a closed cushion has usually not come from outside. It arrived with the air that the fans push into the cushion day and night to hold its pressure. The difference matters, because a rain leak and internal condensation need completely different responses, and a wrong move, such as piercing the foil to let water out, creates new damage. If the problem is not understood this winter, the moisture and dust that have entered the cushion stay there, reduce clarity, and are difficult to remove from inside without specialist work.",
+        "points": [
+          "Mist or a thin film of droplets on the inner face of the outer foil, appearing on cold mornings and fading as the day warms.",
+          "A line of water or small pools at the lowest part of the cushion's bottom layer, usually near edges and extrusions.",
+          "Brown or grey marks on the foil left after droplets evaporate, which look from below like external dirt.",
+          "Dark or green growth at corners, seams and where the air hose joins the cushion, a sign of persistent moisture.",
+          "Symptoms coinciding with an air-unit alarm, longer fan running, or a period in which the unit has not been serviced.",
+          "Condensation in only a few specific cushions, which often traces back to higher leakage in those cushions or their pipe route."
+        ]
+      },
+      "cause": {
+        "title": "Moist air, a cold surface and continuous air supply: three factors that combine into condensation",
+        "body": "An ETFE cushion is not a perfectly sealed chamber. The foil, welded seams, air hose connections and edge clamping always leak a little, which is why the air unit must keep feeding fresh air to hold the pressure steady. Every volume of air that enters brings some water vapour and airborne particles with it. To prevent exactly this, the air units for these roofs include a filter and a dryer alongside the fans, so that supply air is cleaned and dried before it reaches the cushions. On a cold night the outer foil can fall below the dew point of the air inside the cushion. If that air is dry, nothing happens. If the dryer has failed, is undersized, or the intake draws air from a very humid space, vapour condenses on the inner face of the outer foil and droplets run towards the lowest point. Above-normal leakage amplifies the chain: the more air a cushion loses, the longer the fans run and the more moisture and dust come in. A blocked or damaged filter also lets particles through, and particles together with moisture create the base for stains, mould and algae.",
+        "points": [
+          "The air unit's dryer is switched off, faulty or undersized and does not dry the supply air enough.",
+          "The air unit's intake sits in a humid space, such as a pool hall, kitchen or plant room, raising the moisture load on the dryer.",
+          "High leakage at a seam, pinhole, valve or hose connection increases the volume of incoming air, and with it moisture and dust.",
+          "A blocked, displaced or damaged filter lets particles in, and with moisture they turn into lasting stains.",
+          "Supply pipework that runs through a cold space and collects water at a low point can carry that water into the cushion with the airflow.",
+          "Overdue servicing of the air unit hides the decline of the dryer and filter until symptoms appear in winter."
+        ]
+      },
+      "visual": {
+        "title": "Diagram of the moisture path from air unit to the cold cushion surface (pending verification)",
+        "description": "The verified diagram should show a section through a multi-layer cushion on a cold night: intake air passes through the inlet, filter, dryer and fan, travels through pipework and a non-return valve into the cushion, and if not dried, condenses on the inner face of the outer foil and collects at the lowest point of the bottom layer. Beside it, show the difference between condensation inside the cushion, condensation below the inner layer, and a rain leak at the edge. This technical asset is pending verification.",
+        "callouts": [
+          "Intake, filter and dryer",
+          "Leaks at seams, valves and hoses",
+          "Condensation on the outer foil's inner face",
+          "Difference from room-side condensation"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for tracing and controlling condensation inside ETFE cushions",
+        "steps": [
+          {
+            "title": "Record the symptoms precisely before acting",
+            "description": "Establish exactly where the water is: between the cushion layers, below the inner layer on the room side, or on the extrusion and edge. Record the affected cushion numbers, time of observation, outside conditions and photos from a fixed viewpoint. This separation decides whether the issue belongs to the air supply, indoor humidity or edge sealing."
+          },
+          {
+            "title": "Have an authorised service engineer review the air unit",
+            "description": "Check dryer operation, filter condition, the dryer's water drainage, logged alarms and controller settings. The operator should not open the unit, change its settings or switch it off. Switching the unit off to “dry” the cushion only removes pressure; it does not remove moisture."
+          },
+          {
+            "title": "Measure air demand and trace leaks",
+            "description": "Compare fan running records with a normal period. If the fans are running more than usual, inspect welded seams, valves, hose connections and edge clamping of the affected cushions from safe access, and mark leak points for repair."
+          },
+          {
+            "title": "Check the intake air source and the pipe route",
+            "description": "Review where the air unit's intake is and how humid the air around it is. Inspect the pipe route for runs through cold spaces, low points where water collects and loose joints, and where needed propose rerouting, relocating the intake or insulating the pipework."
+          },
+          {
+            "title": "Dry out and clean following the manufacturer's method",
+            "description": "Once the cause is fixed, the affected cushions are flushed with dry air as instructed by the system manufacturer to remove remaining moisture. If stains or biological growth have formed inside, internal cleaning is done only by specialists using a method approved by the foil manufacturer, because ETFE scratches easily."
+          },
+          {
+            "title": "Set up winter monitoring and servicing",
+            "description": "Add periodic checks from below, especially on cold mornings, and regular servicing of the air unit, including dryer and filter, to the maintenance plan. Manufacturers' care guides recommend servicing the air unit twice a year; scheduling one of those visits before the cold season reveals a declining dryer before symptoms appear."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does mist inside an ETFE cushion mean the roof is leaking?",
+          "answer": "Usually not. Water between the layers of a closed cushion most often comes from moisture in the supply air, not from rain. Rain leaks typically show at edges, extrusions or gutters after rainfall, whereas internal condensation appears on cold nights and mornings even without precipitation. To be sure, record exactly where the water is and when it appears."
+        },
+        {
+          "question": "Why does condensation appear only on cold nights and mornings?",
+          "answer": "On a cold night the outer foil is the coldest surface of the roof, and its temperature can fall below the dew point of the air inside the cushion. If the supply air has not been dried enough, vapour condenses on that surface. As the day warms some droplets evaporate, but particles and stains remain, and the problem returns on the next cold night."
+        },
+        {
+          "question": "Can the water collected inside a cushion be drained?",
+          "answer": "The operator should not pierce the foil, open a hose connection or push on the foil to move the water. How moisture is removed depends on the system design and is usually done by fixing the cause and flushing the cushion with dry air as the manufacturer instructs. Any work on the cushion itself should be carried out by specialists from safe access."
+        },
+        {
+          "question": "Does switching off the air unit help the cushion dry out?",
+          "answer": "No. Switching off the air unit only lets cushion pressure fall gradually and leaves the roof vulnerable to wind and snow, while the moisture stays inside. Manufacturers' guides ask operators not to switch the unit off or change its settings. The right approach is for a service engineer to review the dryer, filter and leakage."
+        },
+        {
+          "question": "Can stains and dirt inside a cushion be cleaned?",
+          "answer": "Cleaning the inside of a cushion is possible but specialist and difficult, and it must follow a method approved by the foil manufacturer, because ETFE scratches easily and is sensitive to heat. That is why the sound logic is prevention: a sound filter and dry air, so particles and moisture never enter the cushion."
+        },
+        {
+          "question": "What should we check before the next cold spell?",
+          "answer": "Check the alarms on the air unit panel and ask the service engineer to inspect the dryer and filters and compare fan running records with a normal period. On cold mornings look at the cushions from below and record any cushion with mist or a water line by number and photo. Also check where the air unit draws its air, so it does not take it from a humid space."
+        }
+      ],
+      "cta": {
+        "headline": "Seeing mist or droplets inside your ETFE cushions? Review the air supply before the next cold spell",
+        "text": "Send photos of the affected cushions with observation times, the air unit specification, service and alarm records and the pipe route drawing, so SIPANEL's technical team can review the cause of internal condensation, cushion leakage and the intake air source."
+      }
+    },
+    "ar": {
+      "title": "التكاثف داخل وسائد ETFE في البرد: من أين يأتي الضباب والقطرات؟",
+      "metaDescription": "التكاثف داخل وسائد ETFE في الليالي الباردة يدل على هواء تغذية رطب. تعرّف على سبب الضباب والقطرات بين الطبقات وما الذي يجب فحصه أولاً.",
+      "primaryKeyword": "التكاثف داخل وسائد ETFE",
+      "summary": "الضباب أو القطرات التي تظهر بين طبقات وسادة ETFE في الليالي والصباحات الباردة ليست في الغالب تسرباً لمياه الأمطار، بل تعني أن الهواء الداخل إلى الوسادة لم يُجفَّف بما يكفي وأن رطوبته تتكاثف على الطبقة الخارجية الباردة. يجب البحث عن السبب في مجفف وحدة الهواء وفلترها، وفي مقدار تسرب الوسائد، وفي مصدر هواء السحب، قبل أن تستقر المياه والأوساخ داخل الوسادة.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "ضباب وقطرات بين طبقات الوسادة خلال موجة البرد في ديسمبر",
+        "body": "منذ أواخر ديسمبر صدرت تحذيرات برتقالية من تساقط الثلوج والأمطار في جزء كبير من إيران، وتشير التوقعات إلى أيام أبرد في نهاية الأسبوع. في مثل هذه الليالي تصبح الطبقة الخارجية لوسادة ETFE، المعرضة مباشرة للهواء البارد وسماء الليل، أبرد سطح في السقف كله. قد يلاحظ مشغل ردهة أو بيت زجاجي أو قاعة ذات سقف وسائد في الصباح أن بعض الوسائد امتلأت بالضباب من الداخل، أو أن قطرات استقرت على الوجه الداخلي للطبقة الخارجية، أو أن خطاً من الماء تجمع في أخفض جزء من الطبقة السفلية. ورد الفعل الأول عادة هو أن السقف يسرّب. لكن الماء الذي يظهر بين طبقات وسادة مغلقة لم يأتِ في الغالب من الخارج، بل دخل مع الهواء الذي تدفعه المراوح إلى الوسادة ليلاً ونهاراً للحفاظ على ضغطها. هذا الفرق مهم، لأن معالجة تسرب المطر ومعالجة التكاثف الداخلي مختلفتان تماماً، والإجراء الخاطئ، مثل ثقب الغشاء لتصريف الماء، يسبب ضرراً جديداً. وإذا لم تُفهم المشكلة هذا الشتاء، تبقى الرطوبة والغبار داخل الوسادة وتقللان الشفافية، وتصبح إزالتهما من الداخل عملاً تخصصياً صعباً.",
+        "points": [
+          "ضباب أو طبقة رقيقة من القطرات على الوجه الداخلي للطبقة الخارجية تظهر في الصباحات الباردة وتخف مع دفء النهار.",
+          "خط ماء أو تجمعات صغيرة في أخفض جزء من الطبقة السفلية للوسادة، غالباً قرب الحواف والمقاطع.",
+          "بقع بنية أو رمادية على الغشاء تبقى بعد تبخر القطرات وتبدو من الأسفل كأنها أوساخ خارجية.",
+          "نمو داكن أو أخضر عند الزوايا واللحامات ونقطة اتصال خرطوم الهواء بالوسادة، وهو علامة على رطوبة مستمرة.",
+          "تزامن الأعراض مع إنذار في وحدة الهواء أو تشغيل أطول للمراوح أو فترة لم تخضع فيها الوحدة للصيانة.",
+          "تكاثف في عدد محدود من الوسائد فقط، وغالباً ما يرتبط بتسرب أكبر في تلك الوسائد أو بمسار أنابيبها."
+        ]
+      },
+      "cause": {
+        "title": "هواء رطب وسطح بارد وتغذية مستمرة بالهواء: ثلاثة عوامل تصنع التكاثف معاً",
+        "body": "وسادة ETFE ليست حجرة محكمة تماماً. فالغشاء واللحامات ووصلات خرطوم الهواء ومواضع تثبيت الحواف تسرّب دائماً قدراً من الهواء، ولذلك يجب أن تغذي وحدة الهواء الوسائد بهواء جديد باستمرار للحفاظ على ثبات الضغط. وكل كمية هواء تدخل تحمل معها قدراً من بخار الماء والجسيمات العالقة. ولمنع ذلك تحديداً تضم وحدات الهواء لهذه الأسقف فلتراً ومجففاً إلى جانب المراوح، حتى يُنقّى هواء التغذية ويُجفَّف قبل وصوله إلى الوسائد. في الليلة الباردة قد تنخفض حرارة الطبقة الخارجية إلى ما دون نقطة الندى للهواء داخل الوسادة. فإذا كان الهواء جافاً لا يحدث شيء، أما إذا تعطل المجفف أو كانت سعته غير كافية أو كان السحب من فضاء شديد الرطوبة، فإن البخار يتكاثف على الوجه الداخلي للطبقة الخارجية وتنزلق القطرات نحو أخفض نقطة. ويزيد التسرب الأعلى من المعتاد هذه السلسلة سوءاً: فكلما فقدت الوسادة هواءً أكثر عملت المراوح مدة أطول ودخلت رطوبة وغبار أكثر. كما أن الفلتر المسدود أو التالف يسمح بدخول الجسيمات، وتشكل الجسيمات مع الرطوبة بيئة للبقع ونمو العفن والطحالب.",
+        "points": [
+          "مجفف وحدة الهواء متوقف أو معطل أو سعته غير كافية، فلا يجفف هواء التغذية بالقدر اللازم.",
+          "فتحة سحب وحدة الهواء موجودة في فضاء رطب، مثل قاعة مسبح أو مطبخ أو غرفة معدات، مما يرفع حمل الرطوبة على المجفف.",
+          "التسرب الكبير من لحام أو ثقب صغير أو صمام أو وصلة خرطوم يزيد حجم الهواء الداخل ومعه الرطوبة والغبار.",
+          "الفلتر المسدود أو المزاح أو التالف يسمح بدخول الجسيمات، فتتحول مع الرطوبة إلى بقع دائمة.",
+          "أنابيب التغذية التي تمر في فضاء بارد ويتجمع الماء في نقطة منخفضة منها قد تنقل هذا الماء إلى الوسادة مع تيار الهواء.",
+          "تأخر صيانة وحدة الهواء يخفي تراجع أداء المجفف والفلتر حتى تظهر الأعراض في الشتاء."
+        ]
+      },
+      "visual": {
+        "title": "مخطط مسار الرطوبة من وحدة الهواء إلى السطح البارد لوسادة ETFE (بانتظار التحقق)",
+        "description": "يجب أن يوضح المخطط المعتمد مقطعاً في وسادة متعددة الطبقات في ليلة باردة: يمر هواء السحب عبر الفتحة والفلتر والمجفف والمروحة، ثم عبر الأنابيب وصمام عدم الرجوع إلى الوسادة، وإذا لم يكن جافاً يتكاثف على الوجه الداخلي للطبقة الخارجية ويتجمع في أخفض نقطة من الطبقة السفلية. وإلى جانبه يوضح الفرق بين التكاثف داخل الوسادة والتكاثف أسفل الطبقة الداخلية وتسرب المطر من الحافة. هذا الأصل الفني ما زال بانتظار التحقق.",
+        "callouts": [
+          "فتحة السحب والفلتر والمجفف",
+          "التسرب من اللحامات والصمامات والوصلات",
+          "التكاثف على الوجه الداخلي للطبقة الخارجية",
+          "الفرق عن التكاثف من جهة الفضاء الداخلي"
+        ]
+      },
+      "execution": {
+        "title": "منهجية SIPANEL لتتبع التكاثف داخل وسائد ETFE والتحكم فيه",
+        "steps": [
+          {
+            "title": "توثيق الأعراض بدقة قبل أي إجراء",
+            "description": "يُحدَّد مكان الماء بدقة: بين طبقات الوسادة، أو أسفل الطبقة الداخلية من جهة فضاء المبنى، أو على المقطع والحافة. وتُسجَّل أرقام الوسائد المتأثرة ووقت الملاحظة والظروف الخارجية وصور من زاوية ثابتة. هذا الفصل يحدد ما إذا كانت المشكلة في تغذية الهواء أو في رطوبة الفضاء الداخلي أو في إحكام الحافة."
+          },
+          {
+            "title": "مراجعة وحدة الهواء من قبل فني صيانة معتمد",
+            "description": "يُفحص عمل المجفف وحالة الفلاتر وتصريف ماء المجفف والإنذارات المسجلة وإعدادات وحدة التحكم. ولا ينبغي للمشغل فتح الوحدة أو تغيير إعداداتها أو إيقافها، فإيقاف الوحدة بهدف تجفيف الوسادة يزيل الضغط فقط ولا يخرج الرطوبة."
+          },
+          {
+            "title": "قياس الطلب على الهواء وتتبع التسرب",
+            "description": "تُقارن سجلات تشغيل المراوح بفترة عادية. فإذا كانت المراوح تعمل أكثر من المعتاد، تُفحص اللحامات والصمامات ووصلات الخراطيم وتثبيت الحواف في الوسائد المتأثرة من وسيلة وصول آمنة، وتُعلَّم نقاط التسرب لإصلاحها."
+          },
+          {
+            "title": "فحص مصدر هواء السحب ومسار الأنابيب",
+            "description": "يُراجع موقع فتحة سحب وحدة الهواء ومدى رطوبة الهواء المحيط بها. ويُفحص مسار الأنابيب من حيث مروره في فضاءات باردة ووجود نقاط منخفضة يتجمع فيها الماء ووصلات مرتخية، ويُقترح عند الحاجة تعديل المسار أو نقل فتحة السحب أو عزل الأنابيب."
+          },
+          {
+            "title": "التجفيف والتنظيف وفق طريقة الشركة المصنعة",
+            "description": "بعد معالجة السبب تُهوّى الوسائد المتأثرة بهواء جاف وفق تعليمات مصنّع النظام لإخراج الرطوبة المتبقية. وإذا تكونت بقع أو نمو حيوي داخل الوسادة، فلا يُجرى التنظيف الداخلي إلا على يد مختصين وبطريقة معتمدة من مصنّع الغشاء، لأن ETFE يتعرض للخدش بسهولة."
+          },
+          {
+            "title": "برنامج مراقبة وصيانة شتوية",
+            "description": "تُدرج في خطة الصيانة فحوص دورية من الأسفل، خاصة في الصباحات الباردة، وصيانة منتظمة لوحدة الهواء تشمل المجفف والفلتر. وتوصي أدلة الصيانة الصادرة عن المصنعين بصيانة وحدة الهواء مرتين في السنة، وجدولة إحداهما قبل بدء البرد تكشف تراجع أداء المجفف قبل ظهور الأعراض."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "هل يعني الضباب داخل وسادة ETFE أن السقف يسرّب؟",
+          "answer": "في الغالب لا. الماء بين طبقات وسادة مغلقة يأتي غالباً من رطوبة هواء التغذية وليس من المطر. يظهر تسرب المطر عادة عند الحواف أو المقاطع أو المزاريب بعد هطول الأمطار، بينما يظهر التكاثف الداخلي في الليالي والصباحات الباردة حتى دون هطول. وللتأكد يجب تسجيل مكان الماء بدقة ووقت ظهوره."
+        },
+        {
+          "question": "لماذا يظهر التكاثف في الليالي والصباحات الباردة فقط؟",
+          "answer": "لأن الطبقة الخارجية للوسادة تكون في الليلة الباردة أبرد سطح في السقف، وقد تنخفض حرارتها إلى ما دون نقطة الندى للهواء داخل الوسادة. فإذا لم يُجفَّف هواء التغذية بما يكفي، يتكاثف البخار على هذا السطح. ومع دفء النهار يتبخر جزء من القطرات، لكن الجسيمات والبقع تبقى، وتعود المشكلة في الليلة الباردة التالية."
+        },
+        {
+          "question": "هل يمكن تصريف الماء المتجمع داخل الوسادة؟",
+          "answer": "لا ينبغي للمشغل ثقب الغشاء أو فتح وصلة الخرطوم أو الضغط على الغشاء لتحريك الماء. وتعتمد طريقة إخراج الرطوبة على تصميم النظام، وتتم عادة بمعالجة السبب ثم تهوية الوسادة بهواء جاف وفق تعليمات المصنّع. وأي عمل على الوسادة نفسها يجب أن يقوم به مختصون من وسيلة وصول آمنة."
+        },
+        {
+          "question": "هل يساعد إيقاف وحدة الهواء على تجفيف الوسادة؟",
+          "answer": "لا. إيقاف وحدة الهواء يخفض ضغط الوسادة تدريجياً ويجعل السقف عرضة للرياح والثلوج، بينما تبقى الرطوبة في الداخل. وتطلب أدلة المصنعين من المشغلين عدم إيقاف الوحدة وعدم تغيير إعداداتها. والنهج الصحيح هو أن يراجع فني الصيانة المجفف والفلتر والتسرب."
+        },
+        {
+          "question": "هل يمكن تنظيف البقع والأوساخ داخل الوسادة؟",
+          "answer": "تنظيف داخل الوسادة ممكن لكنه عمل تخصصي وصعب، ويجب أن يتم بطريقة معتمدة من مصنّع الغشاء، لأن ETFE يتعرض للخدش بسهولة ويتأثر بالحرارة. ولهذا فإن المنطق السليم هو الوقاية: فلتر سليم وهواء جاف حتى لا تدخل الجسيمات والرطوبة إلى الوسادة أصلاً."
+        },
+        {
+          "question": "ما الذي يجب فحصه قبل موجة البرد التالية؟",
+          "answer": "افحص إنذارات لوحة وحدة الهواء، واطلب من فني الصيانة فحص المجفف والفلاتر ومقارنة سجلات تشغيل المراوح بفترة عادية. وفي الصباحات الباردة انظر إلى الوسائد من الأسفل وسجّل كل وسادة فيها ضباب أو خط ماء برقمها وصورتها. وتحقق أيضاً من موقع سحب وحدة الهواء حتى لا تأخذ الهواء من فضاء رطب."
+        }
+      ],
+      "cta": {
+        "headline": "هل ترى ضباباً أو قطرات داخل وسائد ETFE؟ راجع تغذية الهواء قبل موجة البرد التالية",
+        "text": "أرسل صور الوسائد المتأثرة مع أوقات الملاحظة ومواصفات وحدة الهواء وسجلات الصيانة والإنذارات ومخطط مسار الأنابيب، ليراجع الفريق الفني في SIPANEL سبب التكاثف الداخلي وتسرب الوسائد ومصدر هواء السحب."
+      }
+    },
+    "ru": {
+      "title": "Конденсат внутри подушек ETFE в холод: откуда туман и капли",
+      "metaDescription": "Конденсат внутри подушек ETFE в холодные ночи указывает на влажный подаваемый воздух. Почему между слоями появляются туман и капли и что проверить.",
+      "primaryKeyword": "конденсат внутри подушек ETFE",
+      "summary": "Туман или капли между слоями подушки ETFE холодными ночами и утрами обычно не означают протечку дождя. Они показывают, что воздух, подаваемый в подушку, недостаточно осушен и его влага конденсируется на холодном наружном слое. Причину следует искать в осушителе и фильтре воздушной установки, в утечках подушек и в источнике забираемого воздуха, пока вода и загрязнения не закрепились внутри подушки.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Туман и капли между слоями подушки во время декабрьского похолодания",
+        "body": "С конца декабря на большей части Ирана действуют оранжевые предупреждения о снеге и дожде, а прогнозы обещают ещё более холодные дни в конце недели. В такие ночи наружный слой подушки ETFE, открытый холодному воздуху и ночному небу, становится самой холодной поверхностью всей кровли. Эксплуатант атриума, теплицы или зала с покрытием из подушек может утром обнаружить, что некоторые подушки запотели изнутри, на внутренней стороне наружной плёнки сидят капли или в самой низкой части нижнего слоя собралась полоса воды. Первая реакция обычно одна: «кровля протекает». Но вода между слоями закрытой подушки, как правило, пришла не снаружи. Она попала внутрь вместе с воздухом, который вентиляторы круглосуточно подают в подушку для поддержания давления. Это различие важно, потому что протечка дождя и внутренний конденсат требуют совершенно разных действий, а неверный шаг, например прокол плёнки для слива воды, создаёт новое повреждение. Если проблему не понять этой зимой, влага и пыль останутся внутри подушки, снизят прозрачность, а их удаление изнутри станет сложной работой для специалистов.",
+        "points": [
+          "Туман или тонкая плёнка капель на внутренней стороне наружного слоя, появляющиеся холодным утром и исчезающие по мере потепления.",
+          "Полоса воды или небольшие лужицы в самой низкой части нижнего слоя подушки, обычно у кромок и профилей.",
+          "Коричневые или серые следы на плёнке после испарения капель, которые снизу выглядят как наружная грязь.",
+          "Тёмный или зелёный налёт в углах, на швах и в месте подключения воздушного шланга к подушке как признак постоянной влаги.",
+          "Совпадение симптомов с аварийным сигналом воздушной установки, более долгой работой вентиляторов или периодом без обслуживания.",
+          "Конденсат лишь в нескольких определённых подушках, что часто связано с повышенными утечками в них или с трассой их трубопровода."
+        ]
+      },
+      "cause": {
+        "title": "Влажный воздух, холодная поверхность и постоянная подача воздуха: три фактора, создающие конденсат",
+        "body": "Подушка ETFE не является идеально герметичной камерой. Плёнка, сварные швы, соединения воздушных шлангов и узлы крепления кромок всегда немного пропускают воздух, поэтому воздушная установка должна постоянно подавать свежий воздух, чтобы давление оставалось стабильным. Каждый объём поступающего воздуха приносит с собой водяной пар и взвешенные частицы. Именно для предотвращения этого установки для таких кровель кроме вентиляторов оснащаются фильтром и осушителем, чтобы подаваемый воздух очищался и осушался до попадания в подушки. Холодной ночью температура наружного слоя может опуститься ниже точки росы воздуха внутри подушки. Если воздух сухой, ничего не происходит. Но если осушитель вышел из строя, имеет недостаточную производительность или воздух забирается из очень влажного помещения, пар конденсируется на внутренней стороне наружной плёнки, а капли стекают к самой низкой точке. Утечки сверх обычного усиливают эту цепочку: чем больше воздуха теряет подушка, тем дольше работают вентиляторы и тем больше влаги и пыли попадает внутрь. Забитый или повреждённый фильтр также пропускает частицы, а частицы вместе с влагой создают основу для пятен, плесени и водорослей.",
+        "points": [
+          "Осушитель воздушной установки выключен, неисправен или недостаточен по производительности и не осушает подаваемый воздух в нужной мере.",
+          "Воздухозабор установки находится во влажном помещении, например в зале бассейна, на кухне или в техническом помещении, что повышает нагрузку на осушитель.",
+          "Сильная утечка через шов, микроотверстие, клапан или соединение шланга увеличивает объём поступающего воздуха, а с ним влагу и пыль.",
+          "Забитый, смещённый или повреждённый фильтр пропускает частицы, которые вместе с влагой превращаются в стойкие пятна.",
+          "Трубопровод, проходящий через холодное пространство и собирающий воду в низкой точке, может переносить эту воду в подушку с потоком воздуха.",
+          "Просроченное обслуживание воздушной установки скрывает ухудшение работы осушителя и фильтра, пока зимой не проявятся симптомы."
+        ]
+      },
+      "visual": {
+        "title": "Схема пути влаги от воздушной установки к холодной поверхности подушки ETFE (ожидает проверки)",
+        "description": "Проверенная схема должна показать разрез многослойной подушки холодной ночью: забираемый воздух проходит через воздухозабор, фильтр, осушитель и вентилятор, затем по трубопроводу и через обратный клапан поступает в подушку и, если он не осушен, конденсируется на внутренней стороне наружного слоя и собирается в низшей точке нижнего слоя. Рядом следует показать отличие конденсата внутри подушки от конденсата под внутренним слоем и от протечки дождя у кромки. Этот технический материал ожидает проверки.",
+        "callouts": [
+          "Воздухозабор, фильтр и осушитель",
+          "Утечки через швы, клапаны и шланги",
+          "Конденсат на внутренней стороне наружного слоя",
+          "Отличие от конденсата со стороны помещения"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL для поиска причины и контроля конденсата внутри подушек ETFE",
+        "steps": [
+          {
+            "title": "Точно зафиксировать симптомы до любых действий",
+            "description": "Определяется, где именно находится вода: между слоями подушки, под внутренним слоем со стороны помещения или на профиле и кромке. Фиксируются номера затронутых подушек, время наблюдения, погодные условия и фотографии с постоянной точки. Это разделение показывает, связана ли проблема с подачей воздуха, влажностью помещения или герметизацией кромки."
+          },
+          {
+            "title": "Проверка воздушной установки уполномоченным сервисным инженером",
+            "description": "Проверяются работа осушителя, состояние фильтров, отвод воды из осушителя, зарегистрированные аварийные сигналы и настройки контроллера. Эксплуатанту не следует вскрывать установку, менять настройки или выключать её: отключение установки ради «просушки» подушки лишь снимает давление, но не удаляет влагу."
+          },
+          {
+            "title": "Оценка потребности в воздухе и поиск утечек",
+            "description": "Журналы работы вентиляторов сравниваются с обычным периодом. Если вентиляторы работают дольше обычного, сварные швы, клапаны, соединения шлангов и крепление кромок затронутых подушек осматриваются с безопасного доступа, а места утечек отмечаются для ремонта."
+          },
+          {
+            "title": "Проверка источника забираемого воздуха и трассы трубопровода",
+            "description": "Оценивается, где расположен воздухозабор установки и насколько влажен окружающий воздух. Трасса трубопровода проверяется на прохождение через холодные зоны, низкие точки со скоплением воды и ослабленные соединения; при необходимости предлагается изменить трассу, перенести воздухозабор или утеплить трубы."
+          },
+          {
+            "title": "Просушка и очистка по методике производителя",
+            "description": "После устранения причины затронутые подушки продуваются сухим воздухом по указаниям производителя системы, чтобы удалить остаточную влагу. Если внутри образовались пятна или биологический налёт, внутренняя очистка выполняется только специалистами по методике, одобренной производителем плёнки, поскольку ETFE легко царапается."
+          },
+          {
+            "title": "Программа зимнего мониторинга и обслуживания",
+            "description": "В план эксплуатации включаются периодические осмотры снизу, особенно холодным утром, и регулярное обслуживание воздушной установки, включая осушитель и фильтр. Руководства производителей по эксплуатации рекомендуют обслуживать установку дважды в год; если одно из этих обслуживаний проводится до начала холодов, снижение эффективности осушителя выявляется до появления симптомов."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Означает ли туман внутри подушки ETFE, что кровля протекает?",
+          "answer": "Обычно нет. Вода между слоями закрытой подушки чаще всего появляется из влаги подаваемого воздуха, а не из дождя. Протечки дождя обычно видны у кромок, профилей или водостоков после осадков, тогда как внутренний конденсат появляется холодными ночами и утрами даже без осадков. Для уверенности нужно зафиксировать, где именно находится вода и когда она появляется."
+        },
+        {
+          "question": "Почему конденсат появляется только холодными ночами и утрами?",
+          "answer": "Холодной ночью наружный слой подушки становится самой холодной поверхностью кровли, и его температура может опуститься ниже точки росы воздуха внутри подушки. Если подаваемый воздух недостаточно осушен, пар конденсируется именно на этой поверхности. Днём часть капель испаряется, но частицы и пятна остаются, и в следующую холодную ночь проблема повторяется."
+        },
+        {
+          "question": "Можно ли слить воду, скопившуюся внутри подушки?",
+          "answer": "Эксплуатанту не следует прокалывать плёнку, разъединять шланги или давить на плёнку, чтобы переместить воду. Способ удаления влаги зависит от конструкции системы и обычно состоит в устранении причины и продувке подушки сухим воздухом по указаниям производителя. Любые работы на самой подушке должны выполнять специалисты с безопасного доступа."
+        },
+        {
+          "question": "Поможет ли отключение воздушной установки просушить подушку?",
+          "answer": "Нет. Отключение установки лишь постепенно снижает давление в подушке и делает кровлю уязвимой к ветру и снегу, а влага остаётся внутри. Руководства производителей просят эксплуатантов не выключать установку и не менять её настройки. Правильный путь — проверка осушителя, фильтра и утечек сервисным инженером."
+        },
+        {
+          "question": "Можно ли очистить пятна и грязь внутри подушки?",
+          "answer": "Очистка внутренней поверхности подушки возможна, но это сложная работа для специалистов, и её нужно выполнять по методике, одобренной производителем плёнки, поскольку ETFE легко царапается и чувствителен к нагреву. Поэтому правильная логика — профилактика: исправный фильтр и сухой воздух, чтобы частицы и влага вообще не попадали в подушку."
+        },
+        {
+          "question": "Что проверить перед следующим похолоданием?",
+          "answer": "Проверьте аварийные сигналы на панели воздушной установки и попросите сервисного инженера осмотреть осушитель и фильтры и сравнить журналы работы вентиляторов с обычным периодом. Холодным утром осмотрите подушки снизу и зафиксируйте номер и фотографию каждой подушки с туманом или полосой воды. Также проверьте, откуда установка забирает воздух, чтобы он не поступал из влажного помещения."
+        }
+      ],
+      "cta": {
+        "headline": "Видите туман или капли внутри подушек ETFE? Проверьте подачу воздуха до следующего похолодания",
+        "text": "Отправьте фотографии затронутых подушек с временем наблюдения, характеристики воздушной установки, журналы обслуживания и аварийных сигналов и схему трубопровода, чтобы технический отдел SIPANEL проверил причину внутреннего конденсата, утечки подушек и источник забираемого воздуха."
+      }
+    }
+  }
+}
