@@ -1,0 +1,446 @@
+{
+  "slug": "sandwich-panel-building-fire-spread-core-penetrations",
+  "category": "panel_systems",
+  "status": "published",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "faqIds": [
+    "is-sandwich-panel-fireproof",
+    "eps-pur-pir-rockwool-in-fire",
+    "heater-near-panel-wall",
+    "sealing-cable-pipe-penetrations",
+    "existing-eps-building-replace-all",
+    "why-firefighters-avoid-entry"
+  ],
+  "relatedProjects": [
+    "mehrabad-aircraft-hangar",
+    "army-hospital",
+    "tabas-railway-facility"
+  ],
+  "relatedInsights": [
+    "sandwich-panel-joint-leakage-risk",
+    "sandwich-panel-building-heat-loss-air-leakage"
+  ],
+  "relatedResources": [
+    "sandwich-panel-selection-guide"
+  ],
+  "trend": {
+    "topic": "Large warehouse and shed fires reported on the Karaj-Tehran Special Road in Dey 1405 (late Dec 2026), heating season: how heat reaches sandwich panel cores and how to prevent it",
+    "rationale": "Iranian outlets (Ghatreh, Entekhab, Fararu, Shargh, Tabnak) reported several large warehouse and shed fires on the Karaj-Tehran Special Road in late Dec 2026, while cold weather raises heater and temporary-wiring use. Causes were not announced, so the article names no incident and assigns no blame; it is preventive. Panel systems is rotation #1; its articles cover heat loss, joint leakage and snow load, and the system page mentions fire only in passing. Mechanisms from the UK NFCC panel-fire review, NFU Mutual insurer guidance, an MCA paper and FM Global DS 1-57 scope. Persian news pages were not fetchable; dated headlines were the signal.",
+    "observedAt": "2027-01-02",
+    "sources": [
+      "https://www.ghatreh.com/news/nn14051001413048049664/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%A7%D9%86%D8%A8%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%A7%D8%AF%D9%87-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%DA%A9%D8%B1%D8%AC",
+      "https://entekhab.ir/fa/news/954713/آتش-نشانی-مهار-آتش-سوزی-گسترده-انبار-مواد-غذایی-در-جاده-مخصوص-کرج-تهران-این-حادثه-خسارت-جانی-در-پی-نداشته",
+      "https://fararu.com/fa/news/1027320/مهار-آتش-سوزی-گسترده-انبار-مواد-غذایی-در-جاده-مخصوص-کرج",
+      "https://www.sharghdaily.com/fa/tiny/news-1152652",
+      "https://tabnak.ir/fa/news/30008275/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D8%AC%D8%A7%D8%AF%D9%87-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B9%DA%A9%D8%B3",
+      "https://nfcc.org.uk/wp-content/uploads/2023/10/Publication-3_97-An-Initial-Review-of-the-Fire-Safety-of-Large-Insulated-Sandwich-Panels.pdf",
+      "https://www.nfumutual.co.uk/link/0fb549bdcc434d7eba483e4e22c8483a.aspx",
+      "https://www.metlspan.com/wp-content/uploads/2022/11/0718-Fire-Safety-of-Insulated-Metal-Wall-Panels.pdf",
+      "https://codehub.building.govt.nz/resources/fm-global-data-sheet-1-57"
+    ]
+  },
+  "citedFigures": [],
+  "locales": {
+    "fa": {
+      "title": "خطر آتش‌سوزی در سوله ساندویچ پانلی؛ آتش از کجا به هسته می‌رسد؟",
+      "metaDescription": "خطر آتش‌سوزی در سوله ساندویچ پانلی فقط به نوع هسته بستگی ندارد. ببینید گرما از لبه برش، عبور تأسیسات و بخاری چطور به هسته می‌رسد و چه باید کنترل شود.",
+      "primaryKeyword": "خطر آتش‌سوزی در سوله ساندویچ پانلی",
+      "summary": "در سوله ساندویچ پانلی، درگیری پوسته با آتش معمولاً از جایی آغاز می‌شود که هسته عایق در معرض گرماست: لبه برش‌خورده بی‌درپوش، سوراخ عبور کابل، پانل آسیب‌دیده یا بخاری کنار دیوار. رفتار هسته‌ها در آتش یکسان نیست و ورق فلزی سالم می‌تواند گسترش آتش درون پانل را پنهان کند. کنترل ریسک با سامانه آزمون‌شده، جزئیات درست عبورها، دوری منابع گرما و بازدید منظم انجام می‌شود.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "آتش‌سوزی‌های پیاپی انبارها در فصل سرما؛ پوسته سوله چه نقشی دارد؟",
+        "body": "در هفته‌های اخیر، رسانه‌ها چند بار از آتش‌سوزی گسترده در انبارها و سوله‌های جاده مخصوص کرج خبر داده‌اند. علت هر حادثه را کارشناسان آتش‌نشانی پس از بررسی اعلام می‌کنند و این مقاله درباره هیچ‌کدام از آن‌ها قضاوت نمی‌کند. اما این خبرها هم‌زمان با فصل سرما منتشر شده‌اند؛ فصلی که در آن بخاری، گرمکن، کابل‌کشی موقت و مصرف برق در انبارها و کارگاه‌ها بیشتر می‌شود. پرسشی که مالکان و بهره‌برداران سوله‌های ساندویچ پانلی باید از خود بپرسند این است: اگر آتش در سوله ما شروع شود، پوسته ساختمان چه رفتاری خواهد داشت؟ پاسخ کوتاه این است که ساندویچ پانل یک محصول واحد با یک رفتار واحد نیست. دو ورق فلزی ظاهر یکسانی دارند، اما هسته میان آن‌ها ممکن است پلی‌استایرن، پلی‌اورتان، پلی‌ایزوسیانورات یا پشم سنگ باشد و هر کدام در برابر گرما رفتار متفاوتی دارد. مشکل دیگر این است که ورق فلزی سالم ظاهری اطمینان‌بخش دارد. بررسی سازمان‌های آتش‌نشانی بریتانیا درباره حوادث ساختمان‌های پانلی نشان می‌دهد آتش می‌تواند پشت همین ورق، درون هسته یا در فضای بالای سقف کاذب پانلی پیش برود، در حالی که از داخل سالن شعله‌ای دیده نمی‌شود. این مقاله توضیح می‌دهد گرما از کجا به هسته می‌رسد، چرا جزئیات اجرا از نوع هسته کم‌اهمیت‌تر نیست و سی‌پانل این ریسک را در طراحی، اجرا و بهره‌برداری چطور کنترل می‌کند.",
+        "points": [
+          "لبه برش‌خورده پانل در پای دیوار، کنار درها و در محل بازشوها، اگر با درپوش فلزی پوشانده نشده باشد، هسته عایق را مستقیماً در معرض شعله و گرما قرار می‌دهد.",
+          "سوراخ‌هایی که بعدها برای عبور کابل، لوله، کانال یا دودکش در دیوار و سقف پانلی باز می‌شوند، اغلب فقط با فوم یا چسب معمولی پر می‌شوند و مسیری مستقیم برای ورود گرما به هسته می‌سازند.",
+          "بخاری، گرمکن تابشی، چراغ پرحرارت یا تابلوی برقی که مستقیماً روی پانل یا نزدیک آن نصب شده، هسته را به‌تدریج گرم می‌کند و در برخی هسته‌ها تجزیه و دودزایی ممکن است پیش از دیده شدن شعله آغاز شود.",
+          "پانل‌هایی که در اثر برخورد لیفتراک یا جابه‌جایی بار فرورفته، پاره یا از هسته جدا شده‌اند، هسته را باز می‌گذارند و در بازدیدهای روزمره معمولاً نادیده می‌مانند.",
+          "چیدن کالا و مواد بسته‌بندی چسبیده به دیوار پانلی، یا انبار کردن وسایل در فضای بالای سقف کاذب، بار آتش را درست کنار پوسته ساختمان قرار می‌دهد.",
+          "وقتی ورق فلزی سالم به نظر می‌رسد ولی آتش درون پانل یا پشت آن پیش می‌رود، تشخیص گسترش آتش برای کارکنان و آتش‌نشانان دشوار می‌شود و ریزش ناگهانی پانل‌های سقف و دیوار، ورود به ساختمان را خطرناک می‌کند."
+        ]
+      },
+      "cause": {
+        "title": "هسته، درز و عبورها؛ آتش در ساندویچ پانل از مسیر جزئیات پیش می‌رود",
+        "body": "ورق فلزی ساندویچ پانل خودش نمی‌سوزد، اما گرما را به‌خوبی منتقل می‌کند. وقتی آتش یا منبع گرما به یک طرف پانل می‌رسد، هسته پشت ورق گرم می‌شود و رفتار بعدی به جنس هسته بستگی دارد. پلی‌استایرن منبسط (EPS) با گرم شدن نرم و ذوب می‌شود، اغلب حتی پیش از آنکه شعله‌ور شود؛ مذاب آن می‌تواند درون پوسته فلزی جریان پیدا کند یا به‌صورت قطره‌های شعله‌ور از سقف بچکد و دود سیاه فراوان بسازد. پلی‌اورتان (PUR) ماده‌ای گرماسخت است که در گرما زغالی می‌شود و اگر به اندازه کافی گرم شود، با شعله می‌سوزد. پلی‌ایزوسیانورات (PIR) معمولاً در برابر شعله‌ور شدن مقاوم‌تر است، اما رفتار آن هم به فرمول محصول و آزمون سامانه بستگی دارد. پشم سنگ ماده‌ای الیافی و نسوختنی است و هسته را به منبع سوخت تبدیل نمی‌کند، هرچند پانل پشم سنگی هم برای حفظ عملکرد به جزئیات درست نیاز دارد. نکته مهم‌تر این است که رفتار پانل در آتش را نمی‌توان فقط از آزمون نمونه کوچک هسته نتیجه گرفت. درزها، اتصالات، جهت نصب و نحوه نگه داشتن ورق‌ها در دمای بالا تعیین می‌کنند که ورق‌ها سر جای خود می‌مانند یا جدا می‌شوند و هسته را باز می‌کنند. به همین دلیل راهنماهای بیمه‌ای و منابع فنی آتش بر آزمون کل سامانه، همان‌طور که در ساختمان نصب می‌شود، تأکید می‌کنند و نه فقط بر نتیجه تک‌تک اجزا.",
+        "points": [
+          "نوع هسته اغلب بدون بررسی کاربری و مقررات حریق انتخاب می‌شود؛ انباری با بار آتش زیاد، سالن تولید با فرایند گرم یا آشپزخانه صنعتی همان پانلی را می‌گیرد که برای یک انبار کم‌خطر انتخاب شده بود.",
+          "در بسیاری از سوله‌ها کل ساختمان بدون ناحیه جداکننده با پانل پیوسته پوشانده شده و فضای بالای سقف کاذب هم یکپارچه است؛ در این حالت مانعی برای محدود کردن مسیر گسترش آتش در پوسته وجود ندارد.",
+          "اتصالات و درزهایی که برای آب‌بندی و عایق‌کاری طراحی شده‌اند، الزاماً ورق‌ها را در دمای بالا کنار هم نگه نمی‌دارند؛ با جدا شدن ورق، هسته باز می‌شود و آتش راه تازه‌ای پیدا می‌کند.",
+          "پر کردن درز عبور تأسیسات با فوم پلی‌اورتانی یا چسب سیلیکونی معمولی، نقطه ضعف را می‌پوشاند اما آن را برطرف نمی‌کند؛ راهنمای بیمه‌گران استفاده از آب‌بندهای تأییدنشده را برای این کار نادرست می‌داند.",
+          "تعویض پانل در زمان تعمیر یا توسعه با محصولی دیگر، بدون کنترل سازگاری آن با سامانه اولیه، زنجیره عملکرد پوسته در برابر آتش را قطع می‌کند.",
+          "کابل‌هایی که زیر لبه پانل یا پشت آن پنهان شده‌اند و دودکش‌هایی که بدون غلاف نسوختنی از پانل عبور کرده‌اند، از نقاطی هستند که گزارش‌های بررسی حوادث و راهنماهای بیمه‌گران به آن‌ها اشاره کرده‌اند."
+        ]
+      },
+      "visual": {
+        "title": "مقطع دیوار و سقف پانلی و مسیرهای ورود گرما به هسته (در انتظار تأیید)",
+        "description": "دیاگرام تأییدشده باید مقطع دیوار و سقف یک سوله ساندویچ پانلی را نشان دهد: لبه برش‌خورده بی‌درپوش در پای دیوار، عبور کابل و دودکش بدون غلاف و آب‌بند مناسب، بخاری نزدیک دیوار و مسیر پنهان گسترش گرما درون هسته و در فضای بالای سقف کاذب، و در کنار آن جزئیات اصلاح‌شده با درپوش فلزی، غلاف نسوختنی و دیوار جداکننده تا زیر پوشش سقف. این دارایی فنی هنوز در انتظار تأیید است.",
+        "callouts": [
+          "لبه برش‌خورده بی‌درپوش",
+          "عبور تأسیسات بدون آتش‌بند تأییدشده",
+          "منبع گرما نزدیک پانل",
+          "گسترش پنهان در فضای بالای سقف کاذب"
+        ]
+      },
+      "execution": {
+        "title": "منطق سی‌پانل برای کاهش خطر آتش در پوسته ساندویچ پانلی",
+        "steps": [
+          {
+            "title": "بازبینی کاربری و بار آتش",
+            "description": "پیش از انتخاب یا ارزیابی پانل، کاربری هر بخش از ساختمان، نوع کالای انبارشده، فرایندهای گرم و الزامات مقررات حریق و بیمه‌گر مشخص می‌شود. نوع هسته بر این اساس انتخاب یا برای ساختمان موجود ارزیابی می‌شود، نه بر اساس عادت بازار."
+          },
+          {
+            "title": "درخواست مدرک آزمون کل سامانه",
+            "description": "برای پانل، مدرک آزمون حریق کل سامانه شامل درزها و اتصالات از مرجع معتبر درخواست و با کاربری پروژه تطبیق داده می‌شود. گواهی آزمون هسته به‌تنهایی برای قضاوت درباره رفتار پوسته در آتش کافی نیست."
+          },
+          {
+            "title": "هماهنگی ناحیه‌بندی با مشاور ایمنی",
+            "description": "با مشاور ایمنی و طراح معماری، نواحی پرخطر مانند موتورخانه، آشپزخانه صنعتی، اتاق تابلو برق و محل فرایندهای گرم مشخص می‌شوند تا با پانل نسوختنی و دیوارهای جداکننده‌ای که تا زیر پوشش سقف ادامه دارند، از بقیه ساختمان جدا شوند."
+          },
+          {
+            "title": "کنترل جزئیات در اجرا",
+            "description": "همه لبه‌های برش‌خورده با درپوش فلزی پوشانده می‌شوند، هیچ هسته‌ای در محل بازشوها و عبورها بیرون نمی‌ماند، عبور کابل و لوله در هر دو طرف پانل با محصولات آتش‌بند تأییدشده و هم‌رده با سامانه بسته می‌شود و دودکش‌ها با غلاف نسوختنی و فاصله کافی از پانل عبور می‌کنند."
+          },
+          {
+            "title": "قواعد بهره‌برداری فصل سرما",
+            "description": "برای بهره‌بردار مشخص می‌شود که بخاری و گرمکن با فاصله از دیوار پانلی و روی پایه مستقل نصب شود، چراغ و تجهیزات پرحرارت مستقیماً روی پانل پیچ نشود، کالا به دیوار چسبانده نشود، فضای بالای سقف کاذب خالی بماند و جوشکاری و برشکاری کنار پانل فقط با مجوز کار گرم، حفاظ و پایش پس از کار انجام شود."
+          },
+          {
+            "title": "بازدید و ترمیم منظم",
+            "description": "پانل‌های فرورفته، پاره یا جداشده از هسته، سوراخ‌های جدید تأسیسات و درپوش‌های افتاده در بازدیدهای دوره‌ای ثبت و با اولویت ترمیم می‌شوند. هر تغییر در تأسیسات یا تعویض پانل پیش از اجرا از نظر سازگاری با سامانه اولیه بررسی می‌شود."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "آیا ساندویچ پانل نسوز است؟",
+          "answer": "ورق‌های فلزی نمی‌سوزند، اما رفتار پانل در آتش به هسته و کل سامانه بستگی دارد. پانل با هسته پشم سنگ هسته نسوختنی دارد، در حالی که هسته‌های پلیمری در گرما ذوب یا زغالی می‌شوند و ممکن است بسوزند. عبارت «ضد حریق» در برگه فروش کافی نیست؛ باید مدرک آزمون حریق کل سامانه از مرجع معتبر و مطابقت آن با کاربری پروژه بررسی شود."
+        },
+        {
+          "question": "فرق هسته پلی‌استایرن، پلی‌اورتان و پشم سنگ در آتش چیست؟",
+          "answer": "پلی‌استایرن با گرما نرم و ذوب می‌شود و مذاب آن می‌تواند درون پانل یا به‌صورت قطره‌های شعله‌ور جریان یابد. پلی‌اورتان و پلی‌ایزوسیانورات گرماسخت‌اند و زغالی می‌شوند، اما اگر به اندازه کافی گرم شوند می‌سوزند و پلی‌ایزوسیانورات معمولاً دیرتر شعله‌ور می‌شود. پشم سنگ نسوختنی است. انتخاب میان آن‌ها به کاربری، بار آتش، مقررات و الزامات بیمه‌گر بستگی دارد."
+        },
+        {
+          "question": "آیا می‌توان بخاری یا گرمکن را کنار دیوار ساندویچ پانلی گذاشت؟",
+          "answer": "بهتر است منبع گرما با فاصله از دیوار پانلی و روی پایه مستقل نصب شود تا گرما مستقیماً به پانل نرسد. راهنماهای بیمه‌گران برای پانل‌های با هسته سوختنی فاصله مشخصی توصیه می‌کنند؛ فاصله مناسب در هر ساختمان باید بر اساس نوع گرمکن، دستورالعمل سازنده آن و مقررات ایمنی تعیین شود. دودکش هم نباید بدون غلاف نسوختنی از پانل عبور کند."
+        },
+        {
+          "question": "سوراخ عبور کابل و لوله در ساندویچ پانل را با چه چیزی ببندیم؟",
+          "answer": "هسته نباید در محل سوراخ دیده شود. لبه سوراخ با قاب یا درپوش فلزی پوشانده می‌شود و فاصله اطراف کابل یا لوله با محصول آتش‌بند تأییدشده و هم‌رده با سامانه پانل، در هر دو طرف پانل، بسته می‌شود. فوم پلی‌اورتانی یا چسب سیلیکونی معمولی برای این کار مناسب نیست."
+        },
+        {
+          "question": "سوله ما پانل پلی‌استایرنی دارد؛ آیا باید همه پانل‌ها را عوض کنیم؟",
+          "answer": "نه لزوماً. ابتدا کاربری، بار آتش و الزامات مقررات و بیمه‌گر بررسی می‌شود. در بسیاری از موارد، ناحیه‌بندی، جایگزینی پانل فقط در اطراف نواحی پرخطر با پانل نسوختنی، بستن لبه‌ها و عبورها، دور کردن منابع گرما و اصلاح چیدمان انبار ریسک را به‌طور جدی کاهش می‌دهد. تصمیم نهایی پس از بازدید و با مشاور ایمنی گرفته می‌شود."
+        },
+        {
+          "question": "چرا آتش‌نشانان گاهی وارد سوله پانلی درگیر آتش نمی‌شوند؟",
+          "answer": "چون آتش ممکن است درون پانل یا در فضای بالای سقف کاذب پیش برود و از داخل دیده نشود و پانل‌های سقف و دیوار ممکن است ناگهان فرو بریزند. بررسی‌های آتش‌نشانی بریتانیا این خطر را برای نیروهای عملیاتی یادآوری کرده‌اند و در چنین شرایطی گاهی مهار از بیرون انتخاب می‌شود که معمولاً به از دست رفتن بخش بزرگی از ساختمان می‌انجامد. همین واقعیت اهمیت پیشگیری و ناحیه‌بندی را نشان می‌دهد."
+        }
+      ],
+      "cta": {
+        "headline": "پیش از آنکه آتش جزئیات را امتحان کند، پوسته سوله را بازبینی کنید",
+        "text": "نوع پانل و هسته، نقشه کاربری سالن‌ها، محل بخاری‌ها و تابلوهای برق و عکس لبه‌ها، عبور تأسیسات و پانل‌های آسیب‌دیده را ارسال کنید تا تیم فنی سی‌پانل نقاط ورود گرما به هسته و اولویت‌های اصلاح را مشخص کند."
+      }
+    },
+    "en": {
+      "title": "Fire Risk in Sandwich Panel Buildings: How Heat Reaches the Core",
+      "metaDescription": "Fire risk in sandwich panel buildings is not just about the core type. See how heat reaches the core via cut edges, penetrations and heaters, and what to check.",
+      "primaryKeyword": "fire risk in sandwich panel buildings",
+      "summary": "In a sandwich panel building, the envelope usually becomes involved in a fire where the core is exposed to heat: an uncapped cut edge, a cable hole, a damaged panel or a heater by the wall. Cores behave differently in fire, and an intact steel skin can hide fire inside the panel. The risk is controlled with a tested system, proper penetration details, distant heat sources and regular inspection.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Repeated warehouse fires in the cold season: what role does the building envelope play?",
+        "body": "In recent weeks, Iranian media have reported several large fires in warehouses and sheds along the Karaj-Tehran Special Road. The cause of each incident is announced by fire investigators after their review, and this article makes no judgement about any of them. But the reports come in the cold season, when heaters, space warmers, temporary wiring and electrical load all increase in warehouses and workshops. The question owners and operators of sandwich panel buildings should ask themselves is this: if a fire starts in our building, how will the envelope behave? The short answer is that a sandwich panel is not a single product with a single behaviour. The two steel skins look the same, but the core between them may be polystyrene, polyurethane, polyisocyanurate or mineral wool, and each reacts differently to heat. Another problem is that an intact steel skin looks reassuring. A review by the UK fire and rescue services of fires in panel buildings shows that fire can travel behind that skin, inside the core or in the void above a panel ceiling, while no flame is visible from inside the hall. This article explains where heat reaches the core, why construction details matter as much as the core type, and how SIPANEL controls this risk in design, installation and operation.",
+        "points": [
+          "A cut panel edge at the base of a wall, beside doors or at openings exposes the insulating core directly to flame and heat if it is not covered with a steel capping.",
+          "Holes cut later for cables, pipes, ducts or flues in panel walls and roofs are often filled only with ordinary foam or sealant, creating a direct path for heat into the core.",
+          "A heater, radiant warmer, high-temperature light fitting or electrical panel fixed directly onto or close to a panel gradually heats the core, and in some cores decomposition and smoke can begin before any flame is seen.",
+          "Panels dented, torn or delaminated by forklift impact or handling leave the core exposed and are usually overlooked in routine walk-rounds.",
+          "Goods and packaging stacked against a panel wall, or storage in the void above a suspended ceiling, place the fire load right next to the building envelope.",
+          "When the steel skin looks intact but fire is moving inside or behind the panel, staff and firefighters struggle to see the spread, and sudden collapse of roof and wall panels makes entering the building dangerous."
+        ]
+      },
+      "cause": {
+        "title": "Core, joints and penetrations: fire in sandwich panels follows the details",
+        "body": "The steel skin of a sandwich panel does not burn, but it conducts heat well. When fire or a heat source reaches one side of a panel, the core behind the skin heats up, and what happens next depends on the core material. Expanded polystyrene (EPS) softens and melts when heated, often before it ignites; the melt can flow inside the steel casing or fall from ceilings as flaming droplets, producing heavy black smoke. Polyurethane (PUR) is a thermoset that chars when heated and can burn with flame if heated enough. Polyisocyanurate (PIR) is usually more resistant to ignition, but its behaviour also depends on the product formulation and the system test. Mineral wool is a fibrous, non-combustible material and does not turn the core into fuel, although a mineral wool panel still needs correct details to perform. More importantly, the fire behaviour of a panel cannot be inferred from a small-scale test of the core alone. Joints, fixings, orientation and the way the skins are held at high temperature decide whether the skins stay in place or fall away and open the core. That is why insurer guidance and fire engineering sources stress testing the complete system as it is installed, not only the results of individual components.",
+        "points": [
+          "The core type is often chosen without reviewing the use and the fire regulations, so a warehouse with a high fire load, a production hall with hot processes or an industrial kitchen gets the same panel chosen for a low-risk store.",
+          "Many buildings are clad in continuous panels with no separating zones, and the void above the suspended ceiling is undivided, so nothing in the envelope limits the path of fire spread.",
+          "Joints and connections designed for weathertightness and insulation do not necessarily hold the skins together at high temperature; once a skin falls away, the core is exposed and the fire finds a new path.",
+          "Filling a service penetration with polyurethane foam or ordinary silicone hides the weak point without fixing it; insurer guidance rejects non-approved sealants for this purpose.",
+          "Replacing panels during repairs or extensions with a different product, without checking its compatibility with the original system, breaks the envelope's chain of fire performance.",
+          "Cables hidden under the bottom edge of a panel or behind it, and flues passing through panels without a non-combustible sleeve, are points that incident reviews and insurer guidance have highlighted."
+        ]
+      },
+      "visual": {
+        "title": "Section through a panel wall and roof showing heat paths into the core (pending verification)",
+        "description": "The verified diagram should show a section through the wall and roof of a sandwich panel building: an uncapped cut edge at the base of the wall, a cable and a flue passing through without a sleeve or suitable seal, a heater close to the wall and the hidden path of heat spreading inside the core and in the void above the suspended ceiling, alongside the corrected details with steel capping, a non-combustible sleeve and a separating wall up to the underside of the roof. This technical asset is still pending verification.",
+        "callouts": [
+          "Uncapped cut edge",
+          "Penetration without an approved fire seal",
+          "Heat source close to the panel",
+          "Hidden spread in the ceiling void"
+        ]
+      },
+      "execution": {
+        "title": "SIPANEL's logic for reducing fire risk in sandwich panel envelopes",
+        "steps": [
+          {
+            "title": "Review the use and fire load",
+            "description": "Before panels are selected or assessed, the use of each part of the building, the type of goods stored, any hot processes, and the fire-regulation and insurer requirements are defined. The core type is chosen, or assessed in an existing building, on that basis, not on market habit."
+          },
+          {
+            "title": "Ask for whole-system test evidence",
+            "description": "For the panel, fire test evidence for the complete system, including joints and fixings, is requested from a recognised body and matched to the project use. A certificate for the core alone is not enough to judge how the envelope will behave in fire."
+          },
+          {
+            "title": "Coordinate zoning with the fire safety consultant",
+            "description": "With the fire safety consultant and the architect, high-risk areas such as plant rooms, industrial kitchens, electrical switch rooms and hot-process areas are identified so they can be separated from the rest of the building with non-combustible panels and separating walls that continue up to the underside of the roof."
+          },
+          {
+            "title": "Control the details on site",
+            "description": "All cut edges are capped with steel, no core is left exposed at openings and penetrations, cable and pipe penetrations are sealed on both sides of the panel with approved fire-stopping products rated to match the system, and flues pass through with a non-combustible sleeve and adequate clearance from the panel."
+          },
+          {
+            "title": "Cold-season operating rules",
+            "description": "The operator is told that heaters and warmers must stand on independent supports at a distance from panel walls, hot light fittings and equipment must not be screwed directly onto panels, goods must not be stacked against walls, the ceiling void must stay empty, and welding or cutting near panels happens only under a hot-work permit, with shielding and a fire watch afterwards."
+          },
+          {
+            "title": "Regular inspection and repair",
+            "description": "Dented, torn or delaminated panels, new service holes and missing cappings are recorded in periodic inspections and repaired as a priority. Any change to services or any panel replacement is checked for compatibility with the original system before it is carried out."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Are sandwich panels fireproof?",
+          "answer": "The steel skins do not burn, but a panel's behaviour in fire depends on its core and on the complete system. A mineral wool panel has a non-combustible core, while polymer cores melt or char when heated and may burn. The words fire resistant on a sales sheet are not enough; you need fire test evidence for the whole system from a recognised body, checked against the project use."
+        },
+        {
+          "question": "How do polystyrene, polyurethane and mineral wool cores differ in fire?",
+          "answer": "Polystyrene softens and melts in heat, and the melt can flow inside the panel or fall as flaming droplets. Polyurethane and polyisocyanurate are thermosets that char, but they burn if heated enough, and polyisocyanurate usually ignites later. Mineral wool is non-combustible. The choice between them depends on the use, the fire load, the regulations and the insurer's requirements."
+        },
+        {
+          "question": "Can a heater or warmer be placed next to a sandwich panel wall?",
+          "answer": "It is better to install the heat source on an independent support at a distance from the panel wall so that heat does not reach the panel directly. Insurer guidance recommends a specific clearance for panels with combustible cores; the right clearance in each building should be set by the heater type, its manufacturer's instructions and the safety regulations. A flue should never pass through a panel without a non-combustible sleeve."
+        },
+        {
+          "question": "What should be used to seal cable and pipe holes in sandwich panels?",
+          "answer": "The core must not be visible at the hole. The edge of the opening is covered with a steel frame or capping, and the gap around the cable or pipe is sealed on both sides of the panel with an approved fire-stopping product rated to match the panel system. Polyurethane foam or ordinary silicone is not suitable for this."
+        },
+        {
+          "question": "Our building has polystyrene panels. Do we have to replace them all?",
+          "answer": "Not necessarily. First the use, the fire load and the regulatory and insurer requirements are reviewed. In many cases, zoning, replacing panels only around high-risk areas with non-combustible panels, sealing edges and penetrations, moving heat sources away and changing the storage layout reduce the risk substantially. The final decision is made after a site survey and with the fire safety consultant."
+        },
+        {
+          "question": "Why do firefighters sometimes not enter a burning panel building?",
+          "answer": "Because fire may travel inside the panels or in the ceiling void without being visible from inside, and roof and wall panels can collapse suddenly. UK fire service reviews have highlighted this danger to crews, and in such conditions a defensive attack from outside is sometimes chosen, which usually means losing a large part of the building. That reality is why prevention and zoning matter."
+        }
+      ],
+      "cta": {
+        "headline": "Review your building's envelope before a fire tests its details",
+        "text": "Send the panel and core type, a plan of how each hall is used, the location of heaters and electrical panels, and photos of edges, service penetrations and damaged panels, and SIPANEL's technical team will identify where heat can reach the core and which corrections come first."
+      }
+    },
+    "ar": {
+      "title": "خطر الحريق في مباني الساندويتش بانل: كيف تصل الحرارة إلى القلب؟",
+      "metaDescription": "خطر الحريق في مباني الساندويتش بانل لا يتعلق بنوع القلب وحده. تعرّفوا على وصول الحرارة إلى القلب عبر الحواف المقطوعة ومنافذ التمديدات والمدافئ، وما يجب فحصه.",
+      "primaryKeyword": "خطر الحريق في مباني الساندويتش بانل",
+      "summary": "في مباني الساندويتش بانل، يبدأ انخراط الغلاف في الحريق عادة حيث يتعرض القلب العازل للحرارة: حافة مقطوعة بلا غطاء، أو ثقب لمرور كابل، أو لوح متضرر، أو مدفأة بجوار الجدار. ولا تتصرف أنواع القلب بالطريقة نفسها، وقد تخفي الصفيحة السليمة انتشار النار داخل اللوح. ويُضبط الخطر بنظام مختبر وتفاصيل صحيحة للمنافذ وإبعاد مصادر الحرارة والفحص المنتظم.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "حرائق متكررة في المستودعات خلال موسم البرد: ما دور غلاف المبنى؟",
+        "body": "في الأسابيع الأخيرة، نقلت وسائل الإعلام الإيرانية أخبار عدة حرائق كبيرة في مستودعات وهناجر على الطريق الخاص بين كرج وطهران. يعلن خبراء الإطفاء سبب كل حادث بعد التحقيق، ولا يصدر هذا المقال أي حكم بشأن أي منها. لكن هذه الأخبار جاءت في موسم البرد، حين يزداد استخدام المدافئ والسخانات والتمديدات الكهربائية المؤقتة والأحمال الكهربائية في المستودعات والورش. والسؤال الذي ينبغي أن يطرحه مالكو ومشغلو مباني ألواح الساندويتش هو: إذا بدأ حريق في مبنانا، فكيف سيتصرف غلافه؟ الجواب المختصر أن لوح الساندويتش ليس منتجاً واحداً بسلوك واحد. فالصفيحتان المعدنيتان متشابهتان في المظهر، لكن القلب بينهما قد يكون من البوليسترين أو البولي يوريثان أو البولي أيزوسيانورات أو الصوف الصخري، ولكل منها سلوك مختلف أمام الحرارة. والمشكلة الأخرى أن الصفيحة المعدنية السليمة تعطي انطباعاً بالأمان. فقد أظهرت مراجعة أجرتها هيئات الإطفاء في المملكة المتحدة لحرائق المباني ذات الألواح أن النار يمكن أن تتقدم خلف هذه الصفيحة، داخل القلب أو في الفراغ فوق السقف المعلق المصنوع من الألواح، دون أن يُرى لهب من داخل الصالة. يشرح هذا المقال من أين تصل الحرارة إلى القلب، ولماذا لا تقل أهمية تفاصيل التنفيذ عن نوع القلب، وكيف يضبط سي بانل هذا الخطر في التصميم والتنفيذ والتشغيل.",
+        "points": [
+          "الحافة المقطوعة للوح عند أسفل الجدار وبجوار الأبواب وفي الفتحات تعرّض القلب العازل مباشرة للهب والحرارة إذا لم تُغطَّ بغطاء معدني.",
+          "الثقوب التي تُفتح لاحقاً لمرور الكابلات والأنابيب والمجاري والمداخن في جدران الألواح وأسقفها تُملأ غالباً برغوة أو مادة مانعة عادية، فتصنع مساراً مباشراً لدخول الحرارة إلى القلب.",
+          "المدفأة أو السخان الإشعاعي أو وحدة الإنارة عالية الحرارة أو اللوحة الكهربائية المثبتة مباشرة على اللوح أو بالقرب منه تسخّن القلب تدريجياً، وقد يبدأ في بعض أنواع القلب التحلل وانبعاث الدخان قبل ظهور أي لهب.",
+          "الألواح التي انبعجت أو تمزقت أو انفصلت صفيحتها عن القلب بسبب اصطدام الرافعات الشوكية أو نقل البضائع تترك القلب مكشوفاً، وغالباً ما تُغفل في الجولات اليومية.",
+          "تكديس البضائع ومواد التغليف ملاصقة لجدار الألواح، أو التخزين في الفراغ فوق السقف المعلق، يضع الحمل الحريقي مباشرة بجوار غلاف المبنى.",
+          "حين تبدو الصفيحة المعدنية سليمة بينما تتقدم النار داخل اللوح أو خلفه، يصعب على العاملين ورجال الإطفاء رصد الانتشار، ويجعل الانهيار المفاجئ لألواح السقف والجدران دخول المبنى خطراً."
+        ]
+      },
+      "cause": {
+        "title": "القلب والوصلات والمنافذ: الحريق في ألواح الساندويتش يسلك طريق التفاصيل",
+        "body": "الصفيحة المعدنية للوح الساندويتش لا تحترق بذاتها، لكنها توصل الحرارة جيداً. فعندما تصل النار أو مصدر الحرارة إلى أحد جانبي اللوح، يسخن القلب خلف الصفيحة، ويتوقف ما يحدث بعد ذلك على مادة القلب. فالبوليسترين الممدد (EPS) يلين ويذوب عند التسخين، غالباً قبل أن يشتعل؛ ويمكن أن يسيل ذائبه داخل الغلاف المعدني أو يتساقط من الأسقف على شكل قطرات مشتعلة مع دخان أسود كثيف. والبولي يوريثان (PUR) مادة متصلدة بالحرارة تتفحم عند التسخين، ويمكن أن تحترق بلهب إذا سخنت بما يكفي. أما البولي أيزوسيانورات (PIR) فهو عادة أكثر مقاومة للاشتعال، لكن سلوكه يتوقف أيضاً على تركيبة المنتج واختبار النظام. والصوف الصخري مادة ليفية غير قابلة للاحتراق ولا تحوّل القلب إلى وقود، وإن كان لوح الصوف الصخري يحتاج أيضاً إلى تفاصيل صحيحة ليؤدي دوره. والأهم أن سلوك اللوح في الحريق لا يمكن استنتاجه من اختبار عينة صغيرة من القلب وحدها. فالوصلات والتثبيتات واتجاه التركيب وطريقة تثبيت الصفائح في درجات الحرارة العالية هي التي تحدد ما إذا كانت الصفائح ستبقى في مكانها أم ستسقط وتكشف القلب. ولهذا تؤكد إرشادات شركات التأمين والمراجع الفنية في هندسة الحريق على اختبار النظام الكامل كما يُركّب في المبنى، لا على نتائج كل مكوّن على حدة.",
+        "points": [
+          "كثيراً ما يُختار نوع القلب دون مراجعة الاستخدام ولوائح الحريق، فيحصل مستودع ذو حمل حريقي مرتفع أو صالة إنتاج بعمليات ساخنة أو مطبخ صناعي على اللوح نفسه الذي اختير لمخزن منخفض الخطورة.",
+          "في مبانٍ كثيرة يُغطّى المبنى كله بألواح متصلة دون مناطق فاصلة، ويكون الفراغ فوق السقف المعلق غير مقسّم، فلا يوجد في الغلاف ما يحد من مسار انتشار النار.",
+          "الوصلات المصممة لمنع تسرب الماء وللعزل لا تُبقي الصفائح متماسكة بالضرورة في درجات الحرارة العالية؛ وعند سقوط الصفيحة ينكشف القلب وتجد النار مساراً جديداً.",
+          "ملء منفذ التمديدات برغوة البولي يوريثان أو بالسيليكون العادي يخفي نقطة الضعف ولا يعالجها؛ وترفض إرشادات شركات التأمين استخدام مواد الإحكام غير المعتمدة لهذا الغرض.",
+          "استبدال الألواح أثناء الإصلاح أو التوسعة بمنتج مختلف، دون التحقق من توافقه مع النظام الأصلي، يقطع سلسلة أداء الغلاف في مواجهة الحريق.",
+          "الكابلات المخفية تحت الحافة السفلية للوح أو خلفه، والمداخن التي تمر عبر الألواح دون جلبة غير قابلة للاحتراق، من النقاط التي أشارت إليها تقارير التحقيق في الحوادث وإرشادات شركات التأمين."
+        ]
+      },
+      "visual": {
+        "title": "مقطع في جدار وسقف من الألواح يبين مسارات وصول الحرارة إلى القلب (بانتظار التحقق)",
+        "description": "ينبغي أن يُظهر المخطط المعتمد مقطعاً في جدار وسقف مبنى من ألواح الساندويتش: حافة مقطوعة بلا غطاء عند أسفل الجدار، وكابلاً ومدخنة يمران دون جلبة أو مادة إحكام مناسبة، ومدفأة قريبة من الجدار، والمسار الخفي لانتشار الحرارة داخل القلب وفي الفراغ فوق السقف المعلق، وإلى جانبها التفاصيل المصححة بغطاء معدني وجلبة غير قابلة للاحتراق وجدار فاصل يمتد حتى أسفل غطاء السقف. لا يزال هذا الأصل الفني بانتظار التحقق.",
+        "callouts": [
+          "حافة مقطوعة بلا غطاء",
+          "منفذ تمديدات دون مانع حريق معتمد",
+          "مصدر حرارة قريب من اللوح",
+          "انتشار خفي في فراغ السقف المعلق"
+        ]
+      },
+      "execution": {
+        "title": "منهج سي بانل لخفض خطر الحريق في أغلفة ألواح الساندويتش",
+        "steps": [
+          {
+            "title": "مراجعة الاستخدام والحمل الحريقي",
+            "description": "قبل اختيار الألواح أو تقييمها، يُحدَّد استخدام كل جزء من المبنى ونوع البضائع المخزنة والعمليات الساخنة ومتطلبات لوائح الحريق وشركة التأمين. ويُختار نوع القلب أو يُقيَّم في المبنى القائم على هذا الأساس، لا وفق عادة السوق."
+          },
+          {
+            "title": "طلب وثائق اختبار النظام الكامل",
+            "description": "تُطلب للوح وثائق اختبار حريق للنظام الكامل بما فيه الوصلات والتثبيتات من جهة معترف بها، وتُطابَق مع استخدام المشروع. فشهادة اختبار القلب وحدها لا تكفي للحكم على سلوك الغلاف في الحريق."
+          },
+          {
+            "title": "تنسيق تقسيم المناطق مع مستشار السلامة",
+            "description": "بالتعاون مع مستشار السلامة من الحريق والمعماري، تُحدَّد المناطق عالية الخطورة مثل غرف المعدات والمطابخ الصناعية وغرف اللوحات الكهربائية ومواقع العمليات الساخنة، لفصلها عن بقية المبنى بألواح غير قابلة للاحتراق وجدران فاصلة تمتد حتى أسفل غطاء السقف."
+          },
+          {
+            "title": "ضبط التفاصيل في الموقع",
+            "description": "تُغطّى جميع الحواف المقطوعة بأغطية معدنية، ولا يُترك أي جزء من القلب مكشوفاً عند الفتحات والمنافذ، وتُحكم منافذ الكابلات والأنابيب من جانبي اللوح بمنتجات معتمدة لمنع انتشار الحريق بتصنيف يوازي النظام، وتمر المداخن عبر جلبة غير قابلة للاحتراق مع مسافة كافية عن اللوح."
+          },
+          {
+            "title": "قواعد التشغيل في موسم البرد",
+            "description": "يُبلَّغ المشغّل بأن المدافئ والسخانات تُركّب على قواعد مستقلة وعلى مسافة من جدران الألواح، وألا تُثبَّت وحدات الإنارة والمعدات عالية الحرارة مباشرة على الألواح، وألا تُكدَّس البضائع ملاصقة للجدران، وأن يبقى فراغ السقف المعلق خالياً، وأن يجري اللحام والقطع قرب الألواح فقط بتصريح أعمال ساخنة مع حواجز ومراقبة بعد انتهاء العمل."
+          },
+          {
+            "title": "الفحص والإصلاح المنتظم",
+            "description": "تُسجَّل في الفحوص الدورية الألواح المنبعجة أو الممزقة أو المنفصلة عن القلب، والثقوب الجديدة للتمديدات، والأغطية الساقطة، وتُصلَح بأولوية. ويُراجَع أي تغيير في التمديدات أو استبدال للألواح قبل تنفيذه للتحقق من توافقه مع النظام الأصلي."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "هل ألواح الساندويتش مقاومة للحريق؟",
+          "answer": "الصفائح المعدنية لا تحترق، لكن سلوك اللوح في الحريق يتوقف على القلب وعلى النظام الكامل. فلوح الصوف الصخري قلبه غير قابل للاحتراق، بينما تذوب القلوب البوليمرية أو تتفحم بالحرارة وقد تحترق. ولا تكفي عبارة مقاوم للحريق في نشرة المبيعات؛ بل يجب التحقق من وثائق اختبار حريق للنظام الكامل من جهة معترف بها ومطابقتها مع استخدام المشروع."
+        },
+        {
+          "question": "ما الفرق بين قلب البوليسترين والبولي يوريثان والصوف الصخري في الحريق؟",
+          "answer": "البوليسترين يلين ويذوب بالحرارة، ويمكن أن يسيل ذائبه داخل اللوح أو يتساقط قطرات مشتعلة. والبولي يوريثان والبولي أيزوسيانورات مادتان متصلدتان بالحرارة تتفحمان، لكنهما تحترقان إذا سخنتا بما يكفي، والبولي أيزوسيانورات يشتعل عادة في وقت أبعد. أما الصوف الصخري فغير قابل للاحتراق. ويتوقف الاختيار بينها على الاستخدام والحمل الحريقي واللوائح ومتطلبات شركة التأمين."
+        },
+        {
+          "question": "هل يمكن وضع مدفأة أو سخان بجوار جدار من ألواح الساندويتش؟",
+          "answer": "الأفضل تركيب مصدر الحرارة على قاعدة مستقلة وعلى مسافة من جدار الألواح حتى لا تصل الحرارة إلى اللوح مباشرة. وتوصي إرشادات شركات التأمين بمسافة محددة للألواح ذات القلب القابل للاحتراق؛ ويجب تحديد المسافة المناسبة في كل مبنى وفق نوع السخان وتعليمات صانعه ولوائح السلامة. كما يجب ألا تمر المدخنة عبر اللوح دون جلبة غير قابلة للاحتراق."
+        },
+        {
+          "question": "بماذا نغلق ثقوب مرور الكابلات والأنابيب في ألواح الساندويتش؟",
+          "answer": "يجب ألا يكون القلب ظاهراً عند الثقب. تُغطّى حافة الفتحة بإطار أو غطاء معدني، ويُغلق الفراغ حول الكابل أو الأنبوب من جانبي اللوح بمنتج معتمد لمنع انتشار الحريق بتصنيف يوازي نظام الألواح. ورغوة البولي يوريثان أو السيليكون العادي غير مناسبين لهذا الغرض."
+        },
+        {
+          "question": "مبنانا مغطى بألواح من البوليسترين؛ هل يجب استبدالها كلها؟",
+          "answer": "ليس بالضرورة. تُراجَع أولاً طبيعة الاستخدام والحمل الحريقي ومتطلبات اللوائح وشركة التأمين. وفي حالات كثيرة يخفض تقسيم المناطق، واستبدال الألواح حول المناطق عالية الخطورة فقط بألواح غير قابلة للاحتراق، وإحكام الحواف والمنافذ، وإبعاد مصادر الحرارة، وتعديل ترتيب التخزين، الخطر بصورة جدية. ويُتخذ القرار النهائي بعد معاينة الموقع وبالتعاون مع مستشار السلامة."
+        },
+        {
+          "question": "لماذا لا يدخل رجال الإطفاء أحياناً مبنى ألواح مشتعلاً؟",
+          "answer": "لأن النار قد تتقدم داخل الألواح أو في فراغ السقف المعلق دون أن تُرى من الداخل، وقد تنهار ألواح السقف والجدران فجأة. وقد نبهت مراجعات هيئات الإطفاء في المملكة المتحدة إلى هذا الخطر على الطواقم، وفي مثل هذه الظروف يُختار أحياناً الإخماد من الخارج، وهو ما يعني عادة خسارة جزء كبير من المبنى. ولهذا تكتسب الوقاية وتقسيم المناطق كل هذه الأهمية."
+        }
+      ],
+      "cta": {
+        "headline": "راجعوا غلاف مبناكم قبل أن يختبر الحريق تفاصيله",
+        "text": "أرسلوا نوع اللوح والقلب، ومخطط استخدام الصالات، ومواقع المدافئ واللوحات الكهربائية، وصوراً للحواف ومنافذ التمديدات والألواح المتضررة، ليحدد الفريق الفني في سي بانل مواضع وصول الحرارة إلى القلب وأولويات التصحيح."
+      }
+    },
+    "ru": {
+      "title": "Пожарная опасность зданий из сэндвич-панелей: узлы и сердечник",
+      "metaDescription": "Пожарная опасность зданий из сэндвич-панелей зависит не только от сердечника. Как тепло проникает через кромки, проходки и обогреватели и что нужно проверить.",
+      "primaryKeyword": "пожарная опасность зданий из сэндвич-панелей",
+      "summary": "В здании из сэндвич-панелей оболочка обычно вовлекается в пожар там, где сердечник открыт для тепла: у незакрытой кромки, отверстия для кабеля, повреждённой панели или обогревателя у стены. Сердечники ведут себя в огне по-разному, а целая обшивка может скрывать огонь внутри панели. Риск снижают испытанная система, правильные проходки, удаление источников тепла и регулярный осмотр.",
+      "readingMinutes": 7,
+      "problem": {
+        "title": "Повторяющиеся пожары на складах в холодный сезон: какую роль играет оболочка здания?",
+        "body": "В последние недели иранские СМИ сообщили о нескольких крупных пожарах на складах и в ангарах вдоль Специальной дороги Карадж — Тегеран. Причину каждого происшествия объявляют пожарные эксперты после расследования, и эта статья не даёт оценок ни одному из них. Но сообщения приходятся на холодный сезон, когда на складах и в мастерских растёт использование обогревателей, временной проводки и электрическая нагрузка. Владельцам и эксплуатационникам зданий из сэндвич-панелей стоит задать себе вопрос: если в нашем здании начнётся пожар, как поведёт себя оболочка? Короткий ответ: сэндвич-панель — не единый продукт с единым поведением. Две стальные обшивки выглядят одинаково, но сердечник между ними может быть из пенополистирола, пенополиуретана, полиизоцианурата или минеральной ваты, и каждый реагирует на нагрев по-своему. Другая проблема в том, что целая стальная обшивка внушает ложное спокойствие. Обзор пожаров в панельных зданиях, подготовленный пожарно-спасательными службами Великобритании, показывает, что огонь может распространяться за этой обшивкой — внутри сердечника или в пространстве над подвесным потолком из панелей, — пока изнутри зала пламени не видно. В статье объясняется, где тепло достигает сердечника, почему узлы монтажа не менее важны, чем тип сердечника, и как SIPANEL контролирует этот риск при проектировании, монтаже и эксплуатации.",
+        "points": [
+          "Обрезная кромка панели у основания стены, у дверей и в проёмах открывает утеплитель прямому воздействию пламени и тепла, если она не закрыта стальным нащельником.",
+          "Отверстия, прорезанные позже для кабелей, труб, воздуховодов или дымоходов в стенах и кровле из панелей, часто заполняют обычной пеной или герметиком, и они становятся прямым путём тепла к сердечнику.",
+          "Обогреватель, инфракрасный нагреватель, светильник с высокой температурой или электрощит, закреплённые прямо на панели или рядом с ней, постепенно нагревают сердечник, и в некоторых сердечниках разложение и дымообразование могут начаться раньше, чем появится пламя.",
+          "Панели, помятые, пробитые или расслоившиеся от ударов погрузчика или при перемещении грузов, оставляют сердечник открытым и обычно не замечаются при ежедневных обходах.",
+          "Товары и упаковка, сложенные вплотную к панельной стене, или хранение вещей над подвесным потолком размещают пожарную нагрузку прямо у оболочки здания.",
+          "Когда стальная обшивка выглядит целой, а огонь движется внутри или за панелью, персоналу и пожарным трудно увидеть распространение, а внезапное обрушение панелей кровли и стен делает вход в здание опасным."
+        ]
+      },
+      "cause": {
+        "title": "Сердечник, стыки и проходки: огонь в сэндвич-панелях идёт по узлам",
+        "body": "Стальная обшивка сэндвич-панели сама не горит, но хорошо проводит тепло. Когда огонь или источник тепла достигает одной стороны панели, сердечник за обшивкой нагревается, и дальнейшее зависит от его материала. Пенополистирол (EPS) при нагреве размягчается и плавится, часто ещё до воспламенения; расплав может растекаться внутри стальной обшивки или падать с потолка горящими каплями, образуя густой чёрный дым. Пенополиуретан (PUR) — термореактивный материал, который при нагреве обугливается и при достаточном нагреве может гореть пламенем. Полиизоцианурат (PIR) обычно устойчивее к воспламенению, но его поведение тоже зависит от рецептуры продукта и испытания системы. Минеральная вата — волокнистый негорючий материал, она не превращает сердечник в топливо, хотя и панели с минватой нужны правильные узлы. Ещё важнее то, что поведение панели в огне нельзя вывести из маломасштабного испытания одного сердечника. Стыки, крепления, ориентация монтажа и то, как обшивки удерживаются при высокой температуре, определяют, останутся ли они на месте или отпадут и откроют сердечник. Поэтому страховые руководства и источники по пожарной инженерии подчёркивают необходимость испытания всей системы в том виде, в каком она монтируется, а не только результатов отдельных компонентов.",
+        "points": [
+          "Тип сердечника часто выбирают без анализа назначения и противопожарных норм, и склад с высокой пожарной нагрузкой, цех с горячими процессами или промышленная кухня получают ту же панель, что и склад с низким риском.",
+          "Многие здания обшиты сплошными панелями без разделительных зон, а пространство над подвесным потолком не разделено, так что в оболочке нет ничего, что ограничивало бы путь распространения огня.",
+          "Стыки и соединения, рассчитанные на герметичность и теплоизоляцию, не обязательно удерживают обшивки вместе при высокой температуре; когда обшивка отпадает, сердечник открывается и огонь находит новый путь.",
+          "Заполнение проходки пенополиуретановой пеной или обычным силиконом скрывает слабое место, но не устраняет его; страховые руководства не допускают для этого несертифицированные герметики.",
+          "Замена панелей при ремонте или расширении другим продуктом без проверки его совместимости с исходной системой разрывает цепочку огнестойкой работы оболочки.",
+          "Кабели, скрытые под нижней кромкой панели или за ней, и дымоходы, проходящие через панели без негорючей гильзы, — места, на которые указывают обзоры пожаров и страховые руководства."
+        ]
+      },
+      "visual": {
+        "title": "Разрез панельной стены и кровли с путями тепла к сердечнику (ожидает проверки)",
+        "description": "Проверенная схема должна показывать разрез стены и кровли здания из сэндвич-панелей: незакрытую обрезную кромку у основания стены, кабель и дымоход, проходящие без гильзы и подходящего уплотнения, обогреватель рядом со стеной и скрытый путь распространения тепла внутри сердечника и над подвесным потолком, а рядом — исправленные узлы со стальным нащельником, негорючей гильзой и разделительной стеной до низа кровельного покрытия. Этот технический материал ещё ожидает проверки.",
+        "callouts": [
+          "Незакрытая обрезная кромка",
+          "Проходка без сертифицированной противопожарной заделки",
+          "Источник тепла рядом с панелью",
+          "Скрытое распространение над подвесным потолком"
+        ]
+      },
+      "execution": {
+        "title": "Логика SIPANEL по снижению пожарного риска в оболочках из сэндвич-панелей",
+        "steps": [
+          {
+            "title": "Анализ назначения и пожарной нагрузки",
+            "description": "До выбора или оценки панелей определяются назначение каждой части здания, вид хранимых товаров, горячие процессы и требования противопожарных норм и страховщика. На этой основе выбирается тип сердечника или оценивается существующее здание, а не по рыночной привычке."
+          },
+          {
+            "title": "Запрос испытаний всей системы",
+            "description": "Для панели запрашиваются результаты огневых испытаний всей системы, включая стыки и крепления, от признанной организации, и они сопоставляются с назначением объекта. Сертификата на один сердечник недостаточно, чтобы судить о поведении оболочки при пожаре."
+          },
+          {
+            "title": "Согласование зонирования с консультантом по пожарной безопасности",
+            "description": "Вместе с консультантом по пожарной безопасности и архитектором выявляются зоны повышенного риска — технические помещения, промышленные кухни, электрощитовые и участки горячих процессов, — чтобы отделить их от остального здания негорючими панелями и разделительными стенами, доходящими до низа кровли."
+          },
+          {
+            "title": "Контроль узлов на объекте",
+            "description": "Все обрезные кромки закрываются стальными нащельниками, сердечник нигде не остаётся открытым в проёмах и проходках, проходки кабелей и труб заделываются с обеих сторон панели сертифицированными противопожарными материалами того же класса, что и система, а дымоходы проходят через негорючую гильзу с достаточным зазором от панели."
+          },
+          {
+            "title": "Правила эксплуатации в холодный сезон",
+            "description": "Эксплуатационнику указывается, что обогреватели устанавливаются на отдельных опорах на расстоянии от панельных стен, горячие светильники и оборудование не крепятся прямо к панелям, товары не складываются вплотную к стенам, пространство над подвесным потолком остаётся пустым, а сварка и резка рядом с панелями выполняются только по наряду-допуску на огневые работы, с экранированием и контролем после работ."
+          },
+          {
+            "title": "Регулярный осмотр и ремонт",
+            "description": "Помятые, пробитые или расслоившиеся панели, новые отверстия для коммуникаций и отпавшие нащельники фиксируются при периодических осмотрах и ремонтируются в первую очередь. Любое изменение коммуникаций или замена панелей до выполнения проверяется на совместимость с исходной системой."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Сэндвич-панели негорючие?",
+          "answer": "Стальные обшивки не горят, но поведение панели в огне зависит от сердечника и всей системы. У панели с минеральной ватой сердечник негорючий, а полимерные сердечники при нагреве плавятся или обугливаются и могут гореть. Слов «огнестойкая» в рекламном листе недостаточно: нужны результаты огневых испытаний всей системы от признанной организации, проверенные на соответствие назначению объекта."
+        },
+        {
+          "question": "Чем отличаются в огне сердечники из пенополистирола, пенополиуретана и минеральной ваты?",
+          "answer": "Пенополистирол при нагреве размягчается и плавится, и расплав может растекаться внутри панели или падать горящими каплями. Пенополиуретан и полиизоцианурат — термореактивные материалы, они обугливаются, но горят при достаточном нагреве, причём полиизоцианурат обычно воспламеняется позже. Минеральная вата негорюча. Выбор между ними зависит от назначения, пожарной нагрузки, норм и требований страховщика."
+        },
+        {
+          "question": "Можно ли ставить обогреватель рядом со стеной из сэндвич-панелей?",
+          "answer": "Лучше устанавливать источник тепла на отдельной опоре на расстоянии от панельной стены, чтобы тепло не попадало на панель напрямую. Страховые руководства рекомендуют определённый зазор для панелей с горючим сердечником; подходящее расстояние в каждом здании следует определять по типу обогревателя, инструкции его производителя и нормам безопасности. Дымоход никогда не должен проходить через панель без негорючей гильзы."
+        },
+        {
+          "question": "Чем заделывать отверстия для кабелей и труб в сэндвич-панелях?",
+          "answer": "Сердечник не должен быть виден в отверстии. Край проёма закрывается стальной рамкой или нащельником, а зазор вокруг кабеля или трубы заделывается с обеих сторон панели сертифицированным противопожарным материалом того же класса, что и система панелей. Монтажная пена или обычный силикон для этого не подходят."
+        },
+        {
+          "question": "В нашем здании панели с пенополистиролом. Нужно ли менять их все?",
+          "answer": "Не обязательно. Сначала анализируются назначение, пожарная нагрузка, требования норм и страховщика. Во многих случаях зонирование, замена панелей только вокруг зон повышенного риска на негорючие, заделка кромок и проходок, удаление источников тепла и изменение схемы складирования существенно снижают риск. Окончательное решение принимается после обследования объекта вместе с консультантом по пожарной безопасности."
+        },
+        {
+          "question": "Почему пожарные иногда не входят в горящее панельное здание?",
+          "answer": "Потому что огонь может распространяться внутри панелей или над подвесным потолком, оставаясь невидимым изнутри, а панели кровли и стен могут внезапно обрушиться. Обзоры пожарных служб Великобритании указывали на эту опасность для расчётов, и в таких условиях иногда выбирают тушение снаружи, что обычно означает потерю значительной части здания. Именно поэтому так важны профилактика и зонирование."
+        }
+      ],
+      "cta": {
+        "headline": "Проверьте оболочку здания до того, как пожар проверит её узлы",
+        "text": "Пришлите тип панели и сердечника, схему назначения залов, расположение обогревателей и электрощитов, а также фотографии кромок, проходок и повреждённых панелей, и техническая команда SIPANEL определит, где тепло может достичь сердечника и какие исправления нужны в первую очередь."
+      }
+    }
+  }
+}
